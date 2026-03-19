@@ -1,0 +1,1901 @@
+series,date,value_pct,country,country_name,stat_type
+Android,Jan 2023,95.79,IN,India,mobile_os
+Android,Feb 2023,95.6,IN,India,mobile_os
+Android,Mar 2023,95.38,IN,India,mobile_os
+Android,Apr 2023,95.0,IN,India,mobile_os
+Android,May 2023,93.67,IN,India,mobile_os
+Android,June 2023,94.64,IN,India,mobile_os
+Android,July 2023,95.21,IN,India,mobile_os
+Android,Aug 2023,95.34,IN,India,mobile_os
+Android,Sept 2023,95.33,IN,India,mobile_os
+Android,Oct 2023,95.36,IN,India,mobile_os
+Android,Nov 2023,95.23,IN,India,mobile_os
+Android,Dec 2023,95.07,IN,India,mobile_os
+Android,Jan 2024,95.02,IN,India,mobile_os
+Android,Feb 2024,95.12,IN,India,mobile_os
+Android,Mar 2024,95.04,IN,India,mobile_os
+Android,Apr 2024,95.11,IN,India,mobile_os
+Android,May 2024,94.98,IN,India,mobile_os
+Android,June 2024,95.05,IN,India,mobile_os
+Android,July 2024,95.0,IN,India,mobile_os
+Android,Aug 2024,95.33,IN,India,mobile_os
+Android,Sept 2024,95.73,IN,India,mobile_os
+Android,Oct 2024,95.6,IN,India,mobile_os
+Android,Nov 2024,95.76,IN,India,mobile_os
+Android,Dec 2024,95.49,IN,India,mobile_os
+Android,Jan 2025,95.38,IN,India,mobile_os
+iOS,Jan 2023,3.55,IN,India,mobile_os
+iOS,Feb 2023,3.59,IN,India,mobile_os
+iOS,Mar 2023,3.89,IN,India,mobile_os
+iOS,Apr 2023,4.21,IN,India,mobile_os
+iOS,May 2023,4.93,IN,India,mobile_os
+iOS,June 2023,4.18,IN,India,mobile_os
+iOS,July 2023,3.88,IN,India,mobile_os
+iOS,Aug 2023,3.98,IN,India,mobile_os
+iOS,Sept 2023,3.94,IN,India,mobile_os
+iOS,Oct 2023,3.85,IN,India,mobile_os
+iOS,Nov 2023,3.94,IN,India,mobile_os
+iOS,Dec 2023,4.02,IN,India,mobile_os
+iOS,Jan 2024,3.93,IN,India,mobile_os
+iOS,Feb 2024,3.9,IN,India,mobile_os
+iOS,Mar 2024,4.02,IN,India,mobile_os
+iOS,Apr 2024,4.05,IN,India,mobile_os
+iOS,May 2024,4.02,IN,India,mobile_os
+iOS,June 2024,4.11,IN,India,mobile_os
+iOS,July 2024,4.23,IN,India,mobile_os
+iOS,Aug 2024,4.12,IN,India,mobile_os
+iOS,Sept 2024,3.91,IN,India,mobile_os
+iOS,Oct 2024,4.05,IN,India,mobile_os
+iOS,Nov 2024,3.97,IN,India,mobile_os
+iOS,Dec 2024,4.25,IN,India,mobile_os
+iOS,Jan 2025,4.35,IN,India,mobile_os
+KaiOS,Jan 2023,0.54,IN,India,mobile_os
+KaiOS,Feb 2023,0.68,IN,India,mobile_os
+KaiOS,Mar 2023,0.62,IN,India,mobile_os
+KaiOS,Apr 2023,0.66,IN,India,mobile_os
+KaiOS,May 2023,1.24,IN,India,mobile_os
+KaiOS,June 2023,1.03,IN,India,mobile_os
+KaiOS,July 2023,0.75,IN,India,mobile_os
+KaiOS,Aug 2023,0.5,IN,India,mobile_os
+KaiOS,Sept 2023,0.57,IN,India,mobile_os
+KaiOS,Oct 2023,0.63,IN,India,mobile_os
+KaiOS,Nov 2023,0.68,IN,India,mobile_os
+KaiOS,Dec 2023,0.76,IN,India,mobile_os
+KaiOS,Jan 2024,0.89,IN,India,mobile_os
+KaiOS,Feb 2024,0.81,IN,India,mobile_os
+KaiOS,Mar 2024,0.76,IN,India,mobile_os
+KaiOS,Apr 2024,0.66,IN,India,mobile_os
+KaiOS,May 2024,0.83,IN,India,mobile_os
+KaiOS,June 2024,0.68,IN,India,mobile_os
+KaiOS,July 2024,0.6,IN,India,mobile_os
+KaiOS,Aug 2024,0.38,IN,India,mobile_os
+KaiOS,Sept 2024,0.19,IN,India,mobile_os
+KaiOS,Oct 2024,0.17,IN,India,mobile_os
+KaiOS,Nov 2024,0.13,IN,India,mobile_os
+KaiOS,Dec 2024,0.11,IN,India,mobile_os
+KaiOS,Jan 2025,0.12,IN,India,mobile_os
+Samsung,Jan 2023,0.07,IN,India,mobile_os
+Samsung,Feb 2023,0.07,IN,India,mobile_os
+Samsung,Mar 2023,0.07,IN,India,mobile_os
+Samsung,Apr 2023,0.08,IN,India,mobile_os
+Samsung,May 2023,0.08,IN,India,mobile_os
+Samsung,June 2023,0.07,IN,India,mobile_os
+Samsung,July 2023,0.07,IN,India,mobile_os
+Samsung,Aug 2023,0.08,IN,India,mobile_os
+Samsung,Sept 2023,0.06,IN,India,mobile_os
+Samsung,Oct 2023,0.05,IN,India,mobile_os
+Samsung,Nov 2023,0.05,IN,India,mobile_os
+Samsung,Dec 2023,0.05,IN,India,mobile_os
+Samsung,Jan 2024,0.05,IN,India,mobile_os
+Samsung,Feb 2024,0.05,IN,India,mobile_os
+Samsung,Mar 2024,0.05,IN,India,mobile_os
+Samsung,Apr 2024,0.05,IN,India,mobile_os
+Samsung,May 2024,0.05,IN,India,mobile_os
+Samsung,June 2024,0.05,IN,India,mobile_os
+Samsung,July 2024,0.05,IN,India,mobile_os
+Samsung,Aug 2024,0.04,IN,India,mobile_os
+Samsung,Sept 2024,0.04,IN,India,mobile_os
+Samsung,Oct 2024,0.05,IN,India,mobile_os
+Samsung,Nov 2024,0.04,IN,India,mobile_os
+Samsung,Dec 2024,0.04,IN,India,mobile_os
+Samsung,Jan 2025,0.04,IN,India,mobile_os
+Unknown,Jan 2023,0.02,IN,India,mobile_os
+Unknown,Feb 2023,0.01,IN,India,mobile_os
+Unknown,Mar 2023,0.02,IN,India,mobile_os
+Unknown,Apr 2023,0.02,IN,India,mobile_os
+Unknown,May 2023,0.02,IN,India,mobile_os
+Unknown,June 2023,0.02,IN,India,mobile_os
+Unknown,July 2023,0.03,IN,India,mobile_os
+Unknown,Aug 2023,0.05,IN,India,mobile_os
+Unknown,Sept 2023,0.05,IN,India,mobile_os
+Unknown,Oct 2023,0.06,IN,India,mobile_os
+Unknown,Nov 2023,0.05,IN,India,mobile_os
+Unknown,Dec 2023,0.06,IN,India,mobile_os
+Unknown,Jan 2024,0.06,IN,India,mobile_os
+Unknown,Feb 2024,0.08,IN,India,mobile_os
+Unknown,Mar 2024,0.08,IN,India,mobile_os
+Unknown,Apr 2024,0.08,IN,India,mobile_os
+Unknown,May 2024,0.08,IN,India,mobile_os
+Unknown,June 2024,0.07,IN,India,mobile_os
+Unknown,July 2024,0.09,IN,India,mobile_os
+Unknown,Aug 2024,0.09,IN,India,mobile_os
+Unknown,Sept 2024,0.08,IN,India,mobile_os
+Unknown,Oct 2024,0.08,IN,India,mobile_os
+Unknown,Nov 2024,0.07,IN,India,mobile_os
+Unknown,Dec 2024,0.08,IN,India,mobile_os
+Unknown,Jan 2025,0.08,IN,India,mobile_os
+Linux,Jan 2023,0.0,IN,India,mobile_os
+Linux,Feb 2023,0.0,IN,India,mobile_os
+Linux,Mar 2023,0.0,IN,India,mobile_os
+Linux,Apr 2023,0.0,IN,India,mobile_os
+Linux,May 2023,0.02,IN,India,mobile_os
+Linux,June 2023,0.02,IN,India,mobile_os
+Linux,July 2023,0.02,IN,India,mobile_os
+Linux,Aug 2023,0.02,IN,India,mobile_os
+Linux,Sept 2023,0.02,IN,India,mobile_os
+Linux,Oct 2023,0.02,IN,India,mobile_os
+Linux,Nov 2023,0.02,IN,India,mobile_os
+Linux,Dec 2023,0.02,IN,India,mobile_os
+Linux,Jan 2024,0.02,IN,India,mobile_os
+Linux,Feb 2024,0.02,IN,India,mobile_os
+Linux,Mar 2024,0.02,IN,India,mobile_os
+Linux,Apr 2024,0.02,IN,India,mobile_os
+Linux,May 2024,0.01,IN,India,mobile_os
+Linux,June 2024,0.02,IN,India,mobile_os
+Linux,July 2024,0.02,IN,India,mobile_os
+Linux,Aug 2024,0.02,IN,India,mobile_os
+Linux,Sept 2024,0.02,IN,India,mobile_os
+Linux,Oct 2024,0.02,IN,India,mobile_os
+Linux,Nov 2024,0.01,IN,India,mobile_os
+Linux,Dec 2024,0.01,IN,India,mobile_os
+Linux,Jan 2025,0.01,IN,India,mobile_os
+Nokia Unknown,Jan 2023,0.02,IN,India,mobile_os
+Nokia Unknown,Feb 2023,0.01,IN,India,mobile_os
+Nokia Unknown,Mar 2023,0.02,IN,India,mobile_os
+Nokia Unknown,Apr 2023,0.02,IN,India,mobile_os
+Nokia Unknown,May 2023,0.02,IN,India,mobile_os
+Nokia Unknown,June 2023,0.02,IN,India,mobile_os
+Nokia Unknown,July 2023,0.02,IN,India,mobile_os
+Nokia Unknown,Aug 2023,0.01,IN,India,mobile_os
+Nokia Unknown,Sept 2023,0.01,IN,India,mobile_os
+Nokia Unknown,Oct 2023,0.01,IN,India,mobile_os
+Nokia Unknown,Nov 2023,0.01,IN,India,mobile_os
+Nokia Unknown,Dec 2023,0.01,IN,India,mobile_os
+Nokia Unknown,Jan 2024,0.01,IN,India,mobile_os
+Nokia Unknown,Feb 2024,0.01,IN,India,mobile_os
+Nokia Unknown,Mar 2024,0.01,IN,India,mobile_os
+Nokia Unknown,Apr 2024,0.01,IN,India,mobile_os
+Nokia Unknown,May 2024,0.01,IN,India,mobile_os
+Nokia Unknown,June 2024,0.01,IN,India,mobile_os
+Nokia Unknown,July 2024,0.01,IN,India,mobile_os
+Nokia Unknown,Aug 2024,0.01,IN,India,mobile_os
+Nokia Unknown,Sept 2024,0.01,IN,India,mobile_os
+Nokia Unknown,Oct 2024,0.01,IN,India,mobile_os
+Nokia Unknown,Nov 2024,0.01,IN,India,mobile_os
+Nokia Unknown,Dec 2024,0.01,IN,India,mobile_os
+Nokia Unknown,Jan 2025,0.01,IN,India,mobile_os
+Other,Jan 2023,0.02,IN,India,mobile_os
+Other,Feb 2023,0.01,IN,India,mobile_os
+Other,Mar 2023,0.02,IN,India,mobile_os
+Other,Apr 2023,0.02,IN,India,mobile_os
+Other,May 2023,0.02,IN,India,mobile_os
+Other,June 2023,0.01,IN,India,mobile_os
+Other,July 2023,0.01,IN,India,mobile_os
+Other,Aug 2023,0.01,IN,India,mobile_os
+Other,Sept 2023,0.01,IN,India,mobile_os
+Other,Oct 2023,0.01,IN,India,mobile_os
+Other,Nov 2023,0.01,IN,India,mobile_os
+Other,Dec 2023,0.01,IN,India,mobile_os
+Other,Jan 2024,0.01,IN,India,mobile_os
+Other,Feb 2024,0.01,IN,India,mobile_os
+Other,Mar 2024,0.02,IN,India,mobile_os
+Other,Apr 2024,0.02,IN,India,mobile_os
+Other,May 2024,0.01,IN,India,mobile_os
+Other,June 2024,0.01,IN,India,mobile_os
+Other,July 2024,0.01,IN,India,mobile_os
+Other,Aug 2024,0.01,IN,India,mobile_os
+Other,Sept 2024,0.02,IN,India,mobile_os
+Other,Oct 2024,0.01,IN,India,mobile_os
+Other,Nov 2024,0.01,IN,India,mobile_os
+Other,Dec 2024,0.01,IN,India,mobile_os
+Other,Jan 2025,0.01,IN,India,mobile_os
+Android,Jan 2023,88.96,ID,Indonesia,mobile_os
+Android,Feb 2023,88.45,ID,Indonesia,mobile_os
+Android,Mar 2023,87.77,ID,Indonesia,mobile_os
+Android,Apr 2023,86.81,ID,Indonesia,mobile_os
+Android,May 2023,87.77,ID,Indonesia,mobile_os
+Android,June 2023,90.27,ID,Indonesia,mobile_os
+Android,July 2023,89.62,ID,Indonesia,mobile_os
+Android,Aug 2023,88.75,ID,Indonesia,mobile_os
+Android,Sept 2023,88.08,ID,Indonesia,mobile_os
+Android,Oct 2023,88.07,ID,Indonesia,mobile_os
+Android,Nov 2023,88.22,ID,Indonesia,mobile_os
+Android,Dec 2023,88.26,ID,Indonesia,mobile_os
+Android,Jan 2024,88.33,ID,Indonesia,mobile_os
+Android,Feb 2024,89.02,ID,Indonesia,mobile_os
+Android,Mar 2024,88.32,ID,Indonesia,mobile_os
+Android,Apr 2024,88.46,ID,Indonesia,mobile_os
+Android,May 2024,87.42,ID,Indonesia,mobile_os
+Android,June 2024,87.9,ID,Indonesia,mobile_os
+Android,July 2024,87.84,ID,Indonesia,mobile_os
+Android,Aug 2024,88.18,ID,Indonesia,mobile_os
+Android,Sept 2024,87.53,ID,Indonesia,mobile_os
+Android,Oct 2024,87.04,ID,Indonesia,mobile_os
+Android,Nov 2024,93.45,ID,Indonesia,mobile_os
+Android,Dec 2024,93.45,ID,Indonesia,mobile_os
+Android,Jan 2025,92.61,ID,Indonesia,mobile_os
+iOS,Jan 2023,10.92,ID,Indonesia,mobile_os
+iOS,Feb 2023,11.41,ID,Indonesia,mobile_os
+iOS,Mar 2023,12.08,ID,Indonesia,mobile_os
+iOS,Apr 2023,13.06,ID,Indonesia,mobile_os
+iOS,May 2023,12.11,ID,Indonesia,mobile_os
+iOS,June 2023,9.6,ID,Indonesia,mobile_os
+iOS,July 2023,10.23,ID,Indonesia,mobile_os
+iOS,Aug 2023,11.09,ID,Indonesia,mobile_os
+iOS,Sept 2023,11.81,ID,Indonesia,mobile_os
+iOS,Oct 2023,11.78,ID,Indonesia,mobile_os
+iOS,Nov 2023,11.65,ID,Indonesia,mobile_os
+iOS,Dec 2023,11.64,ID,Indonesia,mobile_os
+iOS,Jan 2024,11.57,ID,Indonesia,mobile_os
+iOS,Feb 2024,10.88,ID,Indonesia,mobile_os
+iOS,Mar 2024,11.58,ID,Indonesia,mobile_os
+iOS,Apr 2024,11.4,ID,Indonesia,mobile_os
+iOS,May 2024,12.45,ID,Indonesia,mobile_os
+iOS,June 2024,11.99,ID,Indonesia,mobile_os
+iOS,July 2024,12.04,ID,Indonesia,mobile_os
+iOS,Aug 2024,11.71,ID,Indonesia,mobile_os
+iOS,Sept 2024,12.36,ID,Indonesia,mobile_os
+iOS,Oct 2024,12.87,ID,Indonesia,mobile_os
+iOS,Nov 2024,6.49,ID,Indonesia,mobile_os
+iOS,Dec 2024,6.49,ID,Indonesia,mobile_os
+iOS,Jan 2025,7.32,ID,Indonesia,mobile_os
+Samsung,Jan 2023,0.07,ID,Indonesia,mobile_os
+Samsung,Feb 2023,0.1,ID,Indonesia,mobile_os
+Samsung,Mar 2023,0.1,ID,Indonesia,mobile_os
+Samsung,Apr 2023,0.08,ID,Indonesia,mobile_os
+Samsung,May 2023,0.09,ID,Indonesia,mobile_os
+Samsung,June 2023,0.08,ID,Indonesia,mobile_os
+Samsung,July 2023,0.11,ID,Indonesia,mobile_os
+Samsung,Aug 2023,0.12,ID,Indonesia,mobile_os
+Samsung,Sept 2023,0.08,ID,Indonesia,mobile_os
+Samsung,Oct 2023,0.07,ID,Indonesia,mobile_os
+Samsung,Nov 2023,0.07,ID,Indonesia,mobile_os
+Samsung,Dec 2023,0.06,ID,Indonesia,mobile_os
+Samsung,Jan 2024,0.06,ID,Indonesia,mobile_os
+Samsung,Feb 2024,0.06,ID,Indonesia,mobile_os
+Samsung,Mar 2024,0.06,ID,Indonesia,mobile_os
+Samsung,Apr 2024,0.11,ID,Indonesia,mobile_os
+Samsung,May 2024,0.09,ID,Indonesia,mobile_os
+Samsung,June 2024,0.08,ID,Indonesia,mobile_os
+Samsung,July 2024,0.08,ID,Indonesia,mobile_os
+Samsung,Aug 2024,0.08,ID,Indonesia,mobile_os
+Samsung,Sept 2024,0.08,ID,Indonesia,mobile_os
+Samsung,Oct 2024,0.07,ID,Indonesia,mobile_os
+Samsung,Nov 2024,0.04,ID,Indonesia,mobile_os
+Samsung,Dec 2024,0.05,ID,Indonesia,mobile_os
+Samsung,Jan 2025,0.04,ID,Indonesia,mobile_os
+Unknown,Jan 2023,0.02,ID,Indonesia,mobile_os
+Unknown,Feb 2023,0.01,ID,Indonesia,mobile_os
+Unknown,Mar 2023,0.01,ID,Indonesia,mobile_os
+Unknown,Apr 2023,0.02,ID,Indonesia,mobile_os
+Unknown,May 2023,0.01,ID,Indonesia,mobile_os
+Unknown,June 2023,0.01,ID,Indonesia,mobile_os
+Unknown,July 2023,0.01,ID,Indonesia,mobile_os
+Unknown,Aug 2023,0.02,ID,Indonesia,mobile_os
+Unknown,Sept 2023,0.02,ID,Indonesia,mobile_os
+Unknown,Oct 2023,0.06,ID,Indonesia,mobile_os
+Unknown,Nov 2023,0.04,ID,Indonesia,mobile_os
+Unknown,Dec 2023,0.01,ID,Indonesia,mobile_os
+Unknown,Jan 2024,0.01,ID,Indonesia,mobile_os
+Unknown,Feb 2024,0.01,ID,Indonesia,mobile_os
+Unknown,Mar 2024,0.01,ID,Indonesia,mobile_os
+Unknown,Apr 2024,0.01,ID,Indonesia,mobile_os
+Unknown,May 2024,0.01,ID,Indonesia,mobile_os
+Unknown,June 2024,0.01,ID,Indonesia,mobile_os
+Unknown,July 2024,0.01,ID,Indonesia,mobile_os
+Unknown,Aug 2024,0.01,ID,Indonesia,mobile_os
+Unknown,Sept 2024,0.01,ID,Indonesia,mobile_os
+Unknown,Oct 2024,0.01,ID,Indonesia,mobile_os
+Unknown,Nov 2024,0.0,ID,Indonesia,mobile_os
+Unknown,Dec 2024,0.01,ID,Indonesia,mobile_os
+Unknown,Jan 2025,0.01,ID,Indonesia,mobile_os
+Other,Jan 2023,0.04,ID,Indonesia,mobile_os
+Other,Feb 2023,0.03,ID,Indonesia,mobile_os
+Other,Mar 2023,0.03,ID,Indonesia,mobile_os
+Other,Apr 2023,0.03,ID,Indonesia,mobile_os
+Other,May 2023,0.03,ID,Indonesia,mobile_os
+Other,June 2023,0.04,ID,Indonesia,mobile_os
+Other,July 2023,0.03,ID,Indonesia,mobile_os
+Other,Aug 2023,0.03,ID,Indonesia,mobile_os
+Other,Sept 2023,0.02,ID,Indonesia,mobile_os
+Other,Oct 2023,0.02,ID,Indonesia,mobile_os
+Other,Nov 2023,0.02,ID,Indonesia,mobile_os
+Other,Dec 2023,0.02,ID,Indonesia,mobile_os
+Other,Jan 2024,0.02,ID,Indonesia,mobile_os
+Other,Feb 2024,0.02,ID,Indonesia,mobile_os
+Other,Mar 2024,0.02,ID,Indonesia,mobile_os
+Other,Apr 2024,0.02,ID,Indonesia,mobile_os
+Other,May 2024,0.02,ID,Indonesia,mobile_os
+Other,June 2024,0.02,ID,Indonesia,mobile_os
+Other,July 2024,0.03,ID,Indonesia,mobile_os
+Other,Aug 2024,0.02,ID,Indonesia,mobile_os
+Other,Sept 2024,0.02,ID,Indonesia,mobile_os
+Other,Oct 2024,0.01,ID,Indonesia,mobile_os
+Other,Nov 2024,0.01,ID,Indonesia,mobile_os
+Other,Dec 2024,0.01,ID,Indonesia,mobile_os
+Other,Jan 2025,0.02,ID,Indonesia,mobile_os
+iOS,Jan 2023,67.03,JP,Japan,mobile_os
+iOS,Feb 2023,68.5,JP,Japan,mobile_os
+iOS,Mar 2023,68.81,JP,Japan,mobile_os
+iOS,Apr 2023,69.79,JP,Japan,mobile_os
+iOS,May 2023,69.58,JP,Japan,mobile_os
+iOS,June 2023,67.74,JP,Japan,mobile_os
+iOS,July 2023,68.71,JP,Japan,mobile_os
+iOS,Aug 2023,69.27,JP,Japan,mobile_os
+iOS,Sept 2023,69.39,JP,Japan,mobile_os
+iOS,Oct 2023,70.27,JP,Japan,mobile_os
+iOS,Nov 2023,68.1,JP,Japan,mobile_os
+iOS,Dec 2023,66.85,JP,Japan,mobile_os
+iOS,Jan 2024,67.37,JP,Japan,mobile_os
+iOS,Feb 2024,65.89,JP,Japan,mobile_os
+iOS,Mar 2024,64.69,JP,Japan,mobile_os
+iOS,Apr 2024,60.2,JP,Japan,mobile_os
+iOS,May 2024,60.19,JP,Japan,mobile_os
+iOS,June 2024,58.85,JP,Japan,mobile_os
+iOS,July 2024,60.5,JP,Japan,mobile_os
+iOS,Aug 2024,59.17,JP,Japan,mobile_os
+iOS,Sept 2024,58.98,JP,Japan,mobile_os
+iOS,Oct 2024,59.17,JP,Japan,mobile_os
+iOS,Nov 2024,58.99,JP,Japan,mobile_os
+iOS,Dec 2024,57.81,JP,Japan,mobile_os
+iOS,Jan 2025,59.76,JP,Japan,mobile_os
+Android,Jan 2023,32.85,JP,Japan,mobile_os
+Android,Feb 2023,31.39,JP,Japan,mobile_os
+Android,Mar 2023,31.09,JP,Japan,mobile_os
+Android,Apr 2023,30.1,JP,Japan,mobile_os
+Android,May 2023,30.3,JP,Japan,mobile_os
+Android,June 2023,32.13,JP,Japan,mobile_os
+Android,July 2023,31.17,JP,Japan,mobile_os
+Android,Aug 2023,30.58,JP,Japan,mobile_os
+Android,Sept 2023,30.38,JP,Japan,mobile_os
+Android,Oct 2023,29.47,JP,Japan,mobile_os
+Android,Nov 2023,31.69,JP,Japan,mobile_os
+Android,Dec 2023,32.91,JP,Japan,mobile_os
+Android,Jan 2024,32.38,JP,Japan,mobile_os
+Android,Feb 2024,33.8,JP,Japan,mobile_os
+Android,Mar 2024,35.03,JP,Japan,mobile_os
+Android,Apr 2024,39.58,JP,Japan,mobile_os
+Android,May 2024,39.57,JP,Japan,mobile_os
+Android,June 2024,40.94,JP,Japan,mobile_os
+Android,July 2024,39.27,JP,Japan,mobile_os
+Android,Aug 2024,40.6,JP,Japan,mobile_os
+Android,Sept 2024,40.78,JP,Japan,mobile_os
+Android,Oct 2024,40.6,JP,Japan,mobile_os
+Android,Nov 2024,40.8,JP,Japan,mobile_os
+Android,Dec 2024,41.98,JP,Japan,mobile_os
+Android,Jan 2025,39.99,JP,Japan,mobile_os
+Samsung,Jan 2023,0.08,JP,Japan,mobile_os
+Samsung,Feb 2023,0.08,JP,Japan,mobile_os
+Samsung,Mar 2023,0.07,JP,Japan,mobile_os
+Samsung,Apr 2023,0.07,JP,Japan,mobile_os
+Samsung,May 2023,0.08,JP,Japan,mobile_os
+Samsung,June 2023,0.08,JP,Japan,mobile_os
+Samsung,July 2023,0.07,JP,Japan,mobile_os
+Samsung,Aug 2023,0.06,JP,Japan,mobile_os
+Samsung,Sept 2023,0.06,JP,Japan,mobile_os
+Samsung,Oct 2023,0.11,JP,Japan,mobile_os
+Samsung,Nov 2023,0.07,JP,Japan,mobile_os
+Samsung,Dec 2023,0.07,JP,Japan,mobile_os
+Samsung,Jan 2024,0.07,JP,Japan,mobile_os
+Samsung,Feb 2024,0.07,JP,Japan,mobile_os
+Samsung,Mar 2024,0.07,JP,Japan,mobile_os
+Samsung,Apr 2024,0.07,JP,Japan,mobile_os
+Samsung,May 2024,0.09,JP,Japan,mobile_os
+Samsung,June 2024,0.06,JP,Japan,mobile_os
+Samsung,July 2024,0.06,JP,Japan,mobile_os
+Samsung,Aug 2024,0.07,JP,Japan,mobile_os
+Samsung,Sept 2024,0.07,JP,Japan,mobile_os
+Samsung,Oct 2024,0.07,JP,Japan,mobile_os
+Samsung,Nov 2024,0.07,JP,Japan,mobile_os
+Samsung,Dec 2024,0.07,JP,Japan,mobile_os
+Samsung,Jan 2025,0.08,JP,Japan,mobile_os
+Playstation,Jan 2023,0.02,JP,Japan,mobile_os
+Playstation,Feb 2023,0.01,JP,Japan,mobile_os
+Playstation,Mar 2023,0.01,JP,Japan,mobile_os
+Playstation,Apr 2023,0.01,JP,Japan,mobile_os
+Playstation,May 2023,0.01,JP,Japan,mobile_os
+Playstation,June 2023,0.02,JP,Japan,mobile_os
+Playstation,July 2023,0.02,JP,Japan,mobile_os
+Playstation,Aug 2023,0.07,JP,Japan,mobile_os
+Playstation,Sept 2023,0.08,JP,Japan,mobile_os
+Playstation,Oct 2023,0.08,JP,Japan,mobile_os
+Playstation,Nov 2023,0.07,JP,Japan,mobile_os
+Playstation,Dec 2023,0.1,JP,Japan,mobile_os
+Playstation,Jan 2024,0.11,JP,Japan,mobile_os
+Playstation,Feb 2024,0.17,JP,Japan,mobile_os
+Playstation,Mar 2024,0.12,JP,Japan,mobile_os
+Playstation,Apr 2024,0.09,JP,Japan,mobile_os
+Playstation,May 2024,0.09,JP,Japan,mobile_os
+Playstation,June 2024,0.09,JP,Japan,mobile_os
+Playstation,July 2024,0.07,JP,Japan,mobile_os
+Playstation,Aug 2024,0.08,JP,Japan,mobile_os
+Playstation,Sept 2024,0.07,JP,Japan,mobile_os
+Playstation,Oct 2024,0.07,JP,Japan,mobile_os
+Playstation,Nov 2024,0.08,JP,Japan,mobile_os
+Playstation,Dec 2024,0.08,JP,Japan,mobile_os
+Playstation,Jan 2025,0.12,JP,Japan,mobile_os
+Windows Phone,Jan 2023,0.0,JP,Japan,mobile_os
+Windows Phone,Feb 2023,0.01,JP,Japan,mobile_os
+Windows Phone,Mar 2023,0.01,JP,Japan,mobile_os
+Windows Phone,Apr 2023,0.01,JP,Japan,mobile_os
+Windows Phone,May 2023,0.01,JP,Japan,mobile_os
+Windows Phone,June 2023,0.01,JP,Japan,mobile_os
+Windows Phone,July 2023,0.01,JP,Japan,mobile_os
+Windows Phone,Aug 2023,0.01,JP,Japan,mobile_os
+Windows Phone,Sept 2023,0.04,JP,Japan,mobile_os
+Windows Phone,Oct 2023,0.03,JP,Japan,mobile_os
+Windows Phone,Nov 2023,0.03,JP,Japan,mobile_os
+Windows Phone,Dec 2023,0.03,JP,Japan,mobile_os
+Windows Phone,Jan 2024,0.04,JP,Japan,mobile_os
+Windows Phone,Feb 2024,0.03,JP,Japan,mobile_os
+Windows Phone,Mar 2024,0.04,JP,Japan,mobile_os
+Windows Phone,Apr 2024,0.02,JP,Japan,mobile_os
+Windows Phone,May 2024,0.02,JP,Japan,mobile_os
+Windows Phone,June 2024,0.02,JP,Japan,mobile_os
+Windows Phone,July 2024,0.02,JP,Japan,mobile_os
+Windows Phone,Aug 2024,0.02,JP,Japan,mobile_os
+Windows Phone,Sept 2024,0.02,JP,Japan,mobile_os
+Windows Phone,Oct 2024,0.02,JP,Japan,mobile_os
+Windows Phone,Nov 2024,0.01,JP,Japan,mobile_os
+Windows Phone,Dec 2024,0.02,JP,Japan,mobile_os
+Windows Phone,Jan 2025,0.01,JP,Japan,mobile_os
+Unknown,Jan 2023,0.01,JP,Japan,mobile_os
+Unknown,Feb 2023,0.01,JP,Japan,mobile_os
+Unknown,Mar 2023,0.01,JP,Japan,mobile_os
+Unknown,Apr 2023,0.01,JP,Japan,mobile_os
+Unknown,May 2023,0.01,JP,Japan,mobile_os
+Unknown,June 2023,0.01,JP,Japan,mobile_os
+Unknown,July 2023,0.01,JP,Japan,mobile_os
+Unknown,Aug 2023,0.01,JP,Japan,mobile_os
+Unknown,Sept 2023,0.02,JP,Japan,mobile_os
+Unknown,Oct 2023,0.02,JP,Japan,mobile_os
+Unknown,Nov 2023,0.02,JP,Japan,mobile_os
+Unknown,Dec 2023,0.01,JP,Japan,mobile_os
+Unknown,Jan 2024,0.01,JP,Japan,mobile_os
+Unknown,Feb 2024,0.02,JP,Japan,mobile_os
+Unknown,Mar 2024,0.02,JP,Japan,mobile_os
+Unknown,Apr 2024,0.01,JP,Japan,mobile_os
+Unknown,May 2024,0.01,JP,Japan,mobile_os
+Unknown,June 2024,0.02,JP,Japan,mobile_os
+Unknown,July 2024,0.02,JP,Japan,mobile_os
+Unknown,Aug 2024,0.02,JP,Japan,mobile_os
+Unknown,Sept 2024,0.03,JP,Japan,mobile_os
+Unknown,Oct 2024,0.02,JP,Japan,mobile_os
+Unknown,Nov 2024,0.02,JP,Japan,mobile_os
+Unknown,Dec 2024,0.01,JP,Japan,mobile_os
+Unknown,Jan 2025,0.01,JP,Japan,mobile_os
+Other,Jan 2023,0.0,JP,Japan,mobile_os
+Other,Feb 2023,0.01,JP,Japan,mobile_os
+Other,Mar 2023,0.01,JP,Japan,mobile_os
+Other,Apr 2023,0.01,JP,Japan,mobile_os
+Other,May 2023,0.01,JP,Japan,mobile_os
+Other,June 2023,0.01,JP,Japan,mobile_os
+Other,July 2023,0.01,JP,Japan,mobile_os
+Other,Aug 2023,0.02,JP,Japan,mobile_os
+Other,Sept 2023,0.03,JP,Japan,mobile_os
+Other,Oct 2023,0.01,JP,Japan,mobile_os
+Other,Nov 2023,0.02,JP,Japan,mobile_os
+Other,Dec 2023,0.02,JP,Japan,mobile_os
+Other,Jan 2024,0.02,JP,Japan,mobile_os
+Other,Feb 2024,0.03,JP,Japan,mobile_os
+Other,Mar 2024,0.03,JP,Japan,mobile_os
+Other,Apr 2024,0.03,JP,Japan,mobile_os
+Other,May 2024,0.03,JP,Japan,mobile_os
+Other,June 2024,0.03,JP,Japan,mobile_os
+Other,July 2024,0.05,JP,Japan,mobile_os
+Other,Aug 2024,0.05,JP,Japan,mobile_os
+Other,Sept 2024,0.05,JP,Japan,mobile_os
+Other,Oct 2024,0.05,JP,Japan,mobile_os
+Other,Nov 2024,0.03,JP,Japan,mobile_os
+Other,Dec 2024,0.03,JP,Japan,mobile_os
+Other,Jan 2025,0.03,JP,Japan,mobile_os
+Android,Jan 2023,69.5,KR,South Korea,mobile_os
+Android,Feb 2023,68.59,KR,South Korea,mobile_os
+Android,Mar 2023,68.07,KR,South Korea,mobile_os
+Android,Apr 2023,66.74,KR,South Korea,mobile_os
+Android,May 2023,66.94,KR,South Korea,mobile_os
+Android,June 2023,67.85,KR,South Korea,mobile_os
+Android,July 2023,68.3,KR,South Korea,mobile_os
+Android,Aug 2023,68.44,KR,South Korea,mobile_os
+Android,Sept 2023,71.48,KR,South Korea,mobile_os
+Android,Oct 2023,72.58,KR,South Korea,mobile_os
+Android,Nov 2023,73.37,KR,South Korea,mobile_os
+Android,Dec 2023,73.15,KR,South Korea,mobile_os
+Android,Jan 2024,70.77,KR,South Korea,mobile_os
+Android,Feb 2024,70.86,KR,South Korea,mobile_os
+Android,Mar 2024,71.1,KR,South Korea,mobile_os
+Android,Apr 2024,72.93,KR,South Korea,mobile_os
+Android,May 2024,76.0,KR,South Korea,mobile_os
+Android,June 2024,76.01,KR,South Korea,mobile_os
+Android,July 2024,74.93,KR,South Korea,mobile_os
+Android,Aug 2024,75.93,KR,South Korea,mobile_os
+Android,Sept 2024,76.01,KR,South Korea,mobile_os
+Android,Oct 2024,75.58,KR,South Korea,mobile_os
+Android,Nov 2024,75.81,KR,South Korea,mobile_os
+Android,Dec 2024,75.97,KR,South Korea,mobile_os
+Android,Jan 2025,75.16,KR,South Korea,mobile_os
+iOS,Jan 2023,30.15,KR,South Korea,mobile_os
+iOS,Feb 2023,31.07,KR,South Korea,mobile_os
+iOS,Mar 2023,31.63,KR,South Korea,mobile_os
+iOS,Apr 2023,32.96,KR,South Korea,mobile_os
+iOS,May 2023,32.79,KR,South Korea,mobile_os
+iOS,June 2023,31.92,KR,South Korea,mobile_os
+iOS,July 2023,31.49,KR,South Korea,mobile_os
+iOS,Aug 2023,31.35,KR,South Korea,mobile_os
+iOS,Sept 2023,28.21,KR,South Korea,mobile_os
+iOS,Oct 2023,27.1,KR,South Korea,mobile_os
+iOS,Nov 2023,26.32,KR,South Korea,mobile_os
+iOS,Dec 2023,26.53,KR,South Korea,mobile_os
+iOS,Jan 2024,28.95,KR,South Korea,mobile_os
+iOS,Feb 2024,28.85,KR,South Korea,mobile_os
+iOS,Mar 2024,28.61,KR,South Korea,mobile_os
+iOS,Apr 2024,26.8,KR,South Korea,mobile_os
+iOS,May 2024,23.69,KR,South Korea,mobile_os
+iOS,June 2024,23.68,KR,South Korea,mobile_os
+iOS,July 2024,24.75,KR,South Korea,mobile_os
+iOS,Aug 2024,23.77,KR,South Korea,mobile_os
+iOS,Sept 2024,23.66,KR,South Korea,mobile_os
+iOS,Oct 2024,24.04,KR,South Korea,mobile_os
+iOS,Nov 2024,23.79,KR,South Korea,mobile_os
+iOS,Dec 2024,23.62,KR,South Korea,mobile_os
+iOS,Jan 2025,24.47,KR,South Korea,mobile_os
+Samsung,Jan 2023,0.35,KR,South Korea,mobile_os
+Samsung,Feb 2023,0.33,KR,South Korea,mobile_os
+Samsung,Mar 2023,0.3,KR,South Korea,mobile_os
+Samsung,Apr 2023,0.3,KR,South Korea,mobile_os
+Samsung,May 2023,0.27,KR,South Korea,mobile_os
+Samsung,June 2023,0.22,KR,South Korea,mobile_os
+Samsung,July 2023,0.18,KR,South Korea,mobile_os
+Samsung,Aug 2023,0.2,KR,South Korea,mobile_os
+Samsung,Sept 2023,0.29,KR,South Korea,mobile_os
+Samsung,Oct 2023,0.3,KR,South Korea,mobile_os
+Samsung,Nov 2023,0.3,KR,South Korea,mobile_os
+Samsung,Dec 2023,0.31,KR,South Korea,mobile_os
+Samsung,Jan 2024,0.26,KR,South Korea,mobile_os
+Samsung,Feb 2024,0.28,KR,South Korea,mobile_os
+Samsung,Mar 2024,0.27,KR,South Korea,mobile_os
+Samsung,Apr 2024,0.26,KR,South Korea,mobile_os
+Samsung,May 2024,0.3,KR,South Korea,mobile_os
+Samsung,June 2024,0.3,KR,South Korea,mobile_os
+Samsung,July 2024,0.29,KR,South Korea,mobile_os
+Samsung,Aug 2024,0.28,KR,South Korea,mobile_os
+Samsung,Sept 2024,0.31,KR,South Korea,mobile_os
+Samsung,Oct 2024,0.36,KR,South Korea,mobile_os
+Samsung,Nov 2024,0.39,KR,South Korea,mobile_os
+Samsung,Dec 2024,0.36,KR,South Korea,mobile_os
+Samsung,Jan 2025,0.34,KR,South Korea,mobile_os
+Other,Jan 2023,0.0,KR,South Korea,mobile_os
+Other,Feb 2023,0.01,KR,South Korea,mobile_os
+Other,Mar 2023,0.0,KR,South Korea,mobile_os
+Other,Apr 2023,0.01,KR,South Korea,mobile_os
+Other,May 2023,0.01,KR,South Korea,mobile_os
+Other,June 2023,0.01,KR,South Korea,mobile_os
+Other,July 2023,0.02,KR,South Korea,mobile_os
+Other,Aug 2023,0.01,KR,South Korea,mobile_os
+Other,Sept 2023,0.02,KR,South Korea,mobile_os
+Other,Oct 2023,0.01,KR,South Korea,mobile_os
+Other,Nov 2023,0.02,KR,South Korea,mobile_os
+Other,Dec 2023,0.01,KR,South Korea,mobile_os
+Other,Jan 2024,0.01,KR,South Korea,mobile_os
+Other,Feb 2024,0.01,KR,South Korea,mobile_os
+Other,Mar 2024,0.01,KR,South Korea,mobile_os
+Other,Apr 2024,0.01,KR,South Korea,mobile_os
+Other,May 2024,0.01,KR,South Korea,mobile_os
+Other,June 2024,0.01,KR,South Korea,mobile_os
+Other,July 2024,0.02,KR,South Korea,mobile_os
+Other,Aug 2024,0.02,KR,South Korea,mobile_os
+Other,Sept 2024,0.02,KR,South Korea,mobile_os
+Other,Oct 2024,0.02,KR,South Korea,mobile_os
+Other,Nov 2024,0.01,KR,South Korea,mobile_os
+Other,Dec 2024,0.04,KR,South Korea,mobile_os
+Other,Jan 2025,0.03,KR,South Korea,mobile_os
+Android,Jan 2023,89.66,PH,Philippines,mobile_os
+Android,Feb 2023,89.23,PH,Philippines,mobile_os
+Android,Mar 2023,88.44,PH,Philippines,mobile_os
+Android,Apr 2023,87.09,PH,Philippines,mobile_os
+Android,May 2023,86.74,PH,Philippines,mobile_os
+Android,June 2023,85.33,PH,Philippines,mobile_os
+Android,July 2023,84.99,PH,Philippines,mobile_os
+Android,Aug 2023,85.17,PH,Philippines,mobile_os
+Android,Sept 2023,85.72,PH,Philippines,mobile_os
+Android,Oct 2023,86.53,PH,Philippines,mobile_os
+Android,Nov 2023,87.42,PH,Philippines,mobile_os
+Android,Dec 2023,86.85,PH,Philippines,mobile_os
+Android,Jan 2024,85.17,PH,Philippines,mobile_os
+Android,Feb 2024,85.08,PH,Philippines,mobile_os
+Android,Mar 2024,83.86,PH,Philippines,mobile_os
+Android,Apr 2024,83.88,PH,Philippines,mobile_os
+Android,May 2024,83.59,PH,Philippines,mobile_os
+Android,June 2024,81.31,PH,Philippines,mobile_os
+Android,July 2024,80.26,PH,Philippines,mobile_os
+Android,Aug 2024,80.23,PH,Philippines,mobile_os
+Android,Sept 2024,89.01,PH,Philippines,mobile_os
+Android,Oct 2024,97.36,PH,Philippines,mobile_os
+Android,Nov 2024,97.49,PH,Philippines,mobile_os
+Android,Dec 2024,97.14,PH,Philippines,mobile_os
+Android,Jan 2025,95.3,PH,Philippines,mobile_os
+iOS,Jan 2023,9.9,PH,Philippines,mobile_os
+iOS,Feb 2023,10.38,PH,Philippines,mobile_os
+iOS,Mar 2023,11.16,PH,Philippines,mobile_os
+iOS,Apr 2023,12.32,PH,Philippines,mobile_os
+iOS,May 2023,12.69,PH,Philippines,mobile_os
+iOS,June 2023,14.01,PH,Philippines,mobile_os
+iOS,July 2023,14.31,PH,Philippines,mobile_os
+iOS,Aug 2023,14.23,PH,Philippines,mobile_os
+iOS,Sept 2023,13.8,PH,Philippines,mobile_os
+iOS,Oct 2023,12.99,PH,Philippines,mobile_os
+iOS,Nov 2023,12.16,PH,Philippines,mobile_os
+iOS,Dec 2023,12.66,PH,Philippines,mobile_os
+iOS,Jan 2024,14.33,PH,Philippines,mobile_os
+iOS,Feb 2024,14.43,PH,Philippines,mobile_os
+iOS,Mar 2024,15.7,PH,Philippines,mobile_os
+iOS,Apr 2024,15.73,PH,Philippines,mobile_os
+iOS,May 2024,16.03,PH,Philippines,mobile_os
+iOS,June 2024,18.34,PH,Philippines,mobile_os
+iOS,July 2024,19.36,PH,Philippines,mobile_os
+iOS,Aug 2024,19.43,PH,Philippines,mobile_os
+iOS,Sept 2024,10.83,PH,Philippines,mobile_os
+iOS,Oct 2024,2.6,PH,Philippines,mobile_os
+iOS,Nov 2024,2.46,PH,Philippines,mobile_os
+iOS,Dec 2024,2.8,PH,Philippines,mobile_os
+iOS,Jan 2025,4.63,PH,Philippines,mobile_os
+Samsung,Jan 2023,0.41,PH,Philippines,mobile_os
+Samsung,Feb 2023,0.37,PH,Philippines,mobile_os
+Samsung,Mar 2023,0.37,PH,Philippines,mobile_os
+Samsung,Apr 2023,0.57,PH,Philippines,mobile_os
+Samsung,May 2023,0.54,PH,Philippines,mobile_os
+Samsung,June 2023,0.62,PH,Philippines,mobile_os
+Samsung,July 2023,0.66,PH,Philippines,mobile_os
+Samsung,Aug 2023,0.56,PH,Philippines,mobile_os
+Samsung,Sept 2023,0.46,PH,Philippines,mobile_os
+Samsung,Oct 2023,0.44,PH,Philippines,mobile_os
+Samsung,Nov 2023,0.37,PH,Philippines,mobile_os
+Samsung,Dec 2023,0.42,PH,Philippines,mobile_os
+Samsung,Jan 2024,0.45,PH,Philippines,mobile_os
+Samsung,Feb 2024,0.41,PH,Philippines,mobile_os
+Samsung,Mar 2024,0.4,PH,Philippines,mobile_os
+Samsung,Apr 2024,0.35,PH,Philippines,mobile_os
+Samsung,May 2024,0.34,PH,Philippines,mobile_os
+Samsung,June 2024,0.32,PH,Philippines,mobile_os
+Samsung,July 2024,0.34,PH,Philippines,mobile_os
+Samsung,Aug 2024,0.3,PH,Philippines,mobile_os
+Samsung,Sept 2024,0.15,PH,Philippines,mobile_os
+Samsung,Oct 2024,0.04,PH,Philippines,mobile_os
+Samsung,Nov 2024,0.04,PH,Philippines,mobile_os
+Samsung,Dec 2024,0.05,PH,Philippines,mobile_os
+Samsung,Jan 2025,0.07,PH,Philippines,mobile_os
+Other,Jan 2023,0.02,PH,Philippines,mobile_os
+Other,Feb 2023,0.02,PH,Philippines,mobile_os
+Other,Mar 2023,0.03,PH,Philippines,mobile_os
+Other,Apr 2023,0.02,PH,Philippines,mobile_os
+Other,May 2023,0.03,PH,Philippines,mobile_os
+Other,June 2023,0.04,PH,Philippines,mobile_os
+Other,July 2023,0.04,PH,Philippines,mobile_os
+Other,Aug 2023,0.04,PH,Philippines,mobile_os
+Other,Sept 2023,0.03,PH,Philippines,mobile_os
+Other,Oct 2023,0.04,PH,Philippines,mobile_os
+Other,Nov 2023,0.04,PH,Philippines,mobile_os
+Other,Dec 2023,0.06,PH,Philippines,mobile_os
+Other,Jan 2024,0.06,PH,Philippines,mobile_os
+Other,Feb 2024,0.07,PH,Philippines,mobile_os
+Other,Mar 2024,0.04,PH,Philippines,mobile_os
+Other,Apr 2024,0.04,PH,Philippines,mobile_os
+Other,May 2024,0.04,PH,Philippines,mobile_os
+Other,June 2024,0.03,PH,Philippines,mobile_os
+Other,July 2024,0.04,PH,Philippines,mobile_os
+Other,Aug 2024,0.04,PH,Philippines,mobile_os
+Other,Sept 2024,0.02,PH,Philippines,mobile_os
+Other,Oct 2024,0.01,PH,Philippines,mobile_os
+Other,Nov 2024,0.0,PH,Philippines,mobile_os
+Other,Dec 2024,0.01,PH,Philippines,mobile_os
+Other,Jan 2025,0.01,PH,Philippines,mobile_os
+Android,Jan 2023,68.28,TH,Thailand,mobile_os
+Android,Feb 2023,68.79,TH,Thailand,mobile_os
+Android,Mar 2023,69.45,TH,Thailand,mobile_os
+Android,Apr 2023,64.11,TH,Thailand,mobile_os
+Android,May 2023,62.02,TH,Thailand,mobile_os
+Android,June 2023,66.91,TH,Thailand,mobile_os
+Android,July 2023,67.16,TH,Thailand,mobile_os
+Android,Aug 2023,66.67,TH,Thailand,mobile_os
+Android,Sept 2023,66.0,TH,Thailand,mobile_os
+Android,Oct 2023,63.86,TH,Thailand,mobile_os
+Android,Nov 2023,63.91,TH,Thailand,mobile_os
+Android,Dec 2023,65.14,TH,Thailand,mobile_os
+Android,Jan 2024,65.15,TH,Thailand,mobile_os
+Android,Feb 2024,64.79,TH,Thailand,mobile_os
+Android,Mar 2024,65.54,TH,Thailand,mobile_os
+Android,Apr 2024,67.66,TH,Thailand,mobile_os
+Android,May 2024,67.45,TH,Thailand,mobile_os
+Android,June 2024,67.24,TH,Thailand,mobile_os
+Android,July 2024,68.35,TH,Thailand,mobile_os
+Android,Aug 2024,67.35,TH,Thailand,mobile_os
+Android,Sept 2024,68.1,TH,Thailand,mobile_os
+Android,Oct 2024,68.62,TH,Thailand,mobile_os
+Android,Nov 2024,68.05,TH,Thailand,mobile_os
+Android,Dec 2024,68.51,TH,Thailand,mobile_os
+Android,Jan 2025,68.56,TH,Thailand,mobile_os
+iOS,Jan 2023,31.42,TH,Thailand,mobile_os
+iOS,Feb 2023,30.91,TH,Thailand,mobile_os
+iOS,Mar 2023,30.26,TH,Thailand,mobile_os
+iOS,Apr 2023,35.49,TH,Thailand,mobile_os
+iOS,May 2023,37.54,TH,Thailand,mobile_os
+iOS,June 2023,32.7,TH,Thailand,mobile_os
+iOS,July 2023,32.53,TH,Thailand,mobile_os
+iOS,Aug 2023,32.79,TH,Thailand,mobile_os
+iOS,Sept 2023,33.32,TH,Thailand,mobile_os
+iOS,Oct 2023,35.5,TH,Thailand,mobile_os
+iOS,Nov 2023,35.47,TH,Thailand,mobile_os
+iOS,Dec 2023,33.69,TH,Thailand,mobile_os
+iOS,Jan 2024,33.78,TH,Thailand,mobile_os
+iOS,Feb 2024,34.17,TH,Thailand,mobile_os
+iOS,Mar 2024,33.14,TH,Thailand,mobile_os
+iOS,Apr 2024,31.86,TH,Thailand,mobile_os
+iOS,May 2024,31.37,TH,Thailand,mobile_os
+iOS,June 2024,32.49,TH,Thailand,mobile_os
+iOS,July 2024,31.34,TH,Thailand,mobile_os
+iOS,Aug 2024,32.35,TH,Thailand,mobile_os
+iOS,Sept 2024,31.62,TH,Thailand,mobile_os
+iOS,Oct 2024,31.09,TH,Thailand,mobile_os
+iOS,Nov 2024,31.66,TH,Thailand,mobile_os
+iOS,Dec 2024,31.16,TH,Thailand,mobile_os
+iOS,Jan 2025,31.06,TH,Thailand,mobile_os
+Samsung,Jan 2023,0.29,TH,Thailand,mobile_os
+Samsung,Feb 2023,0.28,TH,Thailand,mobile_os
+Samsung,Mar 2023,0.27,TH,Thailand,mobile_os
+Samsung,Apr 2023,0.38,TH,Thailand,mobile_os
+Samsung,May 2023,0.42,TH,Thailand,mobile_os
+Samsung,June 2023,0.36,TH,Thailand,mobile_os
+Samsung,July 2023,0.29,TH,Thailand,mobile_os
+Samsung,Aug 2023,0.52,TH,Thailand,mobile_os
+Samsung,Sept 2023,0.66,TH,Thailand,mobile_os
+Samsung,Oct 2023,0.61,TH,Thailand,mobile_os
+Samsung,Nov 2023,0.6,TH,Thailand,mobile_os
+Samsung,Dec 2023,1.13,TH,Thailand,mobile_os
+Samsung,Jan 2024,1.04,TH,Thailand,mobile_os
+Samsung,Feb 2024,1.02,TH,Thailand,mobile_os
+Samsung,Mar 2024,1.3,TH,Thailand,mobile_os
+Samsung,Apr 2024,0.44,TH,Thailand,mobile_os
+Samsung,May 2024,1.14,TH,Thailand,mobile_os
+Samsung,June 2024,0.24,TH,Thailand,mobile_os
+Samsung,July 2024,0.28,TH,Thailand,mobile_os
+Samsung,Aug 2024,0.27,TH,Thailand,mobile_os
+Samsung,Sept 2024,0.26,TH,Thailand,mobile_os
+Samsung,Oct 2024,0.27,TH,Thailand,mobile_os
+Samsung,Nov 2024,0.27,TH,Thailand,mobile_os
+Samsung,Dec 2024,0.31,TH,Thailand,mobile_os
+Samsung,Jan 2025,0.35,TH,Thailand,mobile_os
+Unknown,Jan 2023,0.01,TH,Thailand,mobile_os
+Unknown,Feb 2023,0.01,TH,Thailand,mobile_os
+Unknown,Mar 2023,0.01,TH,Thailand,mobile_os
+Unknown,Apr 2023,0.02,TH,Thailand,mobile_os
+Unknown,May 2023,0.01,TH,Thailand,mobile_os
+Unknown,June 2023,0.02,TH,Thailand,mobile_os
+Unknown,July 2023,0.02,TH,Thailand,mobile_os
+Unknown,Aug 2023,0.02,TH,Thailand,mobile_os
+Unknown,Sept 2023,0.01,TH,Thailand,mobile_os
+Unknown,Oct 2023,0.01,TH,Thailand,mobile_os
+Unknown,Nov 2023,0.01,TH,Thailand,mobile_os
+Unknown,Dec 2023,0.02,TH,Thailand,mobile_os
+Unknown,Jan 2024,0.01,TH,Thailand,mobile_os
+Unknown,Feb 2024,0.01,TH,Thailand,mobile_os
+Unknown,Mar 2024,0.01,TH,Thailand,mobile_os
+Unknown,Apr 2024,0.03,TH,Thailand,mobile_os
+Unknown,May 2024,0.02,TH,Thailand,mobile_os
+Unknown,June 2024,0.01,TH,Thailand,mobile_os
+Unknown,July 2024,0.02,TH,Thailand,mobile_os
+Unknown,Aug 2024,0.02,TH,Thailand,mobile_os
+Unknown,Sept 2024,0.01,TH,Thailand,mobile_os
+Unknown,Oct 2024,0.02,TH,Thailand,mobile_os
+Unknown,Nov 2024,0.01,TH,Thailand,mobile_os
+Unknown,Dec 2024,0.02,TH,Thailand,mobile_os
+Unknown,Jan 2025,0.02,TH,Thailand,mobile_os
+Other,Jan 2023,0.01,TH,Thailand,mobile_os
+Other,Feb 2023,0.0,TH,Thailand,mobile_os
+Other,Mar 2023,0.0,TH,Thailand,mobile_os
+Other,Apr 2023,0.01,TH,Thailand,mobile_os
+Other,May 2023,0.01,TH,Thailand,mobile_os
+Other,June 2023,0.01,TH,Thailand,mobile_os
+Other,July 2023,0.01,TH,Thailand,mobile_os
+Other,Aug 2023,0.01,TH,Thailand,mobile_os
+Other,Sept 2023,0.01,TH,Thailand,mobile_os
+Other,Oct 2023,0.01,TH,Thailand,mobile_os
+Other,Nov 2023,0.01,TH,Thailand,mobile_os
+Other,Dec 2023,0.02,TH,Thailand,mobile_os
+Other,Jan 2024,0.02,TH,Thailand,mobile_os
+Other,Feb 2024,0.01,TH,Thailand,mobile_os
+Other,Mar 2024,0.01,TH,Thailand,mobile_os
+Other,Apr 2024,0.01,TH,Thailand,mobile_os
+Other,May 2024,0.01,TH,Thailand,mobile_os
+Other,June 2024,0.01,TH,Thailand,mobile_os
+Other,July 2024,0.02,TH,Thailand,mobile_os
+Other,Aug 2024,0.02,TH,Thailand,mobile_os
+Other,Sept 2024,0.01,TH,Thailand,mobile_os
+Other,Oct 2024,0.01,TH,Thailand,mobile_os
+Other,Nov 2024,0.01,TH,Thailand,mobile_os
+Other,Dec 2024,0.01,TH,Thailand,mobile_os
+Other,Jan 2025,0.01,TH,Thailand,mobile_os
+Android,Jan 2023,70.57,VN,Vietnam,mobile_os
+Android,Feb 2023,70.04,VN,Vietnam,mobile_os
+Android,Mar 2023,69.09,VN,Vietnam,mobile_os
+Android,Apr 2023,68.71,VN,Vietnam,mobile_os
+Android,May 2023,65.66,VN,Vietnam,mobile_os
+Android,June 2023,65.2,VN,Vietnam,mobile_os
+Android,July 2023,58.6,VN,Vietnam,mobile_os
+Android,Aug 2023,57.77,VN,Vietnam,mobile_os
+Android,Sept 2023,59.94,VN,Vietnam,mobile_os
+Android,Oct 2023,61.32,VN,Vietnam,mobile_os
+Android,Nov 2023,63.77,VN,Vietnam,mobile_os
+Android,Dec 2023,64.07,VN,Vietnam,mobile_os
+Android,Jan 2024,65.04,VN,Vietnam,mobile_os
+Android,Feb 2024,65.63,VN,Vietnam,mobile_os
+Android,Mar 2024,65.32,VN,Vietnam,mobile_os
+Android,Apr 2024,66.28,VN,Vietnam,mobile_os
+Android,May 2024,66.48,VN,Vietnam,mobile_os
+Android,June 2024,65.81,VN,Vietnam,mobile_os
+Android,July 2024,65.76,VN,Vietnam,mobile_os
+Android,Aug 2024,66.28,VN,Vietnam,mobile_os
+Android,Sept 2024,68.6,VN,Vietnam,mobile_os
+Android,Oct 2024,69.13,VN,Vietnam,mobile_os
+Android,Nov 2024,65.61,VN,Vietnam,mobile_os
+Android,Dec 2024,63.86,VN,Vietnam,mobile_os
+Android,Jan 2025,59.67,VN,Vietnam,mobile_os
+iOS,Jan 2023,29.07,VN,Vietnam,mobile_os
+iOS,Feb 2023,29.59,VN,Vietnam,mobile_os
+iOS,Mar 2023,30.55,VN,Vietnam,mobile_os
+iOS,Apr 2023,30.89,VN,Vietnam,mobile_os
+iOS,May 2023,33.94,VN,Vietnam,mobile_os
+iOS,June 2023,34.47,VN,Vietnam,mobile_os
+iOS,July 2023,41.11,VN,Vietnam,mobile_os
+iOS,Aug 2023,41.95,VN,Vietnam,mobile_os
+iOS,Sept 2023,39.75,VN,Vietnam,mobile_os
+iOS,Oct 2023,38.31,VN,Vietnam,mobile_os
+iOS,Nov 2023,35.82,VN,Vietnam,mobile_os
+iOS,Dec 2023,35.49,VN,Vietnam,mobile_os
+iOS,Jan 2024,34.5,VN,Vietnam,mobile_os
+iOS,Feb 2024,33.92,VN,Vietnam,mobile_os
+iOS,Mar 2024,34.14,VN,Vietnam,mobile_os
+iOS,Apr 2024,33.13,VN,Vietnam,mobile_os
+iOS,May 2024,32.97,VN,Vietnam,mobile_os
+iOS,June 2024,33.68,VN,Vietnam,mobile_os
+iOS,July 2024,33.78,VN,Vietnam,mobile_os
+iOS,Aug 2024,33.19,VN,Vietnam,mobile_os
+iOS,Sept 2024,30.88,VN,Vietnam,mobile_os
+iOS,Oct 2024,30.3,VN,Vietnam,mobile_os
+iOS,Nov 2024,33.82,VN,Vietnam,mobile_os
+iOS,Dec 2024,35.6,VN,Vietnam,mobile_os
+iOS,Jan 2025,39.94,VN,Vietnam,mobile_os
+Samsung,Jan 2023,0.33,VN,Vietnam,mobile_os
+Samsung,Feb 2023,0.34,VN,Vietnam,mobile_os
+Samsung,Mar 2023,0.33,VN,Vietnam,mobile_os
+Samsung,Apr 2023,0.36,VN,Vietnam,mobile_os
+Samsung,May 2023,0.36,VN,Vietnam,mobile_os
+Samsung,June 2023,0.3,VN,Vietnam,mobile_os
+Samsung,July 2023,0.25,VN,Vietnam,mobile_os
+Samsung,Aug 2023,0.25,VN,Vietnam,mobile_os
+Samsung,Sept 2023,0.27,VN,Vietnam,mobile_os
+Samsung,Oct 2023,0.33,VN,Vietnam,mobile_os
+Samsung,Nov 2023,0.37,VN,Vietnam,mobile_os
+Samsung,Dec 2023,0.4,VN,Vietnam,mobile_os
+Samsung,Jan 2024,0.41,VN,Vietnam,mobile_os
+Samsung,Feb 2024,0.41,VN,Vietnam,mobile_os
+Samsung,Mar 2024,0.5,VN,Vietnam,mobile_os
+Samsung,Apr 2024,0.54,VN,Vietnam,mobile_os
+Samsung,May 2024,0.51,VN,Vietnam,mobile_os
+Samsung,June 2024,0.46,VN,Vietnam,mobile_os
+Samsung,July 2024,0.43,VN,Vietnam,mobile_os
+Samsung,Aug 2024,0.49,VN,Vietnam,mobile_os
+Samsung,Sept 2024,0.49,VN,Vietnam,mobile_os
+Samsung,Oct 2024,0.49,VN,Vietnam,mobile_os
+Samsung,Nov 2024,0.53,VN,Vietnam,mobile_os
+Samsung,Dec 2024,0.5,VN,Vietnam,mobile_os
+Samsung,Jan 2025,0.36,VN,Vietnam,mobile_os
+Unknown,Jan 2023,0.01,VN,Vietnam,mobile_os
+Unknown,Feb 2023,0.01,VN,Vietnam,mobile_os
+Unknown,Mar 2023,0.01,VN,Vietnam,mobile_os
+Unknown,Apr 2023,0.01,VN,Vietnam,mobile_os
+Unknown,May 2023,0.01,VN,Vietnam,mobile_os
+Unknown,June 2023,0.01,VN,Vietnam,mobile_os
+Unknown,July 2023,0.01,VN,Vietnam,mobile_os
+Unknown,Aug 2023,0.01,VN,Vietnam,mobile_os
+Unknown,Sept 2023,0.01,VN,Vietnam,mobile_os
+Unknown,Oct 2023,0.01,VN,Vietnam,mobile_os
+Unknown,Nov 2023,0.01,VN,Vietnam,mobile_os
+Unknown,Dec 2023,0.01,VN,Vietnam,mobile_os
+Unknown,Jan 2024,0.01,VN,Vietnam,mobile_os
+Unknown,Feb 2024,0.01,VN,Vietnam,mobile_os
+Unknown,Mar 2024,0.01,VN,Vietnam,mobile_os
+Unknown,Apr 2024,0.02,VN,Vietnam,mobile_os
+Unknown,May 2024,0.02,VN,Vietnam,mobile_os
+Unknown,June 2024,0.02,VN,Vietnam,mobile_os
+Unknown,July 2024,0.01,VN,Vietnam,mobile_os
+Unknown,Aug 2024,0.02,VN,Vietnam,mobile_os
+Unknown,Sept 2024,0.02,VN,Vietnam,mobile_os
+Unknown,Oct 2024,0.04,VN,Vietnam,mobile_os
+Unknown,Nov 2024,0.02,VN,Vietnam,mobile_os
+Unknown,Dec 2024,0.01,VN,Vietnam,mobile_os
+Unknown,Jan 2025,0.01,VN,Vietnam,mobile_os
+Other,Jan 2023,0.02,VN,Vietnam,mobile_os
+Other,Feb 2023,0.02,VN,Vietnam,mobile_os
+Other,Mar 2023,0.02,VN,Vietnam,mobile_os
+Other,Apr 2023,0.02,VN,Vietnam,mobile_os
+Other,May 2023,0.02,VN,Vietnam,mobile_os
+Other,June 2023,0.02,VN,Vietnam,mobile_os
+Other,July 2023,0.03,VN,Vietnam,mobile_os
+Other,Aug 2023,0.02,VN,Vietnam,mobile_os
+Other,Sept 2023,0.03,VN,Vietnam,mobile_os
+Other,Oct 2023,0.03,VN,Vietnam,mobile_os
+Other,Nov 2023,0.03,VN,Vietnam,mobile_os
+Other,Dec 2023,0.03,VN,Vietnam,mobile_os
+Other,Jan 2024,0.03,VN,Vietnam,mobile_os
+Other,Feb 2024,0.03,VN,Vietnam,mobile_os
+Other,Mar 2024,0.03,VN,Vietnam,mobile_os
+Other,Apr 2024,0.03,VN,Vietnam,mobile_os
+Other,May 2024,0.03,VN,Vietnam,mobile_os
+Other,June 2024,0.02,VN,Vietnam,mobile_os
+Other,July 2024,0.02,VN,Vietnam,mobile_os
+Other,Aug 2024,0.02,VN,Vietnam,mobile_os
+Other,Sept 2024,0.02,VN,Vietnam,mobile_os
+Other,Oct 2024,0.02,VN,Vietnam,mobile_os
+Other,Nov 2024,0.02,VN,Vietnam,mobile_os
+Other,Dec 2024,0.02,VN,Vietnam,mobile_os
+Other,Jan 2025,0.01,VN,Vietnam,mobile_os
+Android,Jan 2023,69.64,MY,Malaysia,mobile_os
+Android,Feb 2023,69.1,MY,Malaysia,mobile_os
+Android,Mar 2023,65.25,MY,Malaysia,mobile_os
+Android,Apr 2023,64.97,MY,Malaysia,mobile_os
+Android,May 2023,63.71,MY,Malaysia,mobile_os
+Android,June 2023,66.41,MY,Malaysia,mobile_os
+Android,July 2023,66.47,MY,Malaysia,mobile_os
+Android,Aug 2023,67.17,MY,Malaysia,mobile_os
+Android,Sept 2023,66.62,MY,Malaysia,mobile_os
+Android,Oct 2023,69.24,MY,Malaysia,mobile_os
+Android,Nov 2023,70.39,MY,Malaysia,mobile_os
+Android,Dec 2023,68.78,MY,Malaysia,mobile_os
+Android,Jan 2024,68.17,MY,Malaysia,mobile_os
+Android,Feb 2024,70.12,MY,Malaysia,mobile_os
+Android,Mar 2024,66.26,MY,Malaysia,mobile_os
+Android,Apr 2024,68.24,MY,Malaysia,mobile_os
+Android,May 2024,70.32,MY,Malaysia,mobile_os
+Android,June 2024,68.35,MY,Malaysia,mobile_os
+Android,July 2024,67.01,MY,Malaysia,mobile_os
+Android,Aug 2024,68.46,MY,Malaysia,mobile_os
+Android,Sept 2024,66.85,MY,Malaysia,mobile_os
+Android,Oct 2024,67.2,MY,Malaysia,mobile_os
+Android,Nov 2024,71.56,MY,Malaysia,mobile_os
+Android,Dec 2024,70.55,MY,Malaysia,mobile_os
+Android,Jan 2025,69.85,MY,Malaysia,mobile_os
+iOS,Jan 2023,28.88,MY,Malaysia,mobile_os
+iOS,Feb 2023,29.09,MY,Malaysia,mobile_os
+iOS,Mar 2023,32.83,MY,Malaysia,mobile_os
+iOS,Apr 2023,32.86,MY,Malaysia,mobile_os
+iOS,May 2023,34.11,MY,Malaysia,mobile_os
+iOS,June 2023,31.85,MY,Malaysia,mobile_os
+iOS,July 2023,32.04,MY,Malaysia,mobile_os
+iOS,Aug 2023,31.39,MY,Malaysia,mobile_os
+iOS,Sept 2023,32.06,MY,Malaysia,mobile_os
+iOS,Oct 2023,29.54,MY,Malaysia,mobile_os
+iOS,Nov 2023,28.41,MY,Malaysia,mobile_os
+iOS,Dec 2023,29.93,MY,Malaysia,mobile_os
+iOS,Jan 2024,30.51,MY,Malaysia,mobile_os
+iOS,Feb 2024,28.73,MY,Malaysia,mobile_os
+iOS,Mar 2024,32.33,MY,Malaysia,mobile_os
+iOS,Apr 2024,30.71,MY,Malaysia,mobile_os
+iOS,May 2024,28.6,MY,Malaysia,mobile_os
+iOS,June 2024,30.56,MY,Malaysia,mobile_os
+iOS,July 2024,31.88,MY,Malaysia,mobile_os
+iOS,Aug 2024,30.58,MY,Malaysia,mobile_os
+iOS,Sept 2024,32.25,MY,Malaysia,mobile_os
+iOS,Oct 2024,31.89,MY,Malaysia,mobile_os
+iOS,Nov 2024,27.56,MY,Malaysia,mobile_os
+iOS,Dec 2024,28.67,MY,Malaysia,mobile_os
+iOS,Jan 2025,29.44,MY,Malaysia,mobile_os
+Samsung,Jan 2023,1.45,MY,Malaysia,mobile_os
+Samsung,Feb 2023,1.79,MY,Malaysia,mobile_os
+Samsung,Mar 2023,1.9,MY,Malaysia,mobile_os
+Samsung,Apr 2023,2.15,MY,Malaysia,mobile_os
+Samsung,May 2023,2.12,MY,Malaysia,mobile_os
+Samsung,June 2023,1.62,MY,Malaysia,mobile_os
+Samsung,July 2023,1.36,MY,Malaysia,mobile_os
+Samsung,Aug 2023,1.31,MY,Malaysia,mobile_os
+Samsung,Sept 2023,1.21,MY,Malaysia,mobile_os
+Samsung,Oct 2023,1.08,MY,Malaysia,mobile_os
+Samsung,Nov 2023,1.08,MY,Malaysia,mobile_os
+Samsung,Dec 2023,1.14,MY,Malaysia,mobile_os
+Samsung,Jan 2024,1.13,MY,Malaysia,mobile_os
+Samsung,Feb 2024,0.96,MY,Malaysia,mobile_os
+Samsung,Mar 2024,1.19,MY,Malaysia,mobile_os
+Samsung,Apr 2024,0.84,MY,Malaysia,mobile_os
+Samsung,May 2024,0.82,MY,Malaysia,mobile_os
+Samsung,June 2024,0.87,MY,Malaysia,mobile_os
+Samsung,July 2024,0.87,MY,Malaysia,mobile_os
+Samsung,Aug 2024,0.7,MY,Malaysia,mobile_os
+Samsung,Sept 2024,0.67,MY,Malaysia,mobile_os
+Samsung,Oct 2024,0.66,MY,Malaysia,mobile_os
+Samsung,Nov 2024,0.56,MY,Malaysia,mobile_os
+Samsung,Dec 2024,0.5,MY,Malaysia,mobile_os
+Samsung,Jan 2025,0.44,MY,Malaysia,mobile_os
+Unknown,Jan 2023,0.01,MY,Malaysia,mobile_os
+Unknown,Feb 2023,0.01,MY,Malaysia,mobile_os
+Unknown,Mar 2023,0.01,MY,Malaysia,mobile_os
+Unknown,Apr 2023,0.01,MY,Malaysia,mobile_os
+Unknown,May 2023,0.04,MY,Malaysia,mobile_os
+Unknown,June 2023,0.1,MY,Malaysia,mobile_os
+Unknown,July 2023,0.11,MY,Malaysia,mobile_os
+Unknown,Aug 2023,0.11,MY,Malaysia,mobile_os
+Unknown,Sept 2023,0.1,MY,Malaysia,mobile_os
+Unknown,Oct 2023,0.11,MY,Malaysia,mobile_os
+Unknown,Nov 2023,0.1,MY,Malaysia,mobile_os
+Unknown,Dec 2023,0.13,MY,Malaysia,mobile_os
+Unknown,Jan 2024,0.15,MY,Malaysia,mobile_os
+Unknown,Feb 2024,0.16,MY,Malaysia,mobile_os
+Unknown,Mar 2024,0.18,MY,Malaysia,mobile_os
+Unknown,Apr 2024,0.18,MY,Malaysia,mobile_os
+Unknown,May 2024,0.24,MY,Malaysia,mobile_os
+Unknown,June 2024,0.19,MY,Malaysia,mobile_os
+Unknown,July 2024,0.21,MY,Malaysia,mobile_os
+Unknown,Aug 2024,0.23,MY,Malaysia,mobile_os
+Unknown,Sept 2024,0.2,MY,Malaysia,mobile_os
+Unknown,Oct 2024,0.21,MY,Malaysia,mobile_os
+Unknown,Nov 2024,0.27,MY,Malaysia,mobile_os
+Unknown,Dec 2024,0.26,MY,Malaysia,mobile_os
+Unknown,Jan 2025,0.25,MY,Malaysia,mobile_os
+Other,Jan 2023,0.02,MY,Malaysia,mobile_os
+Other,Feb 2023,0.01,MY,Malaysia,mobile_os
+Other,Mar 2023,0.01,MY,Malaysia,mobile_os
+Other,Apr 2023,0.01,MY,Malaysia,mobile_os
+Other,May 2023,0.02,MY,Malaysia,mobile_os
+Other,June 2023,0.02,MY,Malaysia,mobile_os
+Other,July 2023,0.01,MY,Malaysia,mobile_os
+Other,Aug 2023,0.01,MY,Malaysia,mobile_os
+Other,Sept 2023,0.01,MY,Malaysia,mobile_os
+Other,Oct 2023,0.02,MY,Malaysia,mobile_os
+Other,Nov 2023,0.02,MY,Malaysia,mobile_os
+Other,Dec 2023,0.02,MY,Malaysia,mobile_os
+Other,Jan 2024,0.03,MY,Malaysia,mobile_os
+Other,Feb 2024,0.02,MY,Malaysia,mobile_os
+Other,Mar 2024,0.04,MY,Malaysia,mobile_os
+Other,Apr 2024,0.02,MY,Malaysia,mobile_os
+Other,May 2024,0.02,MY,Malaysia,mobile_os
+Other,June 2024,0.03,MY,Malaysia,mobile_os
+Other,July 2024,0.03,MY,Malaysia,mobile_os
+Other,Aug 2024,0.03,MY,Malaysia,mobile_os
+Other,Sept 2024,0.02,MY,Malaysia,mobile_os
+Other,Oct 2024,0.04,MY,Malaysia,mobile_os
+Other,Nov 2024,0.04,MY,Malaysia,mobile_os
+Other,Dec 2024,0.02,MY,Malaysia,mobile_os
+Other,Jan 2025,0.03,MY,Malaysia,mobile_os
+Android,Jan 2023,77.23,SG,Singapore,mobile_os
+Android,Feb 2023,76.76,SG,Singapore,mobile_os
+Android,Mar 2023,74.36,SG,Singapore,mobile_os
+Android,Apr 2023,75.25,SG,Singapore,mobile_os
+Android,May 2023,74.1,SG,Singapore,mobile_os
+Android,June 2023,70.97,SG,Singapore,mobile_os
+Android,July 2023,65.73,SG,Singapore,mobile_os
+Android,Aug 2023,66.27,SG,Singapore,mobile_os
+Android,Sept 2023,65.97,SG,Singapore,mobile_os
+Android,Oct 2023,65.47,SG,Singapore,mobile_os
+Android,Nov 2023,62.35,SG,Singapore,mobile_os
+Android,Dec 2023,62.86,SG,Singapore,mobile_os
+Android,Jan 2024,65.26,SG,Singapore,mobile_os
+Android,Feb 2024,65.7,SG,Singapore,mobile_os
+Android,Mar 2024,67.57,SG,Singapore,mobile_os
+Android,Apr 2024,65.68,SG,Singapore,mobile_os
+Android,May 2024,65.76,SG,Singapore,mobile_os
+Android,June 2024,64.99,SG,Singapore,mobile_os
+Android,July 2024,67.77,SG,Singapore,mobile_os
+Android,Aug 2024,68.32,SG,Singapore,mobile_os
+Android,Sept 2024,69.47,SG,Singapore,mobile_os
+Android,Oct 2024,69.2,SG,Singapore,mobile_os
+Android,Nov 2024,67.82,SG,Singapore,mobile_os
+Android,Dec 2024,67.91,SG,Singapore,mobile_os
+Android,Jan 2025,69.71,SG,Singapore,mobile_os
+iOS,Jan 2023,22.12,SG,Singapore,mobile_os
+iOS,Feb 2023,22.54,SG,Singapore,mobile_os
+iOS,Mar 2023,24.82,SG,Singapore,mobile_os
+iOS,Apr 2023,23.88,SG,Singapore,mobile_os
+iOS,May 2023,24.9,SG,Singapore,mobile_os
+iOS,June 2023,27.83,SG,Singapore,mobile_os
+iOS,July 2023,33.03,SG,Singapore,mobile_os
+iOS,Aug 2023,32.54,SG,Singapore,mobile_os
+iOS,Sept 2023,32.88,SG,Singapore,mobile_os
+iOS,Oct 2023,33.26,SG,Singapore,mobile_os
+iOS,Nov 2023,36.18,SG,Singapore,mobile_os
+iOS,Dec 2023,35.69,SG,Singapore,mobile_os
+iOS,Jan 2024,33.39,SG,Singapore,mobile_os
+iOS,Feb 2024,32.99,SG,Singapore,mobile_os
+iOS,Mar 2024,31.21,SG,Singapore,mobile_os
+iOS,Apr 2024,32.98,SG,Singapore,mobile_os
+iOS,May 2024,32.92,SG,Singapore,mobile_os
+iOS,June 2024,33.78,SG,Singapore,mobile_os
+iOS,July 2024,31.11,SG,Singapore,mobile_os
+iOS,Aug 2024,30.61,SG,Singapore,mobile_os
+iOS,Sept 2024,29.65,SG,Singapore,mobile_os
+iOS,Oct 2024,29.97,SG,Singapore,mobile_os
+iOS,Nov 2024,31.32,SG,Singapore,mobile_os
+iOS,Dec 2024,31.33,SG,Singapore,mobile_os
+iOS,Jan 2025,29.91,SG,Singapore,mobile_os
+Samsung,Jan 2023,0.64,SG,Singapore,mobile_os
+Samsung,Feb 2023,0.69,SG,Singapore,mobile_os
+Samsung,Mar 2023,0.8,SG,Singapore,mobile_os
+Samsung,Apr 2023,0.86,SG,Singapore,mobile_os
+Samsung,May 2023,0.98,SG,Singapore,mobile_os
+Samsung,June 2023,1.16,SG,Singapore,mobile_os
+Samsung,July 2023,1.21,SG,Singapore,mobile_os
+Samsung,Aug 2023,1.16,SG,Singapore,mobile_os
+Samsung,Sept 2023,1.12,SG,Singapore,mobile_os
+Samsung,Oct 2023,1.22,SG,Singapore,mobile_os
+Samsung,Nov 2023,1.39,SG,Singapore,mobile_os
+Samsung,Dec 2023,1.39,SG,Singapore,mobile_os
+Samsung,Jan 2024,1.23,SG,Singapore,mobile_os
+Samsung,Feb 2024,1.2,SG,Singapore,mobile_os
+Samsung,Mar 2024,1.13,SG,Singapore,mobile_os
+Samsung,Apr 2024,1.18,SG,Singapore,mobile_os
+Samsung,May 2024,1.2,SG,Singapore,mobile_os
+Samsung,June 2024,1.11,SG,Singapore,mobile_os
+Samsung,July 2024,0.96,SG,Singapore,mobile_os
+Samsung,Aug 2024,0.91,SG,Singapore,mobile_os
+Samsung,Sept 2024,0.78,SG,Singapore,mobile_os
+Samsung,Oct 2024,0.7,SG,Singapore,mobile_os
+Samsung,Nov 2024,0.77,SG,Singapore,mobile_os
+Samsung,Dec 2024,0.69,SG,Singapore,mobile_os
+Samsung,Jan 2025,0.32,SG,Singapore,mobile_os
+Linux,Jan 2023,0.0,SG,Singapore,mobile_os
+Linux,Feb 2023,0.0,SG,Singapore,mobile_os
+Linux,Mar 2023,0.0,SG,Singapore,mobile_os
+Linux,Apr 2023,0.0,SG,Singapore,mobile_os
+Linux,May 2023,0.01,SG,Singapore,mobile_os
+Linux,June 2023,0.02,SG,Singapore,mobile_os
+Linux,July 2023,0.02,SG,Singapore,mobile_os
+Linux,Aug 2023,0.01,SG,Singapore,mobile_os
+Linux,Sept 2023,0.01,SG,Singapore,mobile_os
+Linux,Oct 2023,0.02,SG,Singapore,mobile_os
+Linux,Nov 2023,0.02,SG,Singapore,mobile_os
+Linux,Dec 2023,0.01,SG,Singapore,mobile_os
+Linux,Jan 2024,0.02,SG,Singapore,mobile_os
+Linux,Feb 2024,0.02,SG,Singapore,mobile_os
+Linux,Mar 2024,0.03,SG,Singapore,mobile_os
+Linux,Apr 2024,0.04,SG,Singapore,mobile_os
+Linux,May 2024,0.05,SG,Singapore,mobile_os
+Linux,June 2024,0.03,SG,Singapore,mobile_os
+Linux,July 2024,0.03,SG,Singapore,mobile_os
+Linux,Aug 2024,0.04,SG,Singapore,mobile_os
+Linux,Sept 2024,0.05,SG,Singapore,mobile_os
+Linux,Oct 2024,0.05,SG,Singapore,mobile_os
+Linux,Nov 2024,0.05,SG,Singapore,mobile_os
+Linux,Dec 2024,0.04,SG,Singapore,mobile_os
+Linux,Jan 2025,0.04,SG,Singapore,mobile_os
+Unknown,Jan 2023,0.0,SG,Singapore,mobile_os
+Unknown,Feb 2023,0.0,SG,Singapore,mobile_os
+Unknown,Mar 2023,0.0,SG,Singapore,mobile_os
+Unknown,Apr 2023,0.0,SG,Singapore,mobile_os
+Unknown,May 2023,0.0,SG,Singapore,mobile_os
+Unknown,June 2023,0.01,SG,Singapore,mobile_os
+Unknown,July 2023,0.01,SG,Singapore,mobile_os
+Unknown,Aug 2023,0.0,SG,Singapore,mobile_os
+Unknown,Sept 2023,0.01,SG,Singapore,mobile_os
+Unknown,Oct 2023,0.01,SG,Singapore,mobile_os
+Unknown,Nov 2023,0.02,SG,Singapore,mobile_os
+Unknown,Dec 2023,0.03,SG,Singapore,mobile_os
+Unknown,Jan 2024,0.04,SG,Singapore,mobile_os
+Unknown,Feb 2024,0.03,SG,Singapore,mobile_os
+Unknown,Mar 2024,0.02,SG,Singapore,mobile_os
+Unknown,Apr 2024,0.04,SG,Singapore,mobile_os
+Unknown,May 2024,0.03,SG,Singapore,mobile_os
+Unknown,June 2024,0.03,SG,Singapore,mobile_os
+Unknown,July 2024,0.04,SG,Singapore,mobile_os
+Unknown,Aug 2024,0.04,SG,Singapore,mobile_os
+Unknown,Sept 2024,0.01,SG,Singapore,mobile_os
+Unknown,Oct 2024,0.02,SG,Singapore,mobile_os
+Unknown,Nov 2024,0.01,SG,Singapore,mobile_os
+Unknown,Dec 2024,0.02,SG,Singapore,mobile_os
+Unknown,Jan 2025,0.01,SG,Singapore,mobile_os
+Other,Jan 2023,0.01,SG,Singapore,mobile_os
+Other,Feb 2023,0.01,SG,Singapore,mobile_os
+Other,Mar 2023,0.01,SG,Singapore,mobile_os
+Other,Apr 2023,0.01,SG,Singapore,mobile_os
+Other,May 2023,0.01,SG,Singapore,mobile_os
+Other,June 2023,0.01,SG,Singapore,mobile_os
+Other,July 2023,0.01,SG,Singapore,mobile_os
+Other,Aug 2023,0.01,SG,Singapore,mobile_os
+Other,Sept 2023,0.01,SG,Singapore,mobile_os
+Other,Oct 2023,0.02,SG,Singapore,mobile_os
+Other,Nov 2023,0.03,SG,Singapore,mobile_os
+Other,Dec 2023,0.03,SG,Singapore,mobile_os
+Other,Jan 2024,0.07,SG,Singapore,mobile_os
+Other,Feb 2024,0.06,SG,Singapore,mobile_os
+Other,Mar 2024,0.04,SG,Singapore,mobile_os
+Other,Apr 2024,0.08,SG,Singapore,mobile_os
+Other,May 2024,0.04,SG,Singapore,mobile_os
+Other,June 2024,0.06,SG,Singapore,mobile_os
+Other,July 2024,0.09,SG,Singapore,mobile_os
+Other,Aug 2024,0.07,SG,Singapore,mobile_os
+Other,Sept 2024,0.04,SG,Singapore,mobile_os
+Other,Oct 2024,0.06,SG,Singapore,mobile_os
+Other,Nov 2024,0.03,SG,Singapore,mobile_os
+Other,Dec 2024,0.01,SG,Singapore,mobile_os
+Other,Jan 2025,0.01,SG,Singapore,mobile_os
+iOS,Jan 2023,58.24,AU,Australia,mobile_os
+iOS,Feb 2023,57.7,AU,Australia,mobile_os
+iOS,Mar 2023,58.39,AU,Australia,mobile_os
+iOS,Apr 2023,61.14,AU,Australia,mobile_os
+iOS,May 2023,62.42,AU,Australia,mobile_os
+iOS,June 2023,58.9,AU,Australia,mobile_os
+iOS,July 2023,58.79,AU,Australia,mobile_os
+iOS,Aug 2023,59.53,AU,Australia,mobile_os
+iOS,Sept 2023,60.9,AU,Australia,mobile_os
+iOS,Oct 2023,61.43,AU,Australia,mobile_os
+iOS,Nov 2023,60.49,AU,Australia,mobile_os
+iOS,Dec 2023,58.95,AU,Australia,mobile_os
+iOS,Jan 2024,60.0,AU,Australia,mobile_os
+iOS,Feb 2024,58.42,AU,Australia,mobile_os
+iOS,Mar 2024,57.89,AU,Australia,mobile_os
+iOS,Apr 2024,57.35,AU,Australia,mobile_os
+iOS,May 2024,55.85,AU,Australia,mobile_os
+iOS,June 2024,54.12,AU,Australia,mobile_os
+iOS,July 2024,52.77,AU,Australia,mobile_os
+iOS,Aug 2024,54.93,AU,Australia,mobile_os
+iOS,Sept 2024,55.34,AU,Australia,mobile_os
+iOS,Oct 2024,56.62,AU,Australia,mobile_os
+iOS,Nov 2024,54.45,AU,Australia,mobile_os
+iOS,Dec 2024,54.5,AU,Australia,mobile_os
+iOS,Jan 2025,55.65,AU,Australia,mobile_os
+Android,Jan 2023,40.81,AU,Australia,mobile_os
+Android,Feb 2023,41.35,AU,Australia,mobile_os
+Android,Mar 2023,40.62,AU,Australia,mobile_os
+Android,Apr 2023,37.77,AU,Australia,mobile_os
+Android,May 2023,36.53,AU,Australia,mobile_os
+Android,June 2023,40.14,AU,Australia,mobile_os
+Android,July 2023,40.16,AU,Australia,mobile_os
+Android,Aug 2023,39.37,AU,Australia,mobile_os
+Android,Sept 2023,38.11,AU,Australia,mobile_os
+Android,Oct 2023,37.68,AU,Australia,mobile_os
+Android,Nov 2023,38.59,AU,Australia,mobile_os
+Android,Dec 2023,40.02,AU,Australia,mobile_os
+Android,Jan 2024,39.0,AU,Australia,mobile_os
+Android,Feb 2024,40.51,AU,Australia,mobile_os
+Android,Mar 2024,41.06,AU,Australia,mobile_os
+Android,Apr 2024,41.63,AU,Australia,mobile_os
+Android,May 2024,43.19,AU,Australia,mobile_os
+Android,June 2024,44.91,AU,Australia,mobile_os
+Android,July 2024,46.21,AU,Australia,mobile_os
+Android,Aug 2024,44.04,AU,Australia,mobile_os
+Android,Sept 2024,43.79,AU,Australia,mobile_os
+Android,Oct 2024,42.6,AU,Australia,mobile_os
+Android,Nov 2024,44.76,AU,Australia,mobile_os
+Android,Dec 2024,44.68,AU,Australia,mobile_os
+Android,Jan 2025,43.52,AU,Australia,mobile_os
+Samsung,Jan 2023,0.87,AU,Australia,mobile_os
+Samsung,Feb 2023,0.86,AU,Australia,mobile_os
+Samsung,Mar 2023,0.87,AU,Australia,mobile_os
+Samsung,Apr 2023,0.98,AU,Australia,mobile_os
+Samsung,May 2023,0.94,AU,Australia,mobile_os
+Samsung,June 2023,0.85,AU,Australia,mobile_os
+Samsung,July 2023,0.94,AU,Australia,mobile_os
+Samsung,Aug 2023,0.98,AU,Australia,mobile_os
+Samsung,Sept 2023,0.86,AU,Australia,mobile_os
+Samsung,Oct 2023,0.8,AU,Australia,mobile_os
+Samsung,Nov 2023,0.85,AU,Australia,mobile_os
+Samsung,Dec 2023,0.93,AU,Australia,mobile_os
+Samsung,Jan 2024,0.91,AU,Australia,mobile_os
+Samsung,Feb 2024,0.94,AU,Australia,mobile_os
+Samsung,Mar 2024,0.94,AU,Australia,mobile_os
+Samsung,Apr 2024,0.91,AU,Australia,mobile_os
+Samsung,May 2024,0.86,AU,Australia,mobile_os
+Samsung,June 2024,0.86,AU,Australia,mobile_os
+Samsung,July 2024,0.91,AU,Australia,mobile_os
+Samsung,Aug 2024,0.88,AU,Australia,mobile_os
+Samsung,Sept 2024,0.7,AU,Australia,mobile_os
+Samsung,Oct 2024,0.67,AU,Australia,mobile_os
+Samsung,Nov 2024,0.72,AU,Australia,mobile_os
+Samsung,Dec 2024,0.78,AU,Australia,mobile_os
+Samsung,Jan 2025,0.79,AU,Australia,mobile_os
+Windows Phone,Jan 2023,0.03,AU,Australia,mobile_os
+Windows Phone,Feb 2023,0.04,AU,Australia,mobile_os
+Windows Phone,Mar 2023,0.05,AU,Australia,mobile_os
+Windows Phone,Apr 2023,0.06,AU,Australia,mobile_os
+Windows Phone,May 2023,0.05,AU,Australia,mobile_os
+Windows Phone,June 2023,0.05,AU,Australia,mobile_os
+Windows Phone,July 2023,0.05,AU,Australia,mobile_os
+Windows Phone,Aug 2023,0.05,AU,Australia,mobile_os
+Windows Phone,Sept 2023,0.05,AU,Australia,mobile_os
+Windows Phone,Oct 2023,0.03,AU,Australia,mobile_os
+Windows Phone,Nov 2023,0.03,AU,Australia,mobile_os
+Windows Phone,Dec 2023,0.03,AU,Australia,mobile_os
+Windows Phone,Jan 2024,0.04,AU,Australia,mobile_os
+Windows Phone,Feb 2024,0.04,AU,Australia,mobile_os
+Windows Phone,Mar 2024,0.04,AU,Australia,mobile_os
+Windows Phone,Apr 2024,0.04,AU,Australia,mobile_os
+Windows Phone,May 2024,0.04,AU,Australia,mobile_os
+Windows Phone,June 2024,0.04,AU,Australia,mobile_os
+Windows Phone,July 2024,0.04,AU,Australia,mobile_os
+Windows Phone,Aug 2024,0.07,AU,Australia,mobile_os
+Windows Phone,Sept 2024,0.07,AU,Australia,mobile_os
+Windows Phone,Oct 2024,0.04,AU,Australia,mobile_os
+Windows Phone,Nov 2024,0.02,AU,Australia,mobile_os
+Windows Phone,Dec 2024,0.01,AU,Australia,mobile_os
+Windows Phone,Jan 2025,0.01,AU,Australia,mobile_os
+Win10,Jan 2023,0.02,AU,Australia,mobile_os
+Win10,Feb 2023,0.02,AU,Australia,mobile_os
+Win10,Mar 2023,0.02,AU,Australia,mobile_os
+Win10,Apr 2023,0.02,AU,Australia,mobile_os
+Win10,May 2023,0.01,AU,Australia,mobile_os
+Win10,June 2023,0.02,AU,Australia,mobile_os
+Win10,July 2023,0.01,AU,Australia,mobile_os
+Win10,Aug 2023,0.02,AU,Australia,mobile_os
+Win10,Sept 2023,0.02,AU,Australia,mobile_os
+Win10,Oct 2023,0.02,AU,Australia,mobile_os
+Win10,Nov 2023,0.01,AU,Australia,mobile_os
+Win10,Dec 2023,0.02,AU,Australia,mobile_os
+Win10,Jan 2024,0.02,AU,Australia,mobile_os
+Win10,Feb 2024,0.01,AU,Australia,mobile_os
+Win10,Mar 2024,0.01,AU,Australia,mobile_os
+Win10,Apr 2024,0.01,AU,Australia,mobile_os
+Win10,May 2024,0.01,AU,Australia,mobile_os
+Win10,June 2024,0.01,AU,Australia,mobile_os
+Win10,July 2024,0.01,AU,Australia,mobile_os
+Win10,Aug 2024,0.01,AU,Australia,mobile_os
+Win10,Sept 2024,0.01,AU,Australia,mobile_os
+Win10,Oct 2024,0.01,AU,Australia,mobile_os
+Win10,Nov 2024,0.01,AU,Australia,mobile_os
+Win10,Dec 2024,0.01,AU,Australia,mobile_os
+Win10,Jan 2025,0.01,AU,Australia,mobile_os
+Other,Jan 2023,0.03,AU,Australia,mobile_os
+Other,Feb 2023,0.03,AU,Australia,mobile_os
+Other,Mar 2023,0.04,AU,Australia,mobile_os
+Other,Apr 2023,0.04,AU,Australia,mobile_os
+Other,May 2023,0.05,AU,Australia,mobile_os
+Other,June 2023,0.05,AU,Australia,mobile_os
+Other,July 2023,0.05,AU,Australia,mobile_os
+Other,Aug 2023,0.05,AU,Australia,mobile_os
+Other,Sept 2023,0.06,AU,Australia,mobile_os
+Other,Oct 2023,0.04,AU,Australia,mobile_os
+Other,Nov 2023,0.04,AU,Australia,mobile_os
+Other,Dec 2023,0.04,AU,Australia,mobile_os
+Other,Jan 2024,0.05,AU,Australia,mobile_os
+Other,Feb 2024,0.07,AU,Australia,mobile_os
+Other,Mar 2024,0.06,AU,Australia,mobile_os
+Other,Apr 2024,0.05,AU,Australia,mobile_os
+Other,May 2024,0.05,AU,Australia,mobile_os
+Other,June 2024,0.05,AU,Australia,mobile_os
+Other,July 2024,0.05,AU,Australia,mobile_os
+Other,Aug 2024,0.07,AU,Australia,mobile_os
+Other,Sept 2024,0.09,AU,Australia,mobile_os
+Other,Oct 2024,0.05,AU,Australia,mobile_os
+Other,Nov 2024,0.04,AU,Australia,mobile_os
+Other,Dec 2024,0.03,AU,Australia,mobile_os
+Other,Jan 2025,0.03,AU,Australia,mobile_os
+Android,Jan 2023,94.62,PK,Pakistan,mobile_os
+Android,Feb 2023,94.22,PK,Pakistan,mobile_os
+Android,Mar 2023,93.78,PK,Pakistan,mobile_os
+Android,Apr 2023,93.23,PK,Pakistan,mobile_os
+Android,May 2023,92.56,PK,Pakistan,mobile_os
+Android,June 2023,93.4,PK,Pakistan,mobile_os
+Android,July 2023,94.15,PK,Pakistan,mobile_os
+Android,Aug 2023,94.8,PK,Pakistan,mobile_os
+Android,Sept 2023,94.11,PK,Pakistan,mobile_os
+Android,Oct 2023,93.54,PK,Pakistan,mobile_os
+Android,Nov 2023,93.89,PK,Pakistan,mobile_os
+Android,Dec 2023,94.85,PK,Pakistan,mobile_os
+Android,Jan 2024,94.93,PK,Pakistan,mobile_os
+Android,Feb 2024,94.57,PK,Pakistan,mobile_os
+Android,Mar 2024,94.2,PK,Pakistan,mobile_os
+Android,Apr 2024,95.14,PK,Pakistan,mobile_os
+Android,May 2024,95.21,PK,Pakistan,mobile_os
+Android,June 2024,95.54,PK,Pakistan,mobile_os
+Android,July 2024,94.93,PK,Pakistan,mobile_os
+Android,Aug 2024,95.2,PK,Pakistan,mobile_os
+Android,Sept 2024,95.35,PK,Pakistan,mobile_os
+Android,Oct 2024,95.26,PK,Pakistan,mobile_os
+Android,Nov 2024,95.16,PK,Pakistan,mobile_os
+Android,Dec 2024,94.79,PK,Pakistan,mobile_os
+Android,Jan 2025,94.87,PK,Pakistan,mobile_os
+iOS,Jan 2023,4.9,PK,Pakistan,mobile_os
+iOS,Feb 2023,5.37,PK,Pakistan,mobile_os
+iOS,Mar 2023,5.7,PK,Pakistan,mobile_os
+iOS,Apr 2023,6.23,PK,Pakistan,mobile_os
+iOS,May 2023,6.78,PK,Pakistan,mobile_os
+iOS,June 2023,6.0,PK,Pakistan,mobile_os
+iOS,July 2023,5.36,PK,Pakistan,mobile_os
+iOS,Aug 2023,4.79,PK,Pakistan,mobile_os
+iOS,Sept 2023,5.47,PK,Pakistan,mobile_os
+iOS,Oct 2023,5.99,PK,Pakistan,mobile_os
+iOS,Nov 2023,5.69,PK,Pakistan,mobile_os
+iOS,Dec 2023,4.62,PK,Pakistan,mobile_os
+iOS,Jan 2024,4.57,PK,Pakistan,mobile_os
+iOS,Feb 2024,4.82,PK,Pakistan,mobile_os
+iOS,Mar 2024,5.1,PK,Pakistan,mobile_os
+iOS,Apr 2024,4.35,PK,Pakistan,mobile_os
+iOS,May 2024,4.36,PK,Pakistan,mobile_os
+iOS,June 2024,4.11,PK,Pakistan,mobile_os
+iOS,July 2024,4.66,PK,Pakistan,mobile_os
+iOS,Aug 2024,4.38,PK,Pakistan,mobile_os
+iOS,Sept 2024,4.23,PK,Pakistan,mobile_os
+iOS,Oct 2024,4.35,PK,Pakistan,mobile_os
+iOS,Nov 2024,4.4,PK,Pakistan,mobile_os
+iOS,Dec 2024,4.79,PK,Pakistan,mobile_os
+iOS,Jan 2025,4.66,PK,Pakistan,mobile_os
+Nokia Unknown,Jan 2023,0.15,PK,Pakistan,mobile_os
+Nokia Unknown,Feb 2023,0.13,PK,Pakistan,mobile_os
+Nokia Unknown,Mar 2023,0.17,PK,Pakistan,mobile_os
+Nokia Unknown,Apr 2023,0.17,PK,Pakistan,mobile_os
+Nokia Unknown,May 2023,0.16,PK,Pakistan,mobile_os
+Nokia Unknown,June 2023,0.2,PK,Pakistan,mobile_os
+Nokia Unknown,July 2023,0.17,PK,Pakistan,mobile_os
+Nokia Unknown,Aug 2023,0.14,PK,Pakistan,mobile_os
+Nokia Unknown,Sept 2023,0.14,PK,Pakistan,mobile_os
+Nokia Unknown,Oct 2023,0.11,PK,Pakistan,mobile_os
+Nokia Unknown,Nov 2023,0.11,PK,Pakistan,mobile_os
+Nokia Unknown,Dec 2023,0.15,PK,Pakistan,mobile_os
+Nokia Unknown,Jan 2024,0.14,PK,Pakistan,mobile_os
+Nokia Unknown,Feb 2024,0.17,PK,Pakistan,mobile_os
+Nokia Unknown,Mar 2024,0.19,PK,Pakistan,mobile_os
+Nokia Unknown,Apr 2024,0.16,PK,Pakistan,mobile_os
+Nokia Unknown,May 2024,0.14,PK,Pakistan,mobile_os
+Nokia Unknown,June 2024,0.11,PK,Pakistan,mobile_os
+Nokia Unknown,July 2024,0.13,PK,Pakistan,mobile_os
+Nokia Unknown,Aug 2024,0.11,PK,Pakistan,mobile_os
+Nokia Unknown,Sept 2024,0.11,PK,Pakistan,mobile_os
+Nokia Unknown,Oct 2024,0.13,PK,Pakistan,mobile_os
+Nokia Unknown,Nov 2024,0.15,PK,Pakistan,mobile_os
+Nokia Unknown,Dec 2024,0.12,PK,Pakistan,mobile_os
+Nokia Unknown,Jan 2025,0.13,PK,Pakistan,mobile_os
+KaiOS,Jan 2023,0.1,PK,Pakistan,mobile_os
+KaiOS,Feb 2023,0.1,PK,Pakistan,mobile_os
+KaiOS,Mar 2023,0.11,PK,Pakistan,mobile_os
+KaiOS,Apr 2023,0.12,PK,Pakistan,mobile_os
+KaiOS,May 2023,0.21,PK,Pakistan,mobile_os
+KaiOS,June 2023,0.16,PK,Pakistan,mobile_os
+KaiOS,July 2023,0.12,PK,Pakistan,mobile_os
+KaiOS,Aug 2023,0.1,PK,Pakistan,mobile_os
+KaiOS,Sept 2023,0.1,PK,Pakistan,mobile_os
+KaiOS,Oct 2023,0.1,PK,Pakistan,mobile_os
+KaiOS,Nov 2023,0.09,PK,Pakistan,mobile_os
+KaiOS,Dec 2023,0.16,PK,Pakistan,mobile_os
+KaiOS,Jan 2024,0.14,PK,Pakistan,mobile_os
+KaiOS,Feb 2024,0.16,PK,Pakistan,mobile_os
+KaiOS,Mar 2024,0.13,PK,Pakistan,mobile_os
+KaiOS,Apr 2024,0.11,PK,Pakistan,mobile_os
+KaiOS,May 2024,0.1,PK,Pakistan,mobile_os
+KaiOS,June 2024,0.11,PK,Pakistan,mobile_os
+KaiOS,July 2024,0.11,PK,Pakistan,mobile_os
+KaiOS,Aug 2024,0.13,PK,Pakistan,mobile_os
+KaiOS,Sept 2024,0.14,PK,Pakistan,mobile_os
+KaiOS,Oct 2024,0.1,PK,Pakistan,mobile_os
+KaiOS,Nov 2024,0.12,PK,Pakistan,mobile_os
+KaiOS,Dec 2024,0.12,PK,Pakistan,mobile_os
+KaiOS,Jan 2025,0.19,PK,Pakistan,mobile_os
+Unknown,Jan 2023,0.09,PK,Pakistan,mobile_os
+Unknown,Feb 2023,0.07,PK,Pakistan,mobile_os
+Unknown,Mar 2023,0.09,PK,Pakistan,mobile_os
+Unknown,Apr 2023,0.08,PK,Pakistan,mobile_os
+Unknown,May 2023,0.07,PK,Pakistan,mobile_os
+Unknown,June 2023,0.1,PK,Pakistan,mobile_os
+Unknown,July 2023,0.09,PK,Pakistan,mobile_os
+Unknown,Aug 2023,0.07,PK,Pakistan,mobile_os
+Unknown,Sept 2023,0.07,PK,Pakistan,mobile_os
+Unknown,Oct 2023,0.05,PK,Pakistan,mobile_os
+Unknown,Nov 2023,0.05,PK,Pakistan,mobile_os
+Unknown,Dec 2023,0.09,PK,Pakistan,mobile_os
+Unknown,Jan 2024,0.09,PK,Pakistan,mobile_os
+Unknown,Feb 2024,0.11,PK,Pakistan,mobile_os
+Unknown,Mar 2024,0.11,PK,Pakistan,mobile_os
+Unknown,Apr 2024,0.08,PK,Pakistan,mobile_os
+Unknown,May 2024,0.07,PK,Pakistan,mobile_os
+Unknown,June 2024,0.05,PK,Pakistan,mobile_os
+Unknown,July 2024,0.07,PK,Pakistan,mobile_os
+Unknown,Aug 2024,0.06,PK,Pakistan,mobile_os
+Unknown,Sept 2024,0.06,PK,Pakistan,mobile_os
+Unknown,Oct 2024,0.06,PK,Pakistan,mobile_os
+Unknown,Nov 2024,0.08,PK,Pakistan,mobile_os
+Unknown,Dec 2024,0.08,PK,Pakistan,mobile_os
+Unknown,Jan 2025,0.07,PK,Pakistan,mobile_os
+Samsung,Jan 2023,0.08,PK,Pakistan,mobile_os
+Samsung,Feb 2023,0.06,PK,Pakistan,mobile_os
+Samsung,Mar 2023,0.08,PK,Pakistan,mobile_os
+Samsung,Apr 2023,0.11,PK,Pakistan,mobile_os
+Samsung,May 2023,0.18,PK,Pakistan,mobile_os
+Samsung,June 2023,0.07,PK,Pakistan,mobile_os
+Samsung,July 2023,0.05,PK,Pakistan,mobile_os
+Samsung,Aug 2023,0.05,PK,Pakistan,mobile_os
+Samsung,Sept 2023,0.06,PK,Pakistan,mobile_os
+Samsung,Oct 2023,0.15,PK,Pakistan,mobile_os
+Samsung,Nov 2023,0.13,PK,Pakistan,mobile_os
+Samsung,Dec 2023,0.05,PK,Pakistan,mobile_os
+Samsung,Jan 2024,0.05,PK,Pakistan,mobile_os
+Samsung,Feb 2024,0.09,PK,Pakistan,mobile_os
+Samsung,Mar 2024,0.16,PK,Pakistan,mobile_os
+Samsung,Apr 2024,0.09,PK,Pakistan,mobile_os
+Samsung,May 2024,0.05,PK,Pakistan,mobile_os
+Samsung,June 2024,0.04,PK,Pakistan,mobile_os
+Samsung,July 2024,0.04,PK,Pakistan,mobile_os
+Samsung,Aug 2024,0.07,PK,Pakistan,mobile_os
+Samsung,Sept 2024,0.04,PK,Pakistan,mobile_os
+Samsung,Oct 2024,0.04,PK,Pakistan,mobile_os
+Samsung,Nov 2024,0.04,PK,Pakistan,mobile_os
+Samsung,Dec 2024,0.04,PK,Pakistan,mobile_os
+Samsung,Jan 2025,0.03,PK,Pakistan,mobile_os
+Series 40,Jan 2023,0.04,PK,Pakistan,mobile_os
+Series 40,Feb 2023,0.04,PK,Pakistan,mobile_os
+Series 40,Mar 2023,0.04,PK,Pakistan,mobile_os
+Series 40,Apr 2023,0.04,PK,Pakistan,mobile_os
+Series 40,May 2023,0.04,PK,Pakistan,mobile_os
+Series 40,June 2023,0.05,PK,Pakistan,mobile_os
+Series 40,July 2023,0.05,PK,Pakistan,mobile_os
+Series 40,Aug 2023,0.04,PK,Pakistan,mobile_os
+Series 40,Sept 2023,0.03,PK,Pakistan,mobile_os
+Series 40,Oct 2023,0.03,PK,Pakistan,mobile_os
+Series 40,Nov 2023,0.03,PK,Pakistan,mobile_os
+Series 40,Dec 2023,0.05,PK,Pakistan,mobile_os
+Series 40,Jan 2024,0.05,PK,Pakistan,mobile_os
+Series 40,Feb 2024,0.05,PK,Pakistan,mobile_os
+Series 40,Mar 2024,0.07,PK,Pakistan,mobile_os
+Series 40,Apr 2024,0.04,PK,Pakistan,mobile_os
+Series 40,May 2024,0.03,PK,Pakistan,mobile_os
+Series 40,June 2024,0.03,PK,Pakistan,mobile_os
+Series 40,July 2024,0.04,PK,Pakistan,mobile_os
+Series 40,Aug 2024,0.03,PK,Pakistan,mobile_os
+Series 40,Sept 2024,0.03,PK,Pakistan,mobile_os
+Series 40,Oct 2024,0.03,PK,Pakistan,mobile_os
+Series 40,Nov 2024,0.04,PK,Pakistan,mobile_os
+Series 40,Dec 2024,0.03,PK,Pakistan,mobile_os
+Series 40,Jan 2025,0.03,PK,Pakistan,mobile_os
+Other,Jan 2023,0.03,PK,Pakistan,mobile_os
+Other,Feb 2023,0.02,PK,Pakistan,mobile_os
+Other,Mar 2023,0.02,PK,Pakistan,mobile_os
+Other,Apr 2023,0.02,PK,Pakistan,mobile_os
+Other,May 2023,0.02,PK,Pakistan,mobile_os
+Other,June 2023,0.03,PK,Pakistan,mobile_os
+Other,July 2023,0.02,PK,Pakistan,mobile_os
+Other,Aug 2023,0.02,PK,Pakistan,mobile_os
+Other,Sept 2023,0.02,PK,Pakistan,mobile_os
+Other,Oct 2023,0.02,PK,Pakistan,mobile_os
+Other,Nov 2023,0.02,PK,Pakistan,mobile_os
+Other,Dec 2023,0.03,PK,Pakistan,mobile_os
+Other,Jan 2024,0.03,PK,Pakistan,mobile_os
+Other,Feb 2024,0.04,PK,Pakistan,mobile_os
+Other,Mar 2024,0.04,PK,Pakistan,mobile_os
+Other,Apr 2024,0.03,PK,Pakistan,mobile_os
+Other,May 2024,0.03,PK,Pakistan,mobile_os
+Other,June 2024,0.02,PK,Pakistan,mobile_os
+Other,July 2024,0.02,PK,Pakistan,mobile_os
+Other,Aug 2024,0.02,PK,Pakistan,mobile_os
+Other,Sept 2024,0.02,PK,Pakistan,mobile_os
+Other,Oct 2024,0.03,PK,Pakistan,mobile_os
+Other,Nov 2024,0.02,PK,Pakistan,mobile_os
+Other,Dec 2024,0.02,PK,Pakistan,mobile_os
+Other,Jan 2025,0.02,PK,Pakistan,mobile_os
+Android,Jan 2023,96.0,BD,Bangladesh,mobile_os
+Android,Feb 2023,96.13,BD,Bangladesh,mobile_os
+Android,Mar 2023,95.71,BD,Bangladesh,mobile_os
+Android,Apr 2023,95.45,BD,Bangladesh,mobile_os
+Android,May 2023,95.36,BD,Bangladesh,mobile_os
+Android,June 2023,95.8,BD,Bangladesh,mobile_os
+Android,July 2023,95.68,BD,Bangladesh,mobile_os
+Android,Aug 2023,95.87,BD,Bangladesh,mobile_os
+Android,Sept 2023,95.42,BD,Bangladesh,mobile_os
+Android,Oct 2023,95.64,BD,Bangladesh,mobile_os
+Android,Nov 2023,94.78,BD,Bangladesh,mobile_os
+Android,Dec 2023,95.03,BD,Bangladesh,mobile_os
+Android,Jan 2024,95.36,BD,Bangladesh,mobile_os
+Android,Feb 2024,95.23,BD,Bangladesh,mobile_os
+Android,Mar 2024,94.33,BD,Bangladesh,mobile_os
+Android,Apr 2024,95.01,BD,Bangladesh,mobile_os
+Android,May 2024,94.65,BD,Bangladesh,mobile_os
+Android,June 2024,95.04,BD,Bangladesh,mobile_os
+Android,July 2024,94.93,BD,Bangladesh,mobile_os
+Android,Aug 2024,95.58,BD,Bangladesh,mobile_os
+Android,Sept 2024,94.94,BD,Bangladesh,mobile_os
+Android,Oct 2024,95.21,BD,Bangladesh,mobile_os
+Android,Nov 2024,96.02,BD,Bangladesh,mobile_os
+Android,Dec 2024,96.17,BD,Bangladesh,mobile_os
+Android,Jan 2025,95.53,BD,Bangladesh,mobile_os
+iOS,Jan 2023,3.54,BD,Bangladesh,mobile_os
+iOS,Feb 2023,3.42,BD,Bangladesh,mobile_os
+iOS,Mar 2023,3.82,BD,Bangladesh,mobile_os
+iOS,Apr 2023,4.09,BD,Bangladesh,mobile_os
+iOS,May 2023,4.15,BD,Bangladesh,mobile_os
+iOS,June 2023,3.77,BD,Bangladesh,mobile_os
+iOS,July 2023,3.94,BD,Bangladesh,mobile_os
+iOS,Aug 2023,3.86,BD,Bangladesh,mobile_os
+iOS,Sept 2023,4.31,BD,Bangladesh,mobile_os
+iOS,Oct 2023,4.08,BD,Bangladesh,mobile_os
+iOS,Nov 2023,4.97,BD,Bangladesh,mobile_os
+iOS,Dec 2023,4.72,BD,Bangladesh,mobile_os
+iOS,Jan 2024,4.42,BD,Bangladesh,mobile_os
+iOS,Feb 2024,4.55,BD,Bangladesh,mobile_os
+iOS,Mar 2024,5.38,BD,Bangladesh,mobile_os
+iOS,Apr 2024,4.75,BD,Bangladesh,mobile_os
+iOS,May 2024,5.14,BD,Bangladesh,mobile_os
+iOS,June 2024,4.8,BD,Bangladesh,mobile_os
+iOS,July 2024,4.9,BD,Bangladesh,mobile_os
+iOS,Aug 2024,4.22,BD,Bangladesh,mobile_os
+iOS,Sept 2024,4.84,BD,Bangladesh,mobile_os
+iOS,Oct 2024,4.58,BD,Bangladesh,mobile_os
+iOS,Nov 2024,3.82,BD,Bangladesh,mobile_os
+iOS,Dec 2024,3.68,BD,Bangladesh,mobile_os
+iOS,Jan 2025,4.32,BD,Bangladesh,mobile_os
+Unknown,Jan 2023,0.23,BD,Bangladesh,mobile_os
+Unknown,Feb 2023,0.25,BD,Bangladesh,mobile_os
+Unknown,Mar 2023,0.25,BD,Bangladesh,mobile_os
+Unknown,Apr 2023,0.22,BD,Bangladesh,mobile_os
+Unknown,May 2023,0.21,BD,Bangladesh,mobile_os
+Unknown,June 2023,0.19,BD,Bangladesh,mobile_os
+Unknown,July 2023,0.16,BD,Bangladesh,mobile_os
+Unknown,Aug 2023,0.12,BD,Bangladesh,mobile_os
+Unknown,Sept 2023,0.1,BD,Bangladesh,mobile_os
+Unknown,Oct 2023,0.11,BD,Bangladesh,mobile_os
+Unknown,Nov 2023,0.11,BD,Bangladesh,mobile_os
+Unknown,Dec 2023,0.1,BD,Bangladesh,mobile_os
+Unknown,Jan 2024,0.09,BD,Bangladesh,mobile_os
+Unknown,Feb 2024,0.08,BD,Bangladesh,mobile_os
+Unknown,Mar 2024,0.13,BD,Bangladesh,mobile_os
+Unknown,Apr 2024,0.08,BD,Bangladesh,mobile_os
+Unknown,May 2024,0.1,BD,Bangladesh,mobile_os
+Unknown,June 2024,0.06,BD,Bangladesh,mobile_os
+Unknown,July 2024,0.06,BD,Bangladesh,mobile_os
+Unknown,Aug 2024,0.07,BD,Bangladesh,mobile_os
+Unknown,Sept 2024,0.08,BD,Bangladesh,mobile_os
+Unknown,Oct 2024,0.09,BD,Bangladesh,mobile_os
+Unknown,Nov 2024,0.06,BD,Bangladesh,mobile_os
+Unknown,Dec 2024,0.05,BD,Bangladesh,mobile_os
+Unknown,Jan 2025,0.07,BD,Bangladesh,mobile_os
+Samsung,Jan 2023,0.11,BD,Bangladesh,mobile_os
+Samsung,Feb 2023,0.1,BD,Bangladesh,mobile_os
+Samsung,Mar 2023,0.1,BD,Bangladesh,mobile_os
+Samsung,Apr 2023,0.13,BD,Bangladesh,mobile_os
+Samsung,May 2023,0.14,BD,Bangladesh,mobile_os
+Samsung,June 2023,0.13,BD,Bangladesh,mobile_os
+Samsung,July 2023,0.09,BD,Bangladesh,mobile_os
+Samsung,Aug 2023,0.07,BD,Bangladesh,mobile_os
+Samsung,Sept 2023,0.07,BD,Bangladesh,mobile_os
+Samsung,Oct 2023,0.07,BD,Bangladesh,mobile_os
+Samsung,Nov 2023,0.06,BD,Bangladesh,mobile_os
+Samsung,Dec 2023,0.08,BD,Bangladesh,mobile_os
+Samsung,Jan 2024,0.06,BD,Bangladesh,mobile_os
+Samsung,Feb 2024,0.07,BD,Bangladesh,mobile_os
+Samsung,Mar 2024,0.06,BD,Bangladesh,mobile_os
+Samsung,Apr 2024,0.07,BD,Bangladesh,mobile_os
+Samsung,May 2024,0.05,BD,Bangladesh,mobile_os
+Samsung,June 2024,0.04,BD,Bangladesh,mobile_os
+Samsung,July 2024,0.05,BD,Bangladesh,mobile_os
+Samsung,Aug 2024,0.05,BD,Bangladesh,mobile_os
+Samsung,Sept 2024,0.04,BD,Bangladesh,mobile_os
+Samsung,Oct 2024,0.04,BD,Bangladesh,mobile_os
+Samsung,Nov 2024,0.03,BD,Bangladesh,mobile_os
+Samsung,Dec 2024,0.04,BD,Bangladesh,mobile_os
+Samsung,Jan 2025,0.04,BD,Bangladesh,mobile_os
+Nokia Unknown,Jan 2023,0.04,BD,Bangladesh,mobile_os
+Nokia Unknown,Feb 2023,0.04,BD,Bangladesh,mobile_os
+Nokia Unknown,Mar 2023,0.04,BD,Bangladesh,mobile_os
+Nokia Unknown,Apr 2023,0.04,BD,Bangladesh,mobile_os
+Nokia Unknown,May 2023,0.05,BD,Bangladesh,mobile_os
+Nokia Unknown,June 2023,0.04,BD,Bangladesh,mobile_os
+Nokia Unknown,July 2023,0.04,BD,Bangladesh,mobile_os
+Nokia Unknown,Aug 2023,0.02,BD,Bangladesh,mobile_os
+Nokia Unknown,Sept 2023,0.04,BD,Bangladesh,mobile_os
+Nokia Unknown,Oct 2023,0.04,BD,Bangladesh,mobile_os
+Nokia Unknown,Nov 2023,0.04,BD,Bangladesh,mobile_os
+Nokia Unknown,Dec 2023,0.02,BD,Bangladesh,mobile_os
+Nokia Unknown,Jan 2024,0.02,BD,Bangladesh,mobile_os
+Nokia Unknown,Feb 2024,0.02,BD,Bangladesh,mobile_os
+Nokia Unknown,Mar 2024,0.02,BD,Bangladesh,mobile_os
+Nokia Unknown,Apr 2024,0.02,BD,Bangladesh,mobile_os
+Nokia Unknown,May 2024,0.01,BD,Bangladesh,mobile_os
+Nokia Unknown,June 2024,0.01,BD,Bangladesh,mobile_os
+Nokia Unknown,July 2024,0.01,BD,Bangladesh,mobile_os
+Nokia Unknown,Aug 2024,0.01,BD,Bangladesh,mobile_os
+Nokia Unknown,Sept 2024,0.01,BD,Bangladesh,mobile_os
+Nokia Unknown,Oct 2024,0.02,BD,Bangladesh,mobile_os
+Nokia Unknown,Nov 2024,0.01,BD,Bangladesh,mobile_os
+Nokia Unknown,Dec 2024,0.01,BD,Bangladesh,mobile_os
+Nokia Unknown,Jan 2025,0.01,BD,Bangladesh,mobile_os
+KaiOS,Jan 2023,0.02,BD,Bangladesh,mobile_os
+KaiOS,Feb 2023,0.01,BD,Bangladesh,mobile_os
+KaiOS,Mar 2023,0.02,BD,Bangladesh,mobile_os
+KaiOS,Apr 2023,0.02,BD,Bangladesh,mobile_os
+KaiOS,May 2023,0.02,BD,Bangladesh,mobile_os
+KaiOS,June 2023,0.02,BD,Bangladesh,mobile_os
+KaiOS,July 2023,0.02,BD,Bangladesh,mobile_os
+KaiOS,Aug 2023,0.02,BD,Bangladesh,mobile_os
+KaiOS,Sept 2023,0.01,BD,Bangladesh,mobile_os
+KaiOS,Oct 2023,0.02,BD,Bangladesh,mobile_os
+KaiOS,Nov 2023,0.01,BD,Bangladesh,mobile_os
+KaiOS,Dec 2023,0.02,BD,Bangladesh,mobile_os
+KaiOS,Jan 2024,0.02,BD,Bangladesh,mobile_os
+KaiOS,Feb 2024,0.02,BD,Bangladesh,mobile_os
+KaiOS,Mar 2024,0.02,BD,Bangladesh,mobile_os
+KaiOS,Apr 2024,0.02,BD,Bangladesh,mobile_os
+KaiOS,May 2024,0.02,BD,Bangladesh,mobile_os
+KaiOS,June 2024,0.01,BD,Bangladesh,mobile_os
+KaiOS,July 2024,0.01,BD,Bangladesh,mobile_os
+KaiOS,Aug 2024,0.03,BD,Bangladesh,mobile_os
+KaiOS,Sept 2024,0.02,BD,Bangladesh,mobile_os
+KaiOS,Oct 2024,0.02,BD,Bangladesh,mobile_os
+KaiOS,Nov 2024,0.02,BD,Bangladesh,mobile_os
+KaiOS,Dec 2024,0.02,BD,Bangladesh,mobile_os
+KaiOS,Jan 2025,0.01,BD,Bangladesh,mobile_os
+Series 40,Jan 2023,0.02,BD,Bangladesh,mobile_os
+Series 40,Feb 2023,0.02,BD,Bangladesh,mobile_os
+Series 40,Mar 2023,0.02,BD,Bangladesh,mobile_os
+Series 40,Apr 2023,0.02,BD,Bangladesh,mobile_os
+Series 40,May 2023,0.03,BD,Bangladesh,mobile_os
+Series 40,June 2023,0.02,BD,Bangladesh,mobile_os
+Series 40,July 2023,0.03,BD,Bangladesh,mobile_os
+Series 40,Aug 2023,0.01,BD,Bangladesh,mobile_os
+Series 40,Sept 2023,0.01,BD,Bangladesh,mobile_os
+Series 40,Oct 2023,0.01,BD,Bangladesh,mobile_os
+Series 40,Nov 2023,0.01,BD,Bangladesh,mobile_os
+Series 40,Dec 2023,0.01,BD,Bangladesh,mobile_os
+Series 40,Jan 2024,0.01,BD,Bangladesh,mobile_os
+Series 40,Feb 2024,0.01,BD,Bangladesh,mobile_os
+Series 40,Mar 2024,0.01,BD,Bangladesh,mobile_os
+Series 40,Apr 2024,0.01,BD,Bangladesh,mobile_os
+Series 40,May 2024,0.01,BD,Bangladesh,mobile_os
+Series 40,June 2024,0.0,BD,Bangladesh,mobile_os
+Series 40,July 2024,0.0,BD,Bangladesh,mobile_os
+Series 40,Aug 2024,0.01,BD,Bangladesh,mobile_os
+Series 40,Sept 2024,0.0,BD,Bangladesh,mobile_os
+Series 40,Oct 2024,0.0,BD,Bangladesh,mobile_os
+Series 40,Nov 2024,0.01,BD,Bangladesh,mobile_os
+Series 40,Dec 2024,0.0,BD,Bangladesh,mobile_os
+Series 40,Jan 2025,0.0,BD,Bangladesh,mobile_os
+Other,Jan 2023,0.04,BD,Bangladesh,mobile_os
+Other,Feb 2023,0.03,BD,Bangladesh,mobile_os
+Other,Mar 2023,0.03,BD,Bangladesh,mobile_os
+Other,Apr 2023,0.04,BD,Bangladesh,mobile_os
+Other,May 2023,0.04,BD,Bangladesh,mobile_os
+Other,June 2023,0.04,BD,Bangladesh,mobile_os
+Other,July 2023,0.04,BD,Bangladesh,mobile_os
+Other,Aug 2023,0.03,BD,Bangladesh,mobile_os
+Other,Sept 2023,0.04,BD,Bangladesh,mobile_os
+Other,Oct 2023,0.03,BD,Bangladesh,mobile_os
+Other,Nov 2023,0.02,BD,Bangladesh,mobile_os
+Other,Dec 2023,0.03,BD,Bangladesh,mobile_os
+Other,Jan 2024,0.02,BD,Bangladesh,mobile_os
+Other,Feb 2024,0.03,BD,Bangladesh,mobile_os
+Other,Mar 2024,0.04,BD,Bangladesh,mobile_os
+Other,Apr 2024,0.03,BD,Bangladesh,mobile_os
+Other,May 2024,0.03,BD,Bangladesh,mobile_os
+Other,June 2024,0.03,BD,Bangladesh,mobile_os
+Other,July 2024,0.04,BD,Bangladesh,mobile_os
+Other,Aug 2024,0.04,BD,Bangladesh,mobile_os
+Other,Sept 2024,0.06,BD,Bangladesh,mobile_os
+Other,Oct 2024,0.03,BD,Bangladesh,mobile_os
+Other,Nov 2024,0.02,BD,Bangladesh,mobile_os
+Other,Dec 2024,0.02,BD,Bangladesh,mobile_os
+Other,Jan 2025,0.02,BD,Bangladesh,mobile_os
+Android,Jan 2023,51.21,NZ,New Zealand,mobile_os
+Android,Feb 2023,49.9,NZ,New Zealand,mobile_os
+Android,Mar 2023,49.76,NZ,New Zealand,mobile_os
+Android,Apr 2023,50.46,NZ,New Zealand,mobile_os
+Android,May 2023,51.54,NZ,New Zealand,mobile_os
+Android,June 2023,57.64,NZ,New Zealand,mobile_os
+Android,July 2023,58.64,NZ,New Zealand,mobile_os
+Android,Aug 2023,57.43,NZ,New Zealand,mobile_os
+Android,Sept 2023,56.78,NZ,New Zealand,mobile_os
+Android,Oct 2023,55.05,NZ,New Zealand,mobile_os
+Android,Nov 2023,52.75,NZ,New Zealand,mobile_os
+Android,Dec 2023,52.7,NZ,New Zealand,mobile_os
+Android,Jan 2024,51.85,NZ,New Zealand,mobile_os
+Android,Feb 2024,54.25,NZ,New Zealand,mobile_os
+Android,Mar 2024,56.85,NZ,New Zealand,mobile_os
+Android,Apr 2024,57.21,NZ,New Zealand,mobile_os
+Android,May 2024,61.14,NZ,New Zealand,mobile_os
+Android,June 2024,63.06,NZ,New Zealand,mobile_os
+Android,July 2024,64.47,NZ,New Zealand,mobile_os
+Android,Aug 2024,61.84,NZ,New Zealand,mobile_os
+Android,Sept 2024,60.78,NZ,New Zealand,mobile_os
+Android,Oct 2024,60.67,NZ,New Zealand,mobile_os
+Android,Nov 2024,61.09,NZ,New Zealand,mobile_os
+Android,Dec 2024,59.93,NZ,New Zealand,mobile_os
+Android,Jan 2025,60.53,NZ,New Zealand,mobile_os
+iOS,Jan 2023,47.77,NZ,New Zealand,mobile_os
+iOS,Feb 2023,49.04,NZ,New Zealand,mobile_os
+iOS,Mar 2023,49.21,NZ,New Zealand,mobile_os
+iOS,Apr 2023,48.52,NZ,New Zealand,mobile_os
+iOS,May 2023,47.41,NZ,New Zealand,mobile_os
+iOS,June 2023,41.52,NZ,New Zealand,mobile_os
+iOS,July 2023,40.57,NZ,New Zealand,mobile_os
+iOS,Aug 2023,41.68,NZ,New Zealand,mobile_os
+iOS,Sept 2023,42.39,NZ,New Zealand,mobile_os
+iOS,Oct 2023,44.15,NZ,New Zealand,mobile_os
+iOS,Nov 2023,46.37,NZ,New Zealand,mobile_os
+iOS,Dec 2023,46.4,NZ,New Zealand,mobile_os
+iOS,Jan 2024,47.16,NZ,New Zealand,mobile_os
+iOS,Feb 2024,44.76,NZ,New Zealand,mobile_os
+iOS,Mar 2024,42.2,NZ,New Zealand,mobile_os
+iOS,Apr 2024,41.88,NZ,New Zealand,mobile_os
+iOS,May 2024,38.16,NZ,New Zealand,mobile_os
+iOS,June 2024,36.33,NZ,New Zealand,mobile_os
+iOS,July 2024,34.92,NZ,New Zealand,mobile_os
+iOS,Aug 2024,37.41,NZ,New Zealand,mobile_os
+iOS,Sept 2024,38.65,NZ,New Zealand,mobile_os
+iOS,Oct 2024,38.76,NZ,New Zealand,mobile_os
+iOS,Nov 2024,38.35,NZ,New Zealand,mobile_os
+iOS,Dec 2024,39.44,NZ,New Zealand,mobile_os
+iOS,Jan 2025,38.86,NZ,New Zealand,mobile_os
+Samsung,Jan 2023,0.98,NZ,New Zealand,mobile_os
+Samsung,Feb 2023,1.04,NZ,New Zealand,mobile_os
+Samsung,Mar 2023,1.0,NZ,New Zealand,mobile_os
+Samsung,Apr 2023,0.98,NZ,New Zealand,mobile_os
+Samsung,May 2023,1.01,NZ,New Zealand,mobile_os
+Samsung,June 2023,0.79,NZ,New Zealand,mobile_os
+Samsung,July 2023,0.74,NZ,New Zealand,mobile_os
+Samsung,Aug 2023,0.84,NZ,New Zealand,mobile_os
+Samsung,Sept 2023,0.76,NZ,New Zealand,mobile_os
+Samsung,Oct 2023,0.74,NZ,New Zealand,mobile_os
+Samsung,Nov 2023,0.83,NZ,New Zealand,mobile_os
+Samsung,Dec 2023,0.84,NZ,New Zealand,mobile_os
+Samsung,Jan 2024,0.94,NZ,New Zealand,mobile_os
+Samsung,Feb 2024,0.94,NZ,New Zealand,mobile_os
+Samsung,Mar 2024,0.89,NZ,New Zealand,mobile_os
+Samsung,Apr 2024,0.86,NZ,New Zealand,mobile_os
+Samsung,May 2024,0.67,NZ,New Zealand,mobile_os
+Samsung,June 2024,0.59,NZ,New Zealand,mobile_os
+Samsung,July 2024,0.59,NZ,New Zealand,mobile_os
+Samsung,Aug 2024,0.72,NZ,New Zealand,mobile_os
+Samsung,Sept 2024,0.54,NZ,New Zealand,mobile_os
+Samsung,Oct 2024,0.54,NZ,New Zealand,mobile_os
+Samsung,Nov 2024,0.53,NZ,New Zealand,mobile_os
+Samsung,Dec 2024,0.6,NZ,New Zealand,mobile_os
+Samsung,Jan 2025,0.59,NZ,New Zealand,mobile_os
+Win10,Jan 2023,0.01,NZ,New Zealand,mobile_os
+Win10,Feb 2023,0.01,NZ,New Zealand,mobile_os
+Win10,Mar 2023,0.01,NZ,New Zealand,mobile_os
+Win10,Apr 2023,0.01,NZ,New Zealand,mobile_os
+Win10,May 2023,0.01,NZ,New Zealand,mobile_os
+Win10,June 2023,0.01,NZ,New Zealand,mobile_os
+Win10,July 2023,0.01,NZ,New Zealand,mobile_os
+Win10,Aug 2023,0.01,NZ,New Zealand,mobile_os
+Win10,Sept 2023,0.01,NZ,New Zealand,mobile_os
+Win10,Oct 2023,0.01,NZ,New Zealand,mobile_os
+Win10,Nov 2023,0.01,NZ,New Zealand,mobile_os
+Win10,Dec 2023,0.01,NZ,New Zealand,mobile_os
+Win10,Jan 2024,0.01,NZ,New Zealand,mobile_os
+Win10,Feb 2024,0.01,NZ,New Zealand,mobile_os
+Win10,Mar 2024,0.01,NZ,New Zealand,mobile_os
+Win10,Apr 2024,0.01,NZ,New Zealand,mobile_os
+Win10,May 2024,0.01,NZ,New Zealand,mobile_os
+Win10,June 2024,0.01,NZ,New Zealand,mobile_os
+Win10,July 2024,0.01,NZ,New Zealand,mobile_os
+Win10,Aug 2024,0.01,NZ,New Zealand,mobile_os
+Win10,Sept 2024,0.01,NZ,New Zealand,mobile_os
+Win10,Oct 2024,0.01,NZ,New Zealand,mobile_os
+Win10,Nov 2024,0.01,NZ,New Zealand,mobile_os
+Win10,Dec 2024,0.01,NZ,New Zealand,mobile_os
+Win10,Jan 2025,0.01,NZ,New Zealand,mobile_os
+Other,Jan 2023,0.03,NZ,New Zealand,mobile_os
+Other,Feb 2023,0.02,NZ,New Zealand,mobile_os
+Other,Mar 2023,0.02,NZ,New Zealand,mobile_os
+Other,Apr 2023,0.03,NZ,New Zealand,mobile_os
+Other,May 2023,0.03,NZ,New Zealand,mobile_os
+Other,June 2023,0.04,NZ,New Zealand,mobile_os
+Other,July 2023,0.03,NZ,New Zealand,mobile_os
+Other,Aug 2023,0.04,NZ,New Zealand,mobile_os
+Other,Sept 2023,0.05,NZ,New Zealand,mobile_os
+Other,Oct 2023,0.04,NZ,New Zealand,mobile_os
+Other,Nov 2023,0.04,NZ,New Zealand,mobile_os
+Other,Dec 2023,0.05,NZ,New Zealand,mobile_os
+Other,Jan 2024,0.04,NZ,New Zealand,mobile_os
+Other,Feb 2024,0.04,NZ,New Zealand,mobile_os
+Other,Mar 2024,0.04,NZ,New Zealand,mobile_os
+Other,Apr 2024,0.04,NZ,New Zealand,mobile_os
+Other,May 2024,0.02,NZ,New Zealand,mobile_os
+Other,June 2024,0.02,NZ,New Zealand,mobile_os
+Other,July 2024,0.02,NZ,New Zealand,mobile_os
+Other,Aug 2024,0.02,NZ,New Zealand,mobile_os
+Other,Sept 2024,0.02,NZ,New Zealand,mobile_os
+Other,Oct 2024,0.02,NZ,New Zealand,mobile_os
+Other,Nov 2024,0.01,NZ,New Zealand,mobile_os
+Other,Dec 2024,0.02,NZ,New Zealand,mobile_os
+Other,Jan 2025,0.02,NZ,New Zealand,mobile_os

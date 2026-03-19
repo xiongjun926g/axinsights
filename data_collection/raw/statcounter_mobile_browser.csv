@@ -1,0 +1,3251 @@
+series,date,value_pct,country,country_name,stat_type
+Chrome,Jan 2023,89.6,IN,India,mobile_browser
+Chrome,Feb 2023,89.14,IN,India,mobile_browser
+Chrome,Mar 2023,88.7,IN,India,mobile_browser
+Chrome,Apr 2023,88.12,IN,India,mobile_browser
+Chrome,May 2023,87.37,IN,India,mobile_browser
+Chrome,June 2023,88.12,IN,India,mobile_browser
+Chrome,July 2023,88.56,IN,India,mobile_browser
+Chrome,Aug 2023,88.4,IN,India,mobile_browser
+Chrome,Sept 2023,88.16,IN,India,mobile_browser
+Chrome,Oct 2023,88.34,IN,India,mobile_browser
+Chrome,Nov 2023,87.89,IN,India,mobile_browser
+Chrome,Dec 2023,87.57,IN,India,mobile_browser
+Chrome,Jan 2024,88.0,IN,India,mobile_browser
+Chrome,Feb 2024,88.5,IN,India,mobile_browser
+Chrome,Mar 2024,88.43,IN,India,mobile_browser
+Chrome,Apr 2024,88.79,IN,India,mobile_browser
+Chrome,May 2024,88.76,IN,India,mobile_browser
+Chrome,June 2024,89.28,IN,India,mobile_browser
+Chrome,July 2024,89.44,IN,India,mobile_browser
+Chrome,Aug 2024,88.65,IN,India,mobile_browser
+Chrome,Sept 2024,89.97,IN,India,mobile_browser
+Chrome,Oct 2024,90.37,IN,India,mobile_browser
+Chrome,Nov 2024,90.93,IN,India,mobile_browser
+Chrome,Dec 2024,90.86,IN,India,mobile_browser
+Chrome,Jan 2025,90.37,IN,India,mobile_browser
+Opera,Jan 2023,3.13,IN,India,mobile_browser
+Opera,Feb 2023,3.22,IN,India,mobile_browser
+Opera,Mar 2023,3.6,IN,India,mobile_browser
+Opera,Apr 2023,3.82,IN,India,mobile_browser
+Opera,May 2023,3.65,IN,India,mobile_browser
+Opera,June 2023,3.71,IN,India,mobile_browser
+Opera,July 2023,3.78,IN,India,mobile_browser
+Opera,Aug 2023,4.02,IN,India,mobile_browser
+Opera,Sept 2023,4.12,IN,India,mobile_browser
+Opera,Oct 2023,4.22,IN,India,mobile_browser
+Opera,Nov 2023,4.67,IN,India,mobile_browser
+Opera,Dec 2023,4.88,IN,India,mobile_browser
+Opera,Jan 2024,4.74,IN,India,mobile_browser
+Opera,Feb 2024,4.55,IN,India,mobile_browser
+Opera,Mar 2024,4.6,IN,India,mobile_browser
+Opera,Apr 2024,4.4,IN,India,mobile_browser
+Opera,May 2024,4.36,IN,India,mobile_browser
+Opera,June 2024,4.03,IN,India,mobile_browser
+Opera,July 2024,4.06,IN,India,mobile_browser
+Opera,Aug 2024,4.65,IN,India,mobile_browser
+Opera,Sept 2024,3.99,IN,India,mobile_browser
+Opera,Oct 2024,3.75,IN,India,mobile_browser
+Opera,Nov 2024,3.56,IN,India,mobile_browser
+Opera,Dec 2024,3.41,IN,India,mobile_browser
+Opera,Jan 2025,3.68,IN,India,mobile_browser
+Safari,Jan 2023,2.69,IN,India,mobile_browser
+Safari,Feb 2023,2.68,IN,India,mobile_browser
+Safari,Mar 2023,2.89,IN,India,mobile_browser
+Safari,Apr 2023,3.11,IN,India,mobile_browser
+Safari,May 2023,3.65,IN,India,mobile_browser
+Safari,June 2023,3.08,IN,India,mobile_browser
+Safari,July 2023,2.83,IN,India,mobile_browser
+Safari,Aug 2023,2.91,IN,India,mobile_browser
+Safari,Sept 2023,2.85,IN,India,mobile_browser
+Safari,Oct 2023,2.72,IN,India,mobile_browser
+Safari,Nov 2023,2.72,IN,India,mobile_browser
+Safari,Dec 2023,2.73,IN,India,mobile_browser
+Safari,Jan 2024,2.64,IN,India,mobile_browser
+Safari,Feb 2024,2.63,IN,India,mobile_browser
+Safari,Mar 2024,2.7,IN,India,mobile_browser
+Safari,Apr 2024,2.71,IN,India,mobile_browser
+Safari,May 2024,2.62,IN,India,mobile_browser
+Safari,June 2024,2.68,IN,India,mobile_browser
+Safari,July 2024,2.73,IN,India,mobile_browser
+Safari,Aug 2024,2.64,IN,India,mobile_browser
+Safari,Sept 2024,2.48,IN,India,mobile_browser
+Safari,Oct 2024,2.55,IN,India,mobile_browser
+Safari,Nov 2024,2.46,IN,India,mobile_browser
+Safari,Dec 2024,2.61,IN,India,mobile_browser
+Safari,Jan 2025,2.66,IN,India,mobile_browser
+UC Browser,Jan 2023,2.54,IN,India,mobile_browser
+UC Browser,Feb 2023,2.72,IN,India,mobile_browser
+UC Browser,Mar 2023,2.68,IN,India,mobile_browser
+UC Browser,Apr 2023,2.66,IN,India,mobile_browser
+UC Browser,May 2023,2.35,IN,India,mobile_browser
+UC Browser,June 2023,2.55,IN,India,mobile_browser
+UC Browser,July 2023,2.62,IN,India,mobile_browser
+UC Browser,Aug 2023,2.74,IN,India,mobile_browser
+UC Browser,Sept 2023,2.84,IN,India,mobile_browser
+UC Browser,Oct 2023,2.65,IN,India,mobile_browser
+UC Browser,Nov 2023,2.56,IN,India,mobile_browser
+UC Browser,Dec 2023,2.61,IN,India,mobile_browser
+UC Browser,Jan 2024,2.24,IN,India,mobile_browser
+UC Browser,Feb 2024,2.04,IN,India,mobile_browser
+UC Browser,Mar 2024,1.93,IN,India,mobile_browser
+UC Browser,Apr 2024,1.91,IN,India,mobile_browser
+UC Browser,May 2024,1.88,IN,India,mobile_browser
+UC Browser,June 2024,1.84,IN,India,mobile_browser
+UC Browser,July 2024,1.74,IN,India,mobile_browser
+UC Browser,Aug 2024,2.37,IN,India,mobile_browser
+UC Browser,Sept 2024,2.12,IN,India,mobile_browser
+UC Browser,Oct 2024,1.89,IN,India,mobile_browser
+UC Browser,Nov 2024,1.77,IN,India,mobile_browser
+UC Browser,Dec 2024,1.81,IN,India,mobile_browser
+UC Browser,Jan 2025,1.98,IN,India,mobile_browser
+Samsung Internet,Jan 2023,1.2,IN,India,mobile_browser
+Samsung Internet,Feb 2023,1.23,IN,India,mobile_browser
+Samsung Internet,Mar 2023,1.19,IN,India,mobile_browser
+Samsung Internet,Apr 2023,1.27,IN,India,mobile_browser
+Samsung Internet,May 2023,1.38,IN,India,mobile_browser
+Samsung Internet,June 2023,1.2,IN,India,mobile_browser
+Samsung Internet,July 2023,1.16,IN,India,mobile_browser
+Samsung Internet,Aug 2023,1.11,IN,India,mobile_browser
+Samsung Internet,Sept 2023,1.13,IN,India,mobile_browser
+Samsung Internet,Oct 2023,1.13,IN,India,mobile_browser
+Samsung Internet,Nov 2023,1.14,IN,India,mobile_browser
+Samsung Internet,Dec 2023,1.12,IN,India,mobile_browser
+Samsung Internet,Jan 2024,1.13,IN,India,mobile_browser
+Samsung Internet,Feb 2024,1.11,IN,India,mobile_browser
+Samsung Internet,Mar 2024,1.21,IN,India,mobile_browser
+Samsung Internet,Apr 2024,1.16,IN,India,mobile_browser
+Samsung Internet,May 2024,1.15,IN,India,mobile_browser
+Samsung Internet,June 2024,1.12,IN,India,mobile_browser
+Samsung Internet,July 2024,1.07,IN,India,mobile_browser
+Samsung Internet,Aug 2024,0.97,IN,India,mobile_browser
+Samsung Internet,Sept 2024,0.94,IN,India,mobile_browser
+Samsung Internet,Oct 2024,0.95,IN,India,mobile_browser
+Samsung Internet,Nov 2024,0.88,IN,India,mobile_browser
+Samsung Internet,Dec 2024,0.92,IN,India,mobile_browser
+Samsung Internet,Jan 2025,0.92,IN,India,mobile_browser
+KaiOS,Jan 2023,0.54,IN,India,mobile_browser
+KaiOS,Feb 2023,0.68,IN,India,mobile_browser
+KaiOS,Mar 2023,0.62,IN,India,mobile_browser
+KaiOS,Apr 2023,0.66,IN,India,mobile_browser
+KaiOS,May 2023,1.24,IN,India,mobile_browser
+KaiOS,June 2023,1.03,IN,India,mobile_browser
+KaiOS,July 2023,0.75,IN,India,mobile_browser
+KaiOS,Aug 2023,0.5,IN,India,mobile_browser
+KaiOS,Sept 2023,0.57,IN,India,mobile_browser
+KaiOS,Oct 2023,0.63,IN,India,mobile_browser
+KaiOS,Nov 2023,0.68,IN,India,mobile_browser
+KaiOS,Dec 2023,0.76,IN,India,mobile_browser
+KaiOS,Jan 2024,0.89,IN,India,mobile_browser
+KaiOS,Feb 2024,0.81,IN,India,mobile_browser
+KaiOS,Mar 2024,0.76,IN,India,mobile_browser
+KaiOS,Apr 2024,0.66,IN,India,mobile_browser
+KaiOS,May 2024,0.83,IN,India,mobile_browser
+KaiOS,June 2024,0.68,IN,India,mobile_browser
+KaiOS,July 2024,0.6,IN,India,mobile_browser
+KaiOS,Aug 2024,0.38,IN,India,mobile_browser
+KaiOS,Sept 2024,0.19,IN,India,mobile_browser
+KaiOS,Oct 2024,0.17,IN,India,mobile_browser
+KaiOS,Nov 2024,0.13,IN,India,mobile_browser
+KaiOS,Dec 2024,0.11,IN,India,mobile_browser
+KaiOS,Jan 2025,0.12,IN,India,mobile_browser
+Firefox,Jan 2023,0.19,IN,India,mobile_browser
+Firefox,Feb 2023,0.2,IN,India,mobile_browser
+Firefox,Mar 2023,0.2,IN,India,mobile_browser
+Firefox,Apr 2023,0.21,IN,India,mobile_browser
+Firefox,May 2023,0.22,IN,India,mobile_browser
+Firefox,June 2023,0.19,IN,India,mobile_browser
+Firefox,July 2023,0.18,IN,India,mobile_browser
+Firefox,Aug 2023,0.17,IN,India,mobile_browser
+Firefox,Sept 2023,0.19,IN,India,mobile_browser
+Firefox,Oct 2023,0.19,IN,India,mobile_browser
+Firefox,Nov 2023,0.21,IN,India,mobile_browser
+Firefox,Dec 2023,0.21,IN,India,mobile_browser
+Firefox,Jan 2024,0.2,IN,India,mobile_browser
+Firefox,Feb 2024,0.2,IN,India,mobile_browser
+Firefox,Mar 2024,0.2,IN,India,mobile_browser
+Firefox,Apr 2024,0.2,IN,India,mobile_browser
+Firefox,May 2024,0.2,IN,India,mobile_browser
+Firefox,June 2024,0.2,IN,India,mobile_browser
+Firefox,July 2024,0.2,IN,India,mobile_browser
+Firefox,Aug 2024,0.2,IN,India,mobile_browser
+Firefox,Sept 2024,0.18,IN,India,mobile_browser
+Firefox,Oct 2024,0.19,IN,India,mobile_browser
+Firefox,Nov 2024,0.17,IN,India,mobile_browser
+Firefox,Dec 2024,0.17,IN,India,mobile_browser
+Firefox,Jan 2025,0.17,IN,India,mobile_browser
+Edge,Jan 2023,0.04,IN,India,mobile_browser
+Edge,Feb 2023,0.04,IN,India,mobile_browser
+Edge,Mar 2023,0.04,IN,India,mobile_browser
+Edge,Apr 2023,0.06,IN,India,mobile_browser
+Edge,May 2023,0.06,IN,India,mobile_browser
+Edge,June 2023,0.05,IN,India,mobile_browser
+Edge,July 2023,0.05,IN,India,mobile_browser
+Edge,Aug 2023,0.04,IN,India,mobile_browser
+Edge,Sept 2023,0.05,IN,India,mobile_browser
+Edge,Oct 2023,0.04,IN,India,mobile_browser
+Edge,Nov 2023,0.05,IN,India,mobile_browser
+Edge,Dec 2023,0.05,IN,India,mobile_browser
+Edge,Jan 2024,0.05,IN,India,mobile_browser
+Edge,Feb 2024,0.05,IN,India,mobile_browser
+Edge,Mar 2024,0.05,IN,India,mobile_browser
+Edge,Apr 2024,0.06,IN,India,mobile_browser
+Edge,May 2024,0.06,IN,India,mobile_browser
+Edge,June 2024,0.06,IN,India,mobile_browser
+Edge,July 2024,0.06,IN,India,mobile_browser
+Edge,Aug 2024,0.06,IN,India,mobile_browser
+Edge,Sept 2024,0.05,IN,India,mobile_browser
+Edge,Oct 2024,0.06,IN,India,mobile_browser
+Edge,Nov 2024,0.05,IN,India,mobile_browser
+Edge,Dec 2024,0.05,IN,India,mobile_browser
+Edge,Jan 2025,0.05,IN,India,mobile_browser
+Android,Jan 2023,0.03,IN,India,mobile_browser
+Android,Feb 2023,0.03,IN,India,mobile_browser
+Android,Mar 2023,0.03,IN,India,mobile_browser
+Android,Apr 2023,0.04,IN,India,mobile_browser
+Android,May 2023,0.04,IN,India,mobile_browser
+Android,June 2023,0.04,IN,India,mobile_browser
+Android,July 2023,0.04,IN,India,mobile_browser
+Android,Aug 2023,0.03,IN,India,mobile_browser
+Android,Sept 2023,0.04,IN,India,mobile_browser
+Android,Oct 2023,0.04,IN,India,mobile_browser
+Android,Nov 2023,0.04,IN,India,mobile_browser
+Android,Dec 2023,0.03,IN,India,mobile_browser
+Android,Jan 2024,0.05,IN,India,mobile_browser
+Android,Feb 2024,0.05,IN,India,mobile_browser
+Android,Mar 2024,0.06,IN,India,mobile_browser
+Android,Apr 2024,0.05,IN,India,mobile_browser
+Android,May 2024,0.06,IN,India,mobile_browser
+Android,June 2024,0.05,IN,India,mobile_browser
+Android,July 2024,0.05,IN,India,mobile_browser
+Android,Aug 2024,0.03,IN,India,mobile_browser
+Android,Sept 2024,0.02,IN,India,mobile_browser
+Android,Oct 2024,0.02,IN,India,mobile_browser
+Android,Nov 2024,0.01,IN,India,mobile_browser
+Android,Dec 2024,0.01,IN,India,mobile_browser
+Android,Jan 2025,0.01,IN,India,mobile_browser
+Other,Jan 2023,0.04,IN,India,mobile_browser
+Other,Feb 2023,0.05,IN,India,mobile_browser
+Other,Mar 2023,0.05,IN,India,mobile_browser
+Other,Apr 2023,0.06,IN,India,mobile_browser
+Other,May 2023,0.05,IN,India,mobile_browser
+Other,June 2023,0.04,IN,India,mobile_browser
+Other,July 2023,0.04,IN,India,mobile_browser
+Other,Aug 2023,0.05,IN,India,mobile_browser
+Other,Sept 2023,0.06,IN,India,mobile_browser
+Other,Oct 2023,0.04,IN,India,mobile_browser
+Other,Nov 2023,0.04,IN,India,mobile_browser
+Other,Dec 2023,0.04,IN,India,mobile_browser
+Other,Jan 2024,0.05,IN,India,mobile_browser
+Other,Feb 2024,0.06,IN,India,mobile_browser
+Other,Mar 2024,0.06,IN,India,mobile_browser
+Other,Apr 2024,0.06,IN,India,mobile_browser
+Other,May 2024,0.06,IN,India,mobile_browser
+Other,June 2024,0.06,IN,India,mobile_browser
+Other,July 2024,0.06,IN,India,mobile_browser
+Other,Aug 2024,0.05,IN,India,mobile_browser
+Other,Sept 2024,0.05,IN,India,mobile_browser
+Other,Oct 2024,0.05,IN,India,mobile_browser
+Other,Nov 2024,0.04,IN,India,mobile_browser
+Other,Dec 2024,0.04,IN,India,mobile_browser
+Other,Jan 2025,0.05,IN,India,mobile_browser
+Chrome,Jan 2023,83.92,ID,Indonesia,mobile_browser
+Chrome,Feb 2023,83.43,ID,Indonesia,mobile_browser
+Chrome,Mar 2023,83.06,ID,Indonesia,mobile_browser
+Chrome,Apr 2023,81.65,ID,Indonesia,mobile_browser
+Chrome,May 2023,82.0,ID,Indonesia,mobile_browser
+Chrome,June 2023,85.64,ID,Indonesia,mobile_browser
+Chrome,July 2023,85.09,ID,Indonesia,mobile_browser
+Chrome,Aug 2023,84.03,ID,Indonesia,mobile_browser
+Chrome,Sept 2023,82.51,ID,Indonesia,mobile_browser
+Chrome,Oct 2023,82.78,ID,Indonesia,mobile_browser
+Chrome,Nov 2023,82.52,ID,Indonesia,mobile_browser
+Chrome,Dec 2023,83.06,ID,Indonesia,mobile_browser
+Chrome,Jan 2024,83.77,ID,Indonesia,mobile_browser
+Chrome,Feb 2024,84.41,ID,Indonesia,mobile_browser
+Chrome,Mar 2024,84.36,ID,Indonesia,mobile_browser
+Chrome,Apr 2024,84.24,ID,Indonesia,mobile_browser
+Chrome,May 2024,83.57,ID,Indonesia,mobile_browser
+Chrome,June 2024,83.94,ID,Indonesia,mobile_browser
+Chrome,July 2024,84.26,ID,Indonesia,mobile_browser
+Chrome,Aug 2024,84.99,ID,Indonesia,mobile_browser
+Chrome,Sept 2024,84.5,ID,Indonesia,mobile_browser
+Chrome,Oct 2024,84.53,ID,Indonesia,mobile_browser
+Chrome,Nov 2024,91.91,ID,Indonesia,mobile_browser
+Chrome,Dec 2024,91.76,ID,Indonesia,mobile_browser
+Chrome,Jan 2025,90.44,ID,Indonesia,mobile_browser
+Safari,Jan 2023,9.43,ID,Indonesia,mobile_browser
+Safari,Feb 2023,9.88,ID,Indonesia,mobile_browser
+Safari,Mar 2023,10.47,ID,Indonesia,mobile_browser
+Safari,Apr 2023,11.22,ID,Indonesia,mobile_browser
+Safari,May 2023,10.33,ID,Indonesia,mobile_browser
+Safari,June 2023,8.3,ID,Indonesia,mobile_browser
+Safari,July 2023,8.79,ID,Indonesia,mobile_browser
+Safari,Aug 2023,9.49,ID,Indonesia,mobile_browser
+Safari,Sept 2023,10.16,ID,Indonesia,mobile_browser
+Safari,Oct 2023,10.12,ID,Indonesia,mobile_browser
+Safari,Nov 2023,9.94,ID,Indonesia,mobile_browser
+Safari,Dec 2023,9.88,ID,Indonesia,mobile_browser
+Safari,Jan 2024,9.95,ID,Indonesia,mobile_browser
+Safari,Feb 2024,9.29,ID,Indonesia,mobile_browser
+Safari,Mar 2024,9.88,ID,Indonesia,mobile_browser
+Safari,Apr 2024,9.68,ID,Indonesia,mobile_browser
+Safari,May 2024,10.65,ID,Indonesia,mobile_browser
+Safari,June 2024,10.21,ID,Indonesia,mobile_browser
+Safari,July 2024,10.17,ID,Indonesia,mobile_browser
+Safari,Aug 2024,9.89,ID,Indonesia,mobile_browser
+Safari,Sept 2024,10.49,ID,Indonesia,mobile_browser
+Safari,Oct 2024,10.86,ID,Indonesia,mobile_browser
+Safari,Nov 2024,5.47,ID,Indonesia,mobile_browser
+Safari,Dec 2024,5.43,ID,Indonesia,mobile_browser
+Safari,Jan 2025,6.11,ID,Indonesia,mobile_browser
+Samsung Internet,Jan 2023,2.72,ID,Indonesia,mobile_browser
+Samsung Internet,Feb 2023,2.83,ID,Indonesia,mobile_browser
+Samsung Internet,Mar 2023,2.71,ID,Indonesia,mobile_browser
+Samsung Internet,Apr 2023,2.91,ID,Indonesia,mobile_browser
+Samsung Internet,May 2023,2.82,ID,Indonesia,mobile_browser
+Samsung Internet,June 2023,2.3,ID,Indonesia,mobile_browser
+Samsung Internet,July 2023,2.49,ID,Indonesia,mobile_browser
+Samsung Internet,Aug 2023,2.61,ID,Indonesia,mobile_browser
+Samsung Internet,Sept 2023,2.61,ID,Indonesia,mobile_browser
+Samsung Internet,Oct 2023,2.59,ID,Indonesia,mobile_browser
+Samsung Internet,Nov 2023,2.67,ID,Indonesia,mobile_browser
+Samsung Internet,Dec 2023,2.74,ID,Indonesia,mobile_browser
+Samsung Internet,Jan 2024,2.93,ID,Indonesia,mobile_browser
+Samsung Internet,Feb 2024,2.77,ID,Indonesia,mobile_browser
+Samsung Internet,Mar 2024,2.67,ID,Indonesia,mobile_browser
+Samsung Internet,Apr 2024,2.78,ID,Indonesia,mobile_browser
+Samsung Internet,May 2024,2.92,ID,Indonesia,mobile_browser
+Samsung Internet,June 2024,3.1,ID,Indonesia,mobile_browser
+Samsung Internet,July 2024,2.9,ID,Indonesia,mobile_browser
+Samsung Internet,Aug 2024,2.58,ID,Indonesia,mobile_browser
+Samsung Internet,Sept 2024,2.45,ID,Indonesia,mobile_browser
+Samsung Internet,Oct 2024,2.25,ID,Indonesia,mobile_browser
+Samsung Internet,Nov 2024,1.17,ID,Indonesia,mobile_browser
+Samsung Internet,Dec 2024,1.23,ID,Indonesia,mobile_browser
+Samsung Internet,Jan 2025,1.39,ID,Indonesia,mobile_browser
+UC Browser,Jan 2023,1.59,ID,Indonesia,mobile_browser
+UC Browser,Feb 2023,1.78,ID,Indonesia,mobile_browser
+UC Browser,Mar 2023,1.77,ID,Indonesia,mobile_browser
+UC Browser,Apr 2023,2.1,ID,Indonesia,mobile_browser
+UC Browser,May 2023,2.03,ID,Indonesia,mobile_browser
+UC Browser,June 2023,1.75,ID,Indonesia,mobile_browser
+UC Browser,July 2023,1.61,ID,Indonesia,mobile_browser
+UC Browser,Aug 2023,1.78,ID,Indonesia,mobile_browser
+UC Browser,Sept 2023,2.5,ID,Indonesia,mobile_browser
+UC Browser,Oct 2023,2.51,ID,Indonesia,mobile_browser
+UC Browser,Nov 2023,2.91,ID,Indonesia,mobile_browser
+UC Browser,Dec 2023,2.47,ID,Indonesia,mobile_browser
+UC Browser,Jan 2024,1.52,ID,Indonesia,mobile_browser
+UC Browser,Feb 2024,1.57,ID,Indonesia,mobile_browser
+UC Browser,Mar 2024,1.36,ID,Indonesia,mobile_browser
+UC Browser,Apr 2024,1.47,ID,Indonesia,mobile_browser
+UC Browser,May 2024,1.31,ID,Indonesia,mobile_browser
+UC Browser,June 2024,1.29,ID,Indonesia,mobile_browser
+UC Browser,July 2024,1.15,ID,Indonesia,mobile_browser
+UC Browser,Aug 2024,1.02,ID,Indonesia,mobile_browser
+UC Browser,Sept 2024,1.06,ID,Indonesia,mobile_browser
+UC Browser,Oct 2024,0.94,ID,Indonesia,mobile_browser
+UC Browser,Nov 2024,0.56,ID,Indonesia,mobile_browser
+UC Browser,Dec 2024,0.6,ID,Indonesia,mobile_browser
+UC Browser,Jan 2025,0.85,ID,Indonesia,mobile_browser
+Opera,Jan 2023,1.41,ID,Indonesia,mobile_browser
+Opera,Feb 2023,1.43,ID,Indonesia,mobile_browser
+Opera,Mar 2023,1.41,ID,Indonesia,mobile_browser
+Opera,Apr 2023,1.55,ID,Indonesia,mobile_browser
+Opera,May 2023,1.93,ID,Indonesia,mobile_browser
+Opera,June 2023,1.57,ID,Indonesia,mobile_browser
+Opera,July 2023,1.53,ID,Indonesia,mobile_browser
+Opera,Aug 2023,1.51,ID,Indonesia,mobile_browser
+Opera,Sept 2023,1.53,ID,Indonesia,mobile_browser
+Opera,Oct 2023,1.37,ID,Indonesia,mobile_browser
+Opera,Nov 2023,1.3,ID,Indonesia,mobile_browser
+Opera,Dec 2023,1.27,ID,Indonesia,mobile_browser
+Opera,Jan 2024,1.3,ID,Indonesia,mobile_browser
+Opera,Feb 2024,1.39,ID,Indonesia,mobile_browser
+Opera,Mar 2024,1.21,ID,Indonesia,mobile_browser
+Opera,Apr 2024,1.31,ID,Indonesia,mobile_browser
+Opera,May 2024,1.12,ID,Indonesia,mobile_browser
+Opera,June 2024,1.08,ID,Indonesia,mobile_browser
+Opera,July 2024,1.11,ID,Indonesia,mobile_browser
+Opera,Aug 2024,1.1,ID,Indonesia,mobile_browser
+Opera,Sept 2024,1.07,ID,Indonesia,mobile_browser
+Opera,Oct 2024,0.99,ID,Indonesia,mobile_browser
+Opera,Nov 2024,0.57,ID,Indonesia,mobile_browser
+Opera,Dec 2024,0.61,ID,Indonesia,mobile_browser
+Opera,Jan 2025,0.76,ID,Indonesia,mobile_browser
+Puffin,Jan 2023,0.38,ID,Indonesia,mobile_browser
+Puffin,Feb 2023,0.31,ID,Indonesia,mobile_browser
+Puffin,Mar 2023,0.27,ID,Indonesia,mobile_browser
+Puffin,Apr 2023,0.22,ID,Indonesia,mobile_browser
+Puffin,May 2023,0.22,ID,Indonesia,mobile_browser
+Puffin,June 2023,0.11,ID,Indonesia,mobile_browser
+Puffin,July 2023,0.12,ID,Indonesia,mobile_browser
+Puffin,Aug 2023,0.14,ID,Indonesia,mobile_browser
+Puffin,Sept 2023,0.17,ID,Indonesia,mobile_browser
+Puffin,Oct 2023,0.17,ID,Indonesia,mobile_browser
+Puffin,Nov 2023,0.12,ID,Indonesia,mobile_browser
+Puffin,Dec 2023,0.18,ID,Indonesia,mobile_browser
+Puffin,Jan 2024,0.2,ID,Indonesia,mobile_browser
+Puffin,Feb 2024,0.17,ID,Indonesia,mobile_browser
+Puffin,Mar 2024,0.13,ID,Indonesia,mobile_browser
+Puffin,Apr 2024,0.12,ID,Indonesia,mobile_browser
+Puffin,May 2024,0.09,ID,Indonesia,mobile_browser
+Puffin,June 2024,0.08,ID,Indonesia,mobile_browser
+Puffin,July 2024,0.09,ID,Indonesia,mobile_browser
+Puffin,Aug 2024,0.12,ID,Indonesia,mobile_browser
+Puffin,Sept 2024,0.13,ID,Indonesia,mobile_browser
+Puffin,Oct 2024,0.15,ID,Indonesia,mobile_browser
+Puffin,Nov 2024,0.09,ID,Indonesia,mobile_browser
+Puffin,Dec 2024,0.1,ID,Indonesia,mobile_browser
+Puffin,Jan 2025,0.13,ID,Indonesia,mobile_browser
+Firefox,Jan 2023,0.38,ID,Indonesia,mobile_browser
+Firefox,Feb 2023,0.17,ID,Indonesia,mobile_browser
+Firefox,Mar 2023,0.14,ID,Indonesia,mobile_browser
+Firefox,Apr 2023,0.14,ID,Indonesia,mobile_browser
+Firefox,May 2023,0.13,ID,Indonesia,mobile_browser
+Firefox,June 2023,0.11,ID,Indonesia,mobile_browser
+Firefox,July 2023,0.11,ID,Indonesia,mobile_browser
+Firefox,Aug 2023,0.12,ID,Indonesia,mobile_browser
+Firefox,Sept 2023,0.14,ID,Indonesia,mobile_browser
+Firefox,Oct 2023,0.14,ID,Indonesia,mobile_browser
+Firefox,Nov 2023,0.12,ID,Indonesia,mobile_browser
+Firefox,Dec 2023,0.12,ID,Indonesia,mobile_browser
+Firefox,Jan 2024,0.12,ID,Indonesia,mobile_browser
+Firefox,Feb 2024,0.12,ID,Indonesia,mobile_browser
+Firefox,Mar 2024,0.1,ID,Indonesia,mobile_browser
+Firefox,Apr 2024,0.12,ID,Indonesia,mobile_browser
+Firefox,May 2024,0.13,ID,Indonesia,mobile_browser
+Firefox,June 2024,0.1,ID,Indonesia,mobile_browser
+Firefox,July 2024,0.13,ID,Indonesia,mobile_browser
+Firefox,Aug 2024,0.12,ID,Indonesia,mobile_browser
+Firefox,Sept 2024,0.12,ID,Indonesia,mobile_browser
+Firefox,Oct 2024,0.11,ID,Indonesia,mobile_browser
+Firefox,Nov 2024,0.06,ID,Indonesia,mobile_browser
+Firefox,Dec 2024,0.07,ID,Indonesia,mobile_browser
+Firefox,Jan 2025,0.09,ID,Indonesia,mobile_browser
+Yandex Browser,Jan 2023,0.05,ID,Indonesia,mobile_browser
+Yandex Browser,Feb 2023,0.07,ID,Indonesia,mobile_browser
+Yandex Browser,Mar 2023,0.07,ID,Indonesia,mobile_browser
+Yandex Browser,Apr 2023,0.08,ID,Indonesia,mobile_browser
+Yandex Browser,May 2023,0.39,ID,Indonesia,mobile_browser
+Yandex Browser,June 2023,0.06,ID,Indonesia,mobile_browser
+Yandex Browser,July 2023,0.1,ID,Indonesia,mobile_browser
+Yandex Browser,Aug 2023,0.18,ID,Indonesia,mobile_browser
+Yandex Browser,Sept 2023,0.24,ID,Indonesia,mobile_browser
+Yandex Browser,Oct 2023,0.2,ID,Indonesia,mobile_browser
+Yandex Browser,Nov 2023,0.29,ID,Indonesia,mobile_browser
+Yandex Browser,Dec 2023,0.16,ID,Indonesia,mobile_browser
+Yandex Browser,Jan 2024,0.08,ID,Indonesia,mobile_browser
+Yandex Browser,Feb 2024,0.13,ID,Indonesia,mobile_browser
+Yandex Browser,Mar 2024,0.11,ID,Indonesia,mobile_browser
+Yandex Browser,Apr 2024,0.09,ID,Indonesia,mobile_browser
+Yandex Browser,May 2024,0.05,ID,Indonesia,mobile_browser
+Yandex Browser,June 2024,0.04,ID,Indonesia,mobile_browser
+Yandex Browser,July 2024,0.04,ID,Indonesia,mobile_browser
+Yandex Browser,Aug 2024,0.04,ID,Indonesia,mobile_browser
+Yandex Browser,Sept 2024,0.03,ID,Indonesia,mobile_browser
+Yandex Browser,Oct 2024,0.03,ID,Indonesia,mobile_browser
+Yandex Browser,Nov 2024,0.01,ID,Indonesia,mobile_browser
+Yandex Browser,Dec 2024,0.02,ID,Indonesia,mobile_browser
+Yandex Browser,Jan 2025,0.04,ID,Indonesia,mobile_browser
+Android,Jan 2023,0.03,ID,Indonesia,mobile_browser
+Android,Feb 2023,0.04,ID,Indonesia,mobile_browser
+Android,Mar 2023,0.04,ID,Indonesia,mobile_browser
+Android,Apr 2023,0.04,ID,Indonesia,mobile_browser
+Android,May 2023,0.08,ID,Indonesia,mobile_browser
+Android,June 2023,0.09,ID,Indonesia,mobile_browser
+Android,July 2023,0.06,ID,Indonesia,mobile_browser
+Android,Aug 2023,0.05,ID,Indonesia,mobile_browser
+Android,Sept 2023,0.04,ID,Indonesia,mobile_browser
+Android,Oct 2023,0.04,ID,Indonesia,mobile_browser
+Android,Nov 2023,0.04,ID,Indonesia,mobile_browser
+Android,Dec 2023,0.04,ID,Indonesia,mobile_browser
+Android,Jan 2024,0.04,ID,Indonesia,mobile_browser
+Android,Feb 2024,0.06,ID,Indonesia,mobile_browser
+Android,Mar 2024,0.08,ID,Indonesia,mobile_browser
+Android,Apr 2024,0.08,ID,Indonesia,mobile_browser
+Android,May 2024,0.06,ID,Indonesia,mobile_browser
+Android,June 2024,0.05,ID,Indonesia,mobile_browser
+Android,July 2024,0.06,ID,Indonesia,mobile_browser
+Android,Aug 2024,0.06,ID,Indonesia,mobile_browser
+Android,Sept 2024,0.05,ID,Indonesia,mobile_browser
+Android,Oct 2024,0.04,ID,Indonesia,mobile_browser
+Android,Nov 2024,0.11,ID,Indonesia,mobile_browser
+Android,Dec 2024,0.14,ID,Indonesia,mobile_browser
+Android,Jan 2025,0.12,ID,Indonesia,mobile_browser
+Other,Jan 2023,0.09,ID,Indonesia,mobile_browser
+Other,Feb 2023,0.08,ID,Indonesia,mobile_browser
+Other,Mar 2023,0.08,ID,Indonesia,mobile_browser
+Other,Apr 2023,0.08,ID,Indonesia,mobile_browser
+Other,May 2023,0.09,ID,Indonesia,mobile_browser
+Other,June 2023,0.09,ID,Indonesia,mobile_browser
+Other,July 2023,0.1,ID,Indonesia,mobile_browser
+Other,Aug 2023,0.09,ID,Indonesia,mobile_browser
+Other,Sept 2023,0.1,ID,Indonesia,mobile_browser
+Other,Oct 2023,0.08,ID,Indonesia,mobile_browser
+Other,Nov 2023,0.08,ID,Indonesia,mobile_browser
+Other,Dec 2023,0.08,ID,Indonesia,mobile_browser
+Other,Jan 2024,0.09,ID,Indonesia,mobile_browser
+Other,Feb 2024,0.09,ID,Indonesia,mobile_browser
+Other,Mar 2024,0.1,ID,Indonesia,mobile_browser
+Other,Apr 2024,0.1,ID,Indonesia,mobile_browser
+Other,May 2024,0.11,ID,Indonesia,mobile_browser
+Other,June 2024,0.09,ID,Indonesia,mobile_browser
+Other,July 2024,0.1,ID,Indonesia,mobile_browser
+Other,Aug 2024,0.09,ID,Indonesia,mobile_browser
+Other,Sept 2024,0.11,ID,Indonesia,mobile_browser
+Other,Oct 2024,0.09,ID,Indonesia,mobile_browser
+Other,Nov 2024,0.05,ID,Indonesia,mobile_browser
+Other,Dec 2024,0.06,ID,Indonesia,mobile_browser
+Other,Jan 2025,0.08,ID,Indonesia,mobile_browser
+Safari,Jan 2023,61.62,JP,Japan,mobile_browser
+Safari,Feb 2023,62.7,JP,Japan,mobile_browser
+Safari,Mar 2023,62.66,JP,Japan,mobile_browser
+Safari,Apr 2023,63.23,JP,Japan,mobile_browser
+Safari,May 2023,62.53,JP,Japan,mobile_browser
+Safari,June 2023,60.51,JP,Japan,mobile_browser
+Safari,July 2023,61.22,JP,Japan,mobile_browser
+Safari,Aug 2023,61.81,JP,Japan,mobile_browser
+Safari,Sept 2023,61.55,JP,Japan,mobile_browser
+Safari,Oct 2023,62.28,JP,Japan,mobile_browser
+Safari,Nov 2023,59.93,JP,Japan,mobile_browser
+Safari,Dec 2023,58.38,JP,Japan,mobile_browser
+Safari,Jan 2024,58.01,JP,Japan,mobile_browser
+Safari,Feb 2024,57.07,JP,Japan,mobile_browser
+Safari,Mar 2024,55.85,JP,Japan,mobile_browser
+Safari,Apr 2024,52.19,JP,Japan,mobile_browser
+Safari,May 2024,51.7,JP,Japan,mobile_browser
+Safari,June 2024,48.92,JP,Japan,mobile_browser
+Safari,July 2024,49.36,JP,Japan,mobile_browser
+Safari,Aug 2024,48.81,JP,Japan,mobile_browser
+Safari,Sept 2024,47.78,JP,Japan,mobile_browser
+Safari,Oct 2024,47.82,JP,Japan,mobile_browser
+Safari,Nov 2024,47.65,JP,Japan,mobile_browser
+Safari,Dec 2024,46.19,JP,Japan,mobile_browser
+Safari,Jan 2025,47.7,JP,Japan,mobile_browser
+Chrome,Jan 2023,33.08,JP,Japan,mobile_browser
+Chrome,Feb 2023,32.34,JP,Japan,mobile_browser
+Chrome,Mar 2023,32.1,JP,Japan,mobile_browser
+Chrome,Apr 2023,31.44,JP,Japan,mobile_browser
+Chrome,May 2023,32.04,JP,Japan,mobile_browser
+Chrome,June 2023,34.2,JP,Japan,mobile_browser
+Chrome,July 2023,33.9,JP,Japan,mobile_browser
+Chrome,Aug 2023,33.56,JP,Japan,mobile_browser
+Chrome,Sept 2023,33.76,JP,Japan,mobile_browser
+Chrome,Oct 2023,32.71,JP,Japan,mobile_browser
+Chrome,Nov 2023,34.56,JP,Japan,mobile_browser
+Chrome,Dec 2023,36.31,JP,Japan,mobile_browser
+Chrome,Jan 2024,36.91,JP,Japan,mobile_browser
+Chrome,Feb 2024,37.57,JP,Japan,mobile_browser
+Chrome,Mar 2024,38.66,JP,Japan,mobile_browser
+Chrome,Apr 2024,42.44,JP,Japan,mobile_browser
+Chrome,May 2024,42.5,JP,Japan,mobile_browser
+Chrome,June 2024,45.19,JP,Japan,mobile_browser
+Chrome,July 2024,44.19,JP,Japan,mobile_browser
+Chrome,Aug 2024,44.84,JP,Japan,mobile_browser
+Chrome,Sept 2024,45.56,JP,Japan,mobile_browser
+Chrome,Oct 2024,45.46,JP,Japan,mobile_browser
+Chrome,Nov 2024,46.19,JP,Japan,mobile_browser
+Chrome,Dec 2024,47.95,JP,Japan,mobile_browser
+Chrome,Jan 2025,46.47,JP,Japan,mobile_browser
+Samsung Internet,Jan 2023,2.65,JP,Japan,mobile_browser
+Samsung Internet,Feb 2023,2.31,JP,Japan,mobile_browser
+Samsung Internet,Mar 2023,2.39,JP,Japan,mobile_browser
+Samsung Internet,Apr 2023,2.44,JP,Japan,mobile_browser
+Samsung Internet,May 2023,2.45,JP,Japan,mobile_browser
+Samsung Internet,June 2023,2.41,JP,Japan,mobile_browser
+Samsung Internet,July 2023,2.16,JP,Japan,mobile_browser
+Samsung Internet,Aug 2023,2.08,JP,Japan,mobile_browser
+Samsung Internet,Sept 2023,2.09,JP,Japan,mobile_browser
+Samsung Internet,Oct 2023,2.51,JP,Japan,mobile_browser
+Samsung Internet,Nov 2023,2.77,JP,Japan,mobile_browser
+Samsung Internet,Dec 2023,2.41,JP,Japan,mobile_browser
+Samsung Internet,Jan 2024,2.22,JP,Japan,mobile_browser
+Samsung Internet,Feb 2024,2.42,JP,Japan,mobile_browser
+Samsung Internet,Mar 2024,2.48,JP,Japan,mobile_browser
+Samsung Internet,Apr 2024,2.66,JP,Japan,mobile_browser
+Samsung Internet,May 2024,2.71,JP,Japan,mobile_browser
+Samsung Internet,June 2024,2.45,JP,Japan,mobile_browser
+Samsung Internet,July 2024,2.37,JP,Japan,mobile_browser
+Samsung Internet,Aug 2024,2.41,JP,Japan,mobile_browser
+Samsung Internet,Sept 2024,2.38,JP,Japan,mobile_browser
+Samsung Internet,Oct 2024,2.34,JP,Japan,mobile_browser
+Samsung Internet,Nov 2024,2.23,JP,Japan,mobile_browser
+Samsung Internet,Dec 2024,2.11,JP,Japan,mobile_browser
+Samsung Internet,Jan 2025,2.11,JP,Japan,mobile_browser
+Firefox,Jan 2023,0.88,JP,Japan,mobile_browser
+Firefox,Feb 2023,0.84,JP,Japan,mobile_browser
+Firefox,Mar 2023,0.88,JP,Japan,mobile_browser
+Firefox,Apr 2023,0.9,JP,Japan,mobile_browser
+Firefox,May 2023,0.87,JP,Japan,mobile_browser
+Firefox,June 2023,0.77,JP,Japan,mobile_browser
+Firefox,July 2023,0.76,JP,Japan,mobile_browser
+Firefox,Aug 2023,0.68,JP,Japan,mobile_browser
+Firefox,Sept 2023,0.69,JP,Japan,mobile_browser
+Firefox,Oct 2023,0.63,JP,Japan,mobile_browser
+Firefox,Nov 2023,0.67,JP,Japan,mobile_browser
+Firefox,Dec 2023,0.7,JP,Japan,mobile_browser
+Firefox,Jan 2024,0.65,JP,Japan,mobile_browser
+Firefox,Feb 2024,0.7,JP,Japan,mobile_browser
+Firefox,Mar 2024,0.76,JP,Japan,mobile_browser
+Firefox,Apr 2024,0.67,JP,Japan,mobile_browser
+Firefox,May 2024,0.95,JP,Japan,mobile_browser
+Firefox,June 2024,0.92,JP,Japan,mobile_browser
+Firefox,July 2024,1.06,JP,Japan,mobile_browser
+Firefox,Aug 2024,1.09,JP,Japan,mobile_browser
+Firefox,Sept 2024,1.18,JP,Japan,mobile_browser
+Firefox,Oct 2024,1.19,JP,Japan,mobile_browser
+Firefox,Nov 2024,1.07,JP,Japan,mobile_browser
+Firefox,Dec 2024,0.96,JP,Japan,mobile_browser
+Firefox,Jan 2025,1.05,JP,Japan,mobile_browser
+UC Browser,Jan 2023,0.42,JP,Japan,mobile_browser
+UC Browser,Feb 2023,0.5,JP,Japan,mobile_browser
+UC Browser,Mar 2023,0.59,JP,Japan,mobile_browser
+UC Browser,Apr 2023,0.64,JP,Japan,mobile_browser
+UC Browser,May 2023,0.63,JP,Japan,mobile_browser
+UC Browser,June 2023,0.71,JP,Japan,mobile_browser
+UC Browser,July 2023,0.6,JP,Japan,mobile_browser
+UC Browser,Aug 2023,0.56,JP,Japan,mobile_browser
+UC Browser,Sept 2023,0.51,JP,Japan,mobile_browser
+UC Browser,Oct 2023,0.45,JP,Japan,mobile_browser
+UC Browser,Nov 2023,0.56,JP,Japan,mobile_browser
+UC Browser,Dec 2023,0.61,JP,Japan,mobile_browser
+UC Browser,Jan 2024,0.55,JP,Japan,mobile_browser
+UC Browser,Feb 2024,0.55,JP,Japan,mobile_browser
+UC Browser,Mar 2024,0.64,JP,Japan,mobile_browser
+UC Browser,Apr 2024,0.56,JP,Japan,mobile_browser
+UC Browser,May 2024,0.6,JP,Japan,mobile_browser
+UC Browser,June 2024,0.73,JP,Japan,mobile_browser
+UC Browser,July 2024,0.79,JP,Japan,mobile_browser
+UC Browser,Aug 2024,0.74,JP,Japan,mobile_browser
+UC Browser,Sept 2024,0.7,JP,Japan,mobile_browser
+UC Browser,Oct 2024,0.71,JP,Japan,mobile_browser
+UC Browser,Nov 2024,0.59,JP,Japan,mobile_browser
+UC Browser,Dec 2024,0.58,JP,Japan,mobile_browser
+UC Browser,Jan 2025,0.53,JP,Japan,mobile_browser
+Edge,Jan 2023,0.19,JP,Japan,mobile_browser
+Edge,Feb 2023,0.19,JP,Japan,mobile_browser
+Edge,Mar 2023,0.2,JP,Japan,mobile_browser
+Edge,Apr 2023,0.21,JP,Japan,mobile_browser
+Edge,May 2023,0.24,JP,Japan,mobile_browser
+Edge,June 2023,0.26,JP,Japan,mobile_browser
+Edge,July 2023,0.26,JP,Japan,mobile_browser
+Edge,Aug 2023,0.3,JP,Japan,mobile_browser
+Edge,Sept 2023,0.32,JP,Japan,mobile_browser
+Edge,Oct 2023,0.36,JP,Japan,mobile_browser
+Edge,Nov 2023,0.41,JP,Japan,mobile_browser
+Edge,Dec 2023,0.39,JP,Japan,mobile_browser
+Edge,Jan 2024,0.48,JP,Japan,mobile_browser
+Edge,Feb 2024,0.5,JP,Japan,mobile_browser
+Edge,Mar 2024,0.45,JP,Japan,mobile_browser
+Edge,Apr 2024,0.46,JP,Japan,mobile_browser
+Edge,May 2024,0.48,JP,Japan,mobile_browser
+Edge,June 2024,0.64,JP,Japan,mobile_browser
+Edge,July 2024,0.85,JP,Japan,mobile_browser
+Edge,Aug 2024,0.86,JP,Japan,mobile_browser
+Edge,Sept 2024,1.11,JP,Japan,mobile_browser
+Edge,Oct 2024,1.17,JP,Japan,mobile_browser
+Edge,Nov 2024,1.13,JP,Japan,mobile_browser
+Edge,Dec 2024,1.12,JP,Japan,mobile_browser
+Edge,Jan 2025,1.06,JP,Japan,mobile_browser
+Opera,Jan 2023,0.29,JP,Japan,mobile_browser
+Opera,Feb 2023,0.26,JP,Japan,mobile_browser
+Opera,Mar 2023,0.26,JP,Japan,mobile_browser
+Opera,Apr 2023,0.28,JP,Japan,mobile_browser
+Opera,May 2023,0.29,JP,Japan,mobile_browser
+Opera,June 2023,0.31,JP,Japan,mobile_browser
+Opera,July 2023,0.31,JP,Japan,mobile_browser
+Opera,Aug 2023,0.29,JP,Japan,mobile_browser
+Opera,Sept 2023,0.28,JP,Japan,mobile_browser
+Opera,Oct 2023,0.29,JP,Japan,mobile_browser
+Opera,Nov 2023,0.36,JP,Japan,mobile_browser
+Opera,Dec 2023,0.39,JP,Japan,mobile_browser
+Opera,Jan 2024,0.37,JP,Japan,mobile_browser
+Opera,Feb 2024,0.38,JP,Japan,mobile_browser
+Opera,Mar 2024,0.37,JP,Japan,mobile_browser
+Opera,Apr 2024,0.34,JP,Japan,mobile_browser
+Opera,May 2024,0.38,JP,Japan,mobile_browser
+Opera,June 2024,0.36,JP,Japan,mobile_browser
+Opera,July 2024,0.36,JP,Japan,mobile_browser
+Opera,Aug 2024,0.39,JP,Japan,mobile_browser
+Opera,Sept 2024,0.36,JP,Japan,mobile_browser
+Opera,Oct 2024,0.38,JP,Japan,mobile_browser
+Opera,Nov 2024,0.36,JP,Japan,mobile_browser
+Opera,Dec 2024,0.3,JP,Japan,mobile_browser
+Opera,Jan 2025,0.29,JP,Japan,mobile_browser
+Android,Jan 2023,0.54,JP,Japan,mobile_browser
+Android,Feb 2023,0.51,JP,Japan,mobile_browser
+Android,Mar 2023,0.49,JP,Japan,mobile_browser
+Android,Apr 2023,0.38,JP,Japan,mobile_browser
+Android,May 2023,0.49,JP,Japan,mobile_browser
+Android,June 2023,0.37,JP,Japan,mobile_browser
+Android,July 2023,0.37,JP,Japan,mobile_browser
+Android,Aug 2023,0.26,JP,Japan,mobile_browser
+Android,Sept 2023,0.28,JP,Japan,mobile_browser
+Android,Oct 2023,0.32,JP,Japan,mobile_browser
+Android,Nov 2023,0.23,JP,Japan,mobile_browser
+Android,Dec 2023,0.18,JP,Japan,mobile_browser
+Android,Jan 2024,0.2,JP,Japan,mobile_browser
+Android,Feb 2024,0.17,JP,Japan,mobile_browser
+Android,Mar 2024,0.17,JP,Japan,mobile_browser
+Android,Apr 2024,0.13,JP,Japan,mobile_browser
+Android,May 2024,0.15,JP,Japan,mobile_browser
+Android,June 2024,0.17,JP,Japan,mobile_browser
+Android,July 2024,0.36,JP,Japan,mobile_browser
+Android,Aug 2024,0.2,JP,Japan,mobile_browser
+Android,Sept 2024,0.19,JP,Japan,mobile_browser
+Android,Oct 2024,0.16,JP,Japan,mobile_browser
+Android,Nov 2024,0.1,JP,Japan,mobile_browser
+Android,Dec 2024,0.09,JP,Japan,mobile_browser
+Android,Jan 2025,0.1,JP,Japan,mobile_browser
+QQ Browser,Jan 2023,0.06,JP,Japan,mobile_browser
+QQ Browser,Feb 2023,0.05,JP,Japan,mobile_browser
+QQ Browser,Mar 2023,0.04,JP,Japan,mobile_browser
+QQ Browser,Apr 2023,0.06,JP,Japan,mobile_browser
+QQ Browser,May 2023,0.07,JP,Japan,mobile_browser
+QQ Browser,June 2023,0.06,JP,Japan,mobile_browser
+QQ Browser,July 2023,0.08,JP,Japan,mobile_browser
+QQ Browser,Aug 2023,0.06,JP,Japan,mobile_browser
+QQ Browser,Sept 2023,0.06,JP,Japan,mobile_browser
+QQ Browser,Oct 2023,0.07,JP,Japan,mobile_browser
+QQ Browser,Nov 2023,0.09,JP,Japan,mobile_browser
+QQ Browser,Dec 2023,0.1,JP,Japan,mobile_browser
+QQ Browser,Jan 2024,0.1,JP,Japan,mobile_browser
+QQ Browser,Feb 2024,0.1,JP,Japan,mobile_browser
+QQ Browser,Mar 2024,0.09,JP,Japan,mobile_browser
+QQ Browser,Apr 2024,0.1,JP,Japan,mobile_browser
+QQ Browser,May 2024,0.11,JP,Japan,mobile_browser
+QQ Browser,June 2024,0.22,JP,Japan,mobile_browser
+QQ Browser,July 2024,0.24,JP,Japan,mobile_browser
+QQ Browser,Aug 2024,0.25,JP,Japan,mobile_browser
+QQ Browser,Sept 2024,0.31,JP,Japan,mobile_browser
+QQ Browser,Oct 2024,0.31,JP,Japan,mobile_browser
+QQ Browser,Nov 2024,0.24,JP,Japan,mobile_browser
+QQ Browser,Dec 2024,0.26,JP,Japan,mobile_browser
+QQ Browser,Jan 2025,0.25,JP,Japan,mobile_browser
+Other,Jan 2023,0.28,JP,Japan,mobile_browser
+Other,Feb 2023,0.3,JP,Japan,mobile_browser
+Other,Mar 2023,0.38,JP,Japan,mobile_browser
+Other,Apr 2023,0.42,JP,Japan,mobile_browser
+Other,May 2023,0.4,JP,Japan,mobile_browser
+Other,June 2023,0.39,JP,Japan,mobile_browser
+Other,July 2023,0.34,JP,Japan,mobile_browser
+Other,Aug 2023,0.38,JP,Japan,mobile_browser
+Other,Sept 2023,0.47,JP,Japan,mobile_browser
+Other,Oct 2023,0.39,JP,Japan,mobile_browser
+Other,Nov 2023,0.43,JP,Japan,mobile_browser
+Other,Dec 2023,0.52,JP,Japan,mobile_browser
+Other,Jan 2024,0.51,JP,Japan,mobile_browser
+Other,Feb 2024,0.53,JP,Japan,mobile_browser
+Other,Mar 2024,0.52,JP,Japan,mobile_browser
+Other,Apr 2024,0.44,JP,Japan,mobile_browser
+Other,May 2024,0.44,JP,Japan,mobile_browser
+Other,June 2024,0.39,JP,Japan,mobile_browser
+Other,July 2024,0.41,JP,Japan,mobile_browser
+Other,Aug 2024,0.4,JP,Japan,mobile_browser
+Other,Sept 2024,0.42,JP,Japan,mobile_browser
+Other,Oct 2024,0.46,JP,Japan,mobile_browser
+Other,Nov 2024,0.44,JP,Japan,mobile_browser
+Other,Dec 2024,0.44,JP,Japan,mobile_browser
+Other,Jan 2025,0.46,JP,Japan,mobile_browser
+Chrome,Jan 2023,36.81,KR,South Korea,mobile_browser
+Chrome,Feb 2023,37.51,KR,South Korea,mobile_browser
+Chrome,Mar 2023,36.97,KR,South Korea,mobile_browser
+Chrome,Apr 2023,35.13,KR,South Korea,mobile_browser
+Chrome,May 2023,35.34,KR,South Korea,mobile_browser
+Chrome,June 2023,38.17,KR,South Korea,mobile_browser
+Chrome,July 2023,38.72,KR,South Korea,mobile_browser
+Chrome,Aug 2023,39.81,KR,South Korea,mobile_browser
+Chrome,Sept 2023,40.7,KR,South Korea,mobile_browser
+Chrome,Oct 2023,42.16,KR,South Korea,mobile_browser
+Chrome,Nov 2023,41.52,KR,South Korea,mobile_browser
+Chrome,Dec 2023,40.56,KR,South Korea,mobile_browser
+Chrome,Jan 2024,38.21,KR,South Korea,mobile_browser
+Chrome,Feb 2024,37.83,KR,South Korea,mobile_browser
+Chrome,Mar 2024,38.14,KR,South Korea,mobile_browser
+Chrome,Apr 2024,39.18,KR,South Korea,mobile_browser
+Chrome,May 2024,40.2,KR,South Korea,mobile_browser
+Chrome,June 2024,41.09,KR,South Korea,mobile_browser
+Chrome,July 2024,41.17,KR,South Korea,mobile_browser
+Chrome,Aug 2024,44.12,KR,South Korea,mobile_browser
+Chrome,Sept 2024,43.92,KR,South Korea,mobile_browser
+Chrome,Oct 2024,42.72,KR,South Korea,mobile_browser
+Chrome,Nov 2024,42.84,KR,South Korea,mobile_browser
+Chrome,Dec 2024,41.8,KR,South Korea,mobile_browser
+Chrome,Jan 2025,42.66,KR,South Korea,mobile_browser
+Samsung Internet,Jan 2023,24.43,KR,South Korea,mobile_browser
+Samsung Internet,Feb 2023,23.49,KR,South Korea,mobile_browser
+Samsung Internet,Mar 2023,23.77,KR,South Korea,mobile_browser
+Samsung Internet,Apr 2023,24.81,KR,South Korea,mobile_browser
+Samsung Internet,May 2023,25.56,KR,South Korea,mobile_browser
+Samsung Internet,June 2023,23.8,KR,South Korea,mobile_browser
+Samsung Internet,July 2023,25.0,KR,South Korea,mobile_browser
+Samsung Internet,Aug 2023,23.91,KR,South Korea,mobile_browser
+Samsung Internet,Sept 2023,25.83,KR,South Korea,mobile_browser
+Samsung Internet,Oct 2023,25.87,KR,South Korea,mobile_browser
+Samsung Internet,Nov 2023,26.37,KR,South Korea,mobile_browser
+Samsung Internet,Dec 2023,26.42,KR,South Korea,mobile_browser
+Samsung Internet,Jan 2024,25.82,KR,South Korea,mobile_browser
+Samsung Internet,Feb 2024,26.29,KR,South Korea,mobile_browser
+Samsung Internet,Mar 2024,25.53,KR,South Korea,mobile_browser
+Samsung Internet,Apr 2024,25.55,KR,South Korea,mobile_browser
+Samsung Internet,May 2024,27.73,KR,South Korea,mobile_browser
+Samsung Internet,June 2024,26.94,KR,South Korea,mobile_browser
+Samsung Internet,July 2024,26.09,KR,South Korea,mobile_browser
+Samsung Internet,Aug 2024,25.01,KR,South Korea,mobile_browser
+Samsung Internet,Sept 2024,24.96,KR,South Korea,mobile_browser
+Samsung Internet,Oct 2024,24.98,KR,South Korea,mobile_browser
+Samsung Internet,Nov 2024,25.3,KR,South Korea,mobile_browser
+Samsung Internet,Dec 2024,24.95,KR,South Korea,mobile_browser
+Samsung Internet,Jan 2025,25.06,KR,South Korea,mobile_browser
+Safari,Jan 2023,25.61,KR,South Korea,mobile_browser
+Safari,Feb 2023,26.24,KR,South Korea,mobile_browser
+Safari,Mar 2023,26.61,KR,South Korea,mobile_browser
+Safari,Apr 2023,27.65,KR,South Korea,mobile_browser
+Safari,May 2023,27.16,KR,South Korea,mobile_browser
+Safari,June 2023,26.3,KR,South Korea,mobile_browser
+Safari,July 2023,25.61,KR,South Korea,mobile_browser
+Safari,Aug 2023,25.87,KR,South Korea,mobile_browser
+Safari,Sept 2023,23.08,KR,South Korea,mobile_browser
+Safari,Oct 2023,21.96,KR,South Korea,mobile_browser
+Safari,Nov 2023,21.23,KR,South Korea,mobile_browser
+Safari,Dec 2023,21.08,KR,South Korea,mobile_browser
+Safari,Jan 2024,23.37,KR,South Korea,mobile_browser
+Safari,Feb 2024,23.19,KR,South Korea,mobile_browser
+Safari,Mar 2024,23.18,KR,South Korea,mobile_browser
+Safari,Apr 2024,21.26,KR,South Korea,mobile_browser
+Safari,May 2024,17.9,KR,South Korea,mobile_browser
+Safari,June 2024,17.78,KR,South Korea,mobile_browser
+Safari,July 2024,18.47,KR,South Korea,mobile_browser
+Safari,Aug 2024,17.58,KR,South Korea,mobile_browser
+Safari,Sept 2024,17.51,KR,South Korea,mobile_browser
+Safari,Oct 2024,17.97,KR,South Korea,mobile_browser
+Safari,Nov 2024,17.64,KR,South Korea,mobile_browser
+Safari,Dec 2024,17.73,KR,South Korea,mobile_browser
+Safari,Jan 2025,18.3,KR,South Korea,mobile_browser
+Whale Browser,Jan 2023,11.6,KR,South Korea,mobile_browser
+Whale Browser,Feb 2023,11.2,KR,South Korea,mobile_browser
+Whale Browser,Mar 2023,11.07,KR,South Korea,mobile_browser
+Whale Browser,Apr 2023,10.86,KR,South Korea,mobile_browser
+Whale Browser,May 2023,10.35,KR,South Korea,mobile_browser
+Whale Browser,June 2023,10.38,KR,South Korea,mobile_browser
+Whale Browser,July 2023,9.37,KR,South Korea,mobile_browser
+Whale Browser,Aug 2023,9.01,KR,South Korea,mobile_browser
+Whale Browser,Sept 2023,8.99,KR,South Korea,mobile_browser
+Whale Browser,Oct 2023,8.65,KR,South Korea,mobile_browser
+Whale Browser,Nov 2023,9.51,KR,South Korea,mobile_browser
+Whale Browser,Dec 2023,10.52,KR,South Korea,mobile_browser
+Whale Browser,Jan 2024,11.31,KR,South Korea,mobile_browser
+Whale Browser,Feb 2024,11.44,KR,South Korea,mobile_browser
+Whale Browser,Mar 2024,11.89,KR,South Korea,mobile_browser
+Whale Browser,Apr 2024,12.65,KR,South Korea,mobile_browser
+Whale Browser,May 2024,12.79,KR,South Korea,mobile_browser
+Whale Browser,June 2024,12.79,KR,South Korea,mobile_browser
+Whale Browser,July 2024,12.81,KR,South Korea,mobile_browser
+Whale Browser,Aug 2024,11.77,KR,South Korea,mobile_browser
+Whale Browser,Sept 2024,12.15,KR,South Korea,mobile_browser
+Whale Browser,Oct 2024,12.8,KR,South Korea,mobile_browser
+Whale Browser,Nov 2024,12.74,KR,South Korea,mobile_browser
+Whale Browser,Dec 2024,14.06,KR,South Korea,mobile_browser
+Whale Browser,Jan 2025,12.53,KR,South Korea,mobile_browser
+Opera,Jan 2023,0.21,KR,South Korea,mobile_browser
+Opera,Feb 2023,0.2,KR,South Korea,mobile_browser
+Opera,Mar 2023,0.22,KR,South Korea,mobile_browser
+Opera,Apr 2023,0.27,KR,South Korea,mobile_browser
+Opera,May 2023,0.27,KR,South Korea,mobile_browser
+Opera,June 2023,0.25,KR,South Korea,mobile_browser
+Opera,July 2023,0.28,KR,South Korea,mobile_browser
+Opera,Aug 2023,0.35,KR,South Korea,mobile_browser
+Opera,Sept 2023,0.41,KR,South Korea,mobile_browser
+Opera,Oct 2023,0.42,KR,South Korea,mobile_browser
+Opera,Nov 2023,0.45,KR,South Korea,mobile_browser
+Opera,Dec 2023,0.36,KR,South Korea,mobile_browser
+Opera,Jan 2024,0.32,KR,South Korea,mobile_browser
+Opera,Feb 2024,0.32,KR,South Korea,mobile_browser
+Opera,Mar 2024,0.29,KR,South Korea,mobile_browser
+Opera,Apr 2024,0.34,KR,South Korea,mobile_browser
+Opera,May 2024,0.34,KR,South Korea,mobile_browser
+Opera,June 2024,0.34,KR,South Korea,mobile_browser
+Opera,July 2024,0.34,KR,South Korea,mobile_browser
+Opera,Aug 2024,0.32,KR,South Korea,mobile_browser
+Opera,Sept 2024,0.26,KR,South Korea,mobile_browser
+Opera,Oct 2024,0.26,KR,South Korea,mobile_browser
+Opera,Nov 2024,0.28,KR,South Korea,mobile_browser
+Opera,Dec 2024,0.26,KR,South Korea,mobile_browser
+Opera,Jan 2025,0.26,KR,South Korea,mobile_browser
+Firefox,Jan 2023,0.2,KR,South Korea,mobile_browser
+Firefox,Feb 2023,0.2,KR,South Korea,mobile_browser
+Firefox,Mar 2023,0.2,KR,South Korea,mobile_browser
+Firefox,Apr 2023,0.2,KR,South Korea,mobile_browser
+Firefox,May 2023,0.21,KR,South Korea,mobile_browser
+Firefox,June 2023,0.22,KR,South Korea,mobile_browser
+Firefox,July 2023,0.21,KR,South Korea,mobile_browser
+Firefox,Aug 2023,0.19,KR,South Korea,mobile_browser
+Firefox,Sept 2023,0.23,KR,South Korea,mobile_browser
+Firefox,Oct 2023,0.23,KR,South Korea,mobile_browser
+Firefox,Nov 2023,0.21,KR,South Korea,mobile_browser
+Firefox,Dec 2023,0.24,KR,South Korea,mobile_browser
+Firefox,Jan 2024,0.19,KR,South Korea,mobile_browser
+Firefox,Feb 2024,0.19,KR,South Korea,mobile_browser
+Firefox,Mar 2024,0.19,KR,South Korea,mobile_browser
+Firefox,Apr 2024,0.24,KR,South Korea,mobile_browser
+Firefox,May 2024,0.25,KR,South Korea,mobile_browser
+Firefox,June 2024,0.24,KR,South Korea,mobile_browser
+Firefox,July 2024,0.28,KR,South Korea,mobile_browser
+Firefox,Aug 2024,0.32,KR,South Korea,mobile_browser
+Firefox,Sept 2024,0.33,KR,South Korea,mobile_browser
+Firefox,Oct 2024,0.33,KR,South Korea,mobile_browser
+Firefox,Nov 2024,0.31,KR,South Korea,mobile_browser
+Firefox,Dec 2024,0.3,KR,South Korea,mobile_browser
+Firefox,Jan 2025,0.32,KR,South Korea,mobile_browser
+Puffin,Jan 2023,0.51,KR,South Korea,mobile_browser
+Puffin,Feb 2023,0.51,KR,South Korea,mobile_browser
+Puffin,Mar 2023,0.55,KR,South Korea,mobile_browser
+Puffin,Apr 2023,0.51,KR,South Korea,mobile_browser
+Puffin,May 2023,0.49,KR,South Korea,mobile_browser
+Puffin,June 2023,0.16,KR,South Korea,mobile_browser
+Puffin,July 2023,0.13,KR,South Korea,mobile_browser
+Puffin,Aug 2023,0.14,KR,South Korea,mobile_browser
+Puffin,Sept 2023,0.07,KR,South Korea,mobile_browser
+Puffin,Oct 2023,0.06,KR,South Korea,mobile_browser
+Puffin,Nov 2023,0.05,KR,South Korea,mobile_browser
+Puffin,Dec 2023,0.06,KR,South Korea,mobile_browser
+Puffin,Jan 2024,0.08,KR,South Korea,mobile_browser
+Puffin,Feb 2024,0.07,KR,South Korea,mobile_browser
+Puffin,Mar 2024,0.06,KR,South Korea,mobile_browser
+Puffin,Apr 2024,0.07,KR,South Korea,mobile_browser
+Puffin,May 2024,0.08,KR,South Korea,mobile_browser
+Puffin,June 2024,0.07,KR,South Korea,mobile_browser
+Puffin,July 2024,0.07,KR,South Korea,mobile_browser
+Puffin,Aug 2024,0.08,KR,South Korea,mobile_browser
+Puffin,Sept 2024,0.07,KR,South Korea,mobile_browser
+Puffin,Oct 2024,0.08,KR,South Korea,mobile_browser
+Puffin,Nov 2024,0.08,KR,South Korea,mobile_browser
+Puffin,Dec 2024,0.08,KR,South Korea,mobile_browser
+Puffin,Jan 2025,0.07,KR,South Korea,mobile_browser
+Android,Jan 2023,0.31,KR,South Korea,mobile_browser
+Android,Feb 2023,0.24,KR,South Korea,mobile_browser
+Android,Mar 2023,0.18,KR,South Korea,mobile_browser
+Android,Apr 2023,0.14,KR,South Korea,mobile_browser
+Android,May 2023,0.15,KR,South Korea,mobile_browser
+Android,June 2023,0.2,KR,South Korea,mobile_browser
+Android,July 2023,0.19,KR,South Korea,mobile_browser
+Android,Aug 2023,0.22,KR,South Korea,mobile_browser
+Android,Sept 2023,0.18,KR,South Korea,mobile_browser
+Android,Oct 2023,0.2,KR,South Korea,mobile_browser
+Android,Nov 2023,0.22,KR,South Korea,mobile_browser
+Android,Dec 2023,0.22,KR,South Korea,mobile_browser
+Android,Jan 2024,0.21,KR,South Korea,mobile_browser
+Android,Feb 2024,0.21,KR,South Korea,mobile_browser
+Android,Mar 2024,0.23,KR,South Korea,mobile_browser
+Android,Apr 2024,0.2,KR,South Korea,mobile_browser
+Android,May 2024,0.19,KR,South Korea,mobile_browser
+Android,June 2024,0.2,KR,South Korea,mobile_browser
+Android,July 2024,0.19,KR,South Korea,mobile_browser
+Android,Aug 2024,0.18,KR,South Korea,mobile_browser
+Android,Sept 2024,0.17,KR,South Korea,mobile_browser
+Android,Oct 2024,0.2,KR,South Korea,mobile_browser
+Android,Nov 2024,0.18,KR,South Korea,mobile_browser
+Android,Dec 2024,0.18,KR,South Korea,mobile_browser
+Android,Jan 2025,0.17,KR,South Korea,mobile_browser
+Edge,Jan 2023,0.12,KR,South Korea,mobile_browser
+Edge,Feb 2023,0.14,KR,South Korea,mobile_browser
+Edge,Mar 2023,0.11,KR,South Korea,mobile_browser
+Edge,Apr 2023,0.11,KR,South Korea,mobile_browser
+Edge,May 2023,0.13,KR,South Korea,mobile_browser
+Edge,June 2023,0.13,KR,South Korea,mobile_browser
+Edge,July 2023,0.16,KR,South Korea,mobile_browser
+Edge,Aug 2023,0.2,KR,South Korea,mobile_browser
+Edge,Sept 2023,0.21,KR,South Korea,mobile_browser
+Edge,Oct 2023,0.22,KR,South Korea,mobile_browser
+Edge,Nov 2023,0.16,KR,South Korea,mobile_browser
+Edge,Dec 2023,0.17,KR,South Korea,mobile_browser
+Edge,Jan 2024,0.15,KR,South Korea,mobile_browser
+Edge,Feb 2024,0.15,KR,South Korea,mobile_browser
+Edge,Mar 2024,0.15,KR,South Korea,mobile_browser
+Edge,Apr 2024,0.17,KR,South Korea,mobile_browser
+Edge,May 2024,0.18,KR,South Korea,mobile_browser
+Edge,June 2024,0.18,KR,South Korea,mobile_browser
+Edge,July 2024,0.2,KR,South Korea,mobile_browser
+Edge,Aug 2024,0.26,KR,South Korea,mobile_browser
+Edge,Sept 2024,0.26,KR,South Korea,mobile_browser
+Edge,Oct 2024,0.28,KR,South Korea,mobile_browser
+Edge,Nov 2024,0.27,KR,South Korea,mobile_browser
+Edge,Dec 2024,0.21,KR,South Korea,mobile_browser
+Edge,Jan 2025,0.21,KR,South Korea,mobile_browser
+Other,Jan 2023,0.21,KR,South Korea,mobile_browser
+Other,Feb 2023,0.27,KR,South Korea,mobile_browser
+Other,Mar 2023,0.33,KR,South Korea,mobile_browser
+Other,Apr 2023,0.32,KR,South Korea,mobile_browser
+Other,May 2023,0.35,KR,South Korea,mobile_browser
+Other,June 2023,0.39,KR,South Korea,mobile_browser
+Other,July 2023,0.33,KR,South Korea,mobile_browser
+Other,Aug 2023,0.3,KR,South Korea,mobile_browser
+Other,Sept 2023,0.29,KR,South Korea,mobile_browser
+Other,Oct 2023,0.24,KR,South Korea,mobile_browser
+Other,Nov 2023,0.28,KR,South Korea,mobile_browser
+Other,Dec 2023,0.36,KR,South Korea,mobile_browser
+Other,Jan 2024,0.34,KR,South Korea,mobile_browser
+Other,Feb 2024,0.31,KR,South Korea,mobile_browser
+Other,Mar 2024,0.34,KR,South Korea,mobile_browser
+Other,Apr 2024,0.33,KR,South Korea,mobile_browser
+Other,May 2024,0.33,KR,South Korea,mobile_browser
+Other,June 2024,0.37,KR,South Korea,mobile_browser
+Other,July 2024,0.38,KR,South Korea,mobile_browser
+Other,Aug 2024,0.36,KR,South Korea,mobile_browser
+Other,Sept 2024,0.36,KR,South Korea,mobile_browser
+Other,Oct 2024,0.38,KR,South Korea,mobile_browser
+Other,Nov 2024,0.37,KR,South Korea,mobile_browser
+Other,Dec 2024,0.43,KR,South Korea,mobile_browser
+Other,Jan 2025,0.41,KR,South Korea,mobile_browser
+Chrome,Jan 2023,86.86,PH,Philippines,mobile_browser
+Chrome,Feb 2023,86.94,PH,Philippines,mobile_browser
+Chrome,Mar 2023,86.42,PH,Philippines,mobile_browser
+Chrome,Apr 2023,84.87,PH,Philippines,mobile_browser
+Chrome,May 2023,84.42,PH,Philippines,mobile_browser
+Chrome,June 2023,83.1,PH,Philippines,mobile_browser
+Chrome,July 2023,82.78,PH,Philippines,mobile_browser
+Chrome,Aug 2023,83.02,PH,Philippines,mobile_browser
+Chrome,Sept 2023,83.61,PH,Philippines,mobile_browser
+Chrome,Oct 2023,84.29,PH,Philippines,mobile_browser
+Chrome,Nov 2023,85.4,PH,Philippines,mobile_browser
+Chrome,Dec 2023,84.54,PH,Philippines,mobile_browser
+Chrome,Jan 2024,83.31,PH,Philippines,mobile_browser
+Chrome,Feb 2024,83.45,PH,Philippines,mobile_browser
+Chrome,Mar 2024,82.43,PH,Philippines,mobile_browser
+Chrome,Apr 2024,82.69,PH,Philippines,mobile_browser
+Chrome,May 2024,82.8,PH,Philippines,mobile_browser
+Chrome,June 2024,81.2,PH,Philippines,mobile_browser
+Chrome,July 2024,80.15,PH,Philippines,mobile_browser
+Chrome,Aug 2024,80.13,PH,Philippines,mobile_browser
+Chrome,Sept 2024,88.87,PH,Philippines,mobile_browser
+Chrome,Oct 2024,97.25,PH,Philippines,mobile_browser
+Chrome,Nov 2024,97.36,PH,Philippines,mobile_browser
+Chrome,Dec 2024,96.89,PH,Philippines,mobile_browser
+Chrome,Jan 2025,95.13,PH,Philippines,mobile_browser
+Safari,Jan 2023,8.21,PH,Philippines,mobile_browser
+Safari,Feb 2023,8.64,PH,Philippines,mobile_browser
+Safari,Mar 2023,9.29,PH,Philippines,mobile_browser
+Safari,Apr 2023,10.14,PH,Philippines,mobile_browser
+Safari,May 2023,10.49,PH,Philippines,mobile_browser
+Safari,June 2023,11.49,PH,Philippines,mobile_browser
+Safari,July 2023,11.7,PH,Philippines,mobile_browser
+Safari,Aug 2023,11.52,PH,Philippines,mobile_browser
+Safari,Sept 2023,11.19,PH,Philippines,mobile_browser
+Safari,Oct 2023,10.37,PH,Philippines,mobile_browser
+Safari,Nov 2023,9.89,PH,Philippines,mobile_browser
+Safari,Dec 2023,10.03,PH,Philippines,mobile_browser
+Safari,Jan 2024,11.12,PH,Philippines,mobile_browser
+Safari,Feb 2024,11.29,PH,Philippines,mobile_browser
+Safari,Mar 2024,12.29,PH,Philippines,mobile_browser
+Safari,Apr 2024,12.41,PH,Philippines,mobile_browser
+Safari,May 2024,12.61,PH,Philippines,mobile_browser
+Safari,June 2024,14.37,PH,Philippines,mobile_browser
+Safari,July 2024,15.08,PH,Philippines,mobile_browser
+Safari,Aug 2024,15.04,PH,Philippines,mobile_browser
+Safari,Sept 2024,8.29,PH,Philippines,mobile_browser
+Safari,Oct 2024,2.02,PH,Philippines,mobile_browser
+Safari,Nov 2024,1.88,PH,Philippines,mobile_browser
+Safari,Dec 2024,2.16,PH,Philippines,mobile_browser
+Safari,Jan 2025,3.49,PH,Philippines,mobile_browser
+Samsung Internet,Jan 2023,2.3,PH,Philippines,mobile_browser
+Samsung Internet,Feb 2023,2.1,PH,Philippines,mobile_browser
+Samsung Internet,Mar 2023,1.88,PH,Philippines,mobile_browser
+Samsung Internet,Apr 2023,2.22,PH,Philippines,mobile_browser
+Samsung Internet,May 2023,2.27,PH,Philippines,mobile_browser
+Samsung Internet,June 2023,2.3,PH,Philippines,mobile_browser
+Samsung Internet,July 2023,2.32,PH,Philippines,mobile_browser
+Samsung Internet,Aug 2023,2.33,PH,Philippines,mobile_browser
+Samsung Internet,Sept 2023,2.04,PH,Philippines,mobile_browser
+Samsung Internet,Oct 2023,1.92,PH,Philippines,mobile_browser
+Samsung Internet,Nov 2023,1.75,PH,Philippines,mobile_browser
+Samsung Internet,Dec 2023,1.93,PH,Philippines,mobile_browser
+Samsung Internet,Jan 2024,2.08,PH,Philippines,mobile_browser
+Samsung Internet,Feb 2024,2.07,PH,Philippines,mobile_browser
+Samsung Internet,Mar 2024,2.09,PH,Philippines,mobile_browser
+Samsung Internet,Apr 2024,2.02,PH,Philippines,mobile_browser
+Samsung Internet,May 2024,2.1,PH,Philippines,mobile_browser
+Samsung Internet,June 2024,2.14,PH,Philippines,mobile_browser
+Samsung Internet,July 2024,2.38,PH,Philippines,mobile_browser
+Samsung Internet,Aug 2024,2.58,PH,Philippines,mobile_browser
+Samsung Internet,Sept 2024,1.51,PH,Philippines,mobile_browser
+Samsung Internet,Oct 2024,0.31,PH,Philippines,mobile_browser
+Samsung Internet,Nov 2024,0.29,PH,Philippines,mobile_browser
+Samsung Internet,Dec 2024,0.4,PH,Philippines,mobile_browser
+Samsung Internet,Jan 2025,0.59,PH,Philippines,mobile_browser
+Opera,Jan 2023,0.91,PH,Philippines,mobile_browser
+Opera,Feb 2023,0.8,PH,Philippines,mobile_browser
+Opera,Mar 2023,0.82,PH,Philippines,mobile_browser
+Opera,Apr 2023,0.96,PH,Philippines,mobile_browser
+Opera,May 2023,0.99,PH,Philippines,mobile_browser
+Opera,June 2023,1.05,PH,Philippines,mobile_browser
+Opera,July 2023,1.03,PH,Philippines,mobile_browser
+Opera,Aug 2023,1.04,PH,Philippines,mobile_browser
+Opera,Sept 2023,0.98,PH,Philippines,mobile_browser
+Opera,Oct 2023,1.03,PH,Philippines,mobile_browser
+Opera,Nov 2023,0.92,PH,Philippines,mobile_browser
+Opera,Dec 2023,1.14,PH,Philippines,mobile_browser
+Opera,Jan 2024,1.07,PH,Philippines,mobile_browser
+Opera,Feb 2024,1.12,PH,Philippines,mobile_browser
+Opera,Mar 2024,1.07,PH,Philippines,mobile_browser
+Opera,Apr 2024,1.01,PH,Philippines,mobile_browser
+Opera,May 2024,0.86,PH,Philippines,mobile_browser
+Opera,June 2024,0.8,PH,Philippines,mobile_browser
+Opera,July 2024,0.89,PH,Philippines,mobile_browser
+Opera,Aug 2024,0.78,PH,Philippines,mobile_browser
+Opera,Sept 2024,0.44,PH,Philippines,mobile_browser
+Opera,Oct 2024,0.11,PH,Philippines,mobile_browser
+Opera,Nov 2024,0.11,PH,Philippines,mobile_browser
+Opera,Dec 2024,0.14,PH,Philippines,mobile_browser
+Opera,Jan 2025,0.22,PH,Philippines,mobile_browser
+UC Browser,Jan 2023,0.81,PH,Philippines,mobile_browser
+UC Browser,Feb 2023,0.73,PH,Philippines,mobile_browser
+UC Browser,Mar 2023,0.72,PH,Philippines,mobile_browser
+UC Browser,Apr 2023,0.88,PH,Philippines,mobile_browser
+UC Browser,May 2023,0.92,PH,Philippines,mobile_browser
+UC Browser,June 2023,1.03,PH,Philippines,mobile_browser
+UC Browser,July 2023,0.96,PH,Philippines,mobile_browser
+UC Browser,Aug 2023,0.97,PH,Philippines,mobile_browser
+UC Browser,Sept 2023,0.9,PH,Philippines,mobile_browser
+UC Browser,Oct 2023,0.82,PH,Philippines,mobile_browser
+UC Browser,Nov 2023,0.75,PH,Philippines,mobile_browser
+UC Browser,Dec 2023,0.88,PH,Philippines,mobile_browser
+UC Browser,Jan 2024,0.88,PH,Philippines,mobile_browser
+UC Browser,Feb 2024,0.85,PH,Philippines,mobile_browser
+UC Browser,Mar 2024,0.81,PH,Philippines,mobile_browser
+UC Browser,Apr 2024,0.67,PH,Philippines,mobile_browser
+UC Browser,May 2024,0.65,PH,Philippines,mobile_browser
+UC Browser,June 2024,0.62,PH,Philippines,mobile_browser
+UC Browser,July 2024,0.63,PH,Philippines,mobile_browser
+UC Browser,Aug 2024,0.65,PH,Philippines,mobile_browser
+UC Browser,Sept 2024,0.35,PH,Philippines,mobile_browser
+UC Browser,Oct 2024,0.08,PH,Philippines,mobile_browser
+UC Browser,Nov 2024,0.09,PH,Philippines,mobile_browser
+UC Browser,Dec 2024,0.09,PH,Philippines,mobile_browser
+UC Browser,Jan 2025,0.14,PH,Philippines,mobile_browser
+Puffin,Jan 2023,0.56,PH,Philippines,mobile_browser
+Puffin,Feb 2023,0.41,PH,Philippines,mobile_browser
+Puffin,Mar 2023,0.5,PH,Philippines,mobile_browser
+Puffin,Apr 2023,0.48,PH,Philippines,mobile_browser
+Puffin,May 2023,0.5,PH,Philippines,mobile_browser
+Puffin,June 2023,0.49,PH,Philippines,mobile_browser
+Puffin,July 2023,0.61,PH,Philippines,mobile_browser
+Puffin,Aug 2023,0.59,PH,Philippines,mobile_browser
+Puffin,Sept 2023,0.71,PH,Philippines,mobile_browser
+Puffin,Oct 2023,1.06,PH,Philippines,mobile_browser
+Puffin,Nov 2023,0.74,PH,Philippines,mobile_browser
+Puffin,Dec 2023,0.87,PH,Philippines,mobile_browser
+Puffin,Jan 2024,0.89,PH,Philippines,mobile_browser
+Puffin,Feb 2024,0.56,PH,Philippines,mobile_browser
+Puffin,Mar 2024,0.66,PH,Philippines,mobile_browser
+Puffin,Apr 2024,0.52,PH,Philippines,mobile_browser
+Puffin,May 2024,0.33,PH,Philippines,mobile_browser
+Puffin,June 2024,0.21,PH,Philippines,mobile_browser
+Puffin,July 2024,0.22,PH,Philippines,mobile_browser
+Puffin,Aug 2024,0.18,PH,Philippines,mobile_browser
+Puffin,Sept 2024,0.1,PH,Philippines,mobile_browser
+Puffin,Oct 2024,0.04,PH,Philippines,mobile_browser
+Puffin,Nov 2024,0.04,PH,Philippines,mobile_browser
+Puffin,Dec 2024,0.05,PH,Philippines,mobile_browser
+Puffin,Jan 2025,0.06,PH,Philippines,mobile_browser
+Android,Jan 2023,0.09,PH,Philippines,mobile_browser
+Android,Feb 2023,0.09,PH,Philippines,mobile_browser
+Android,Mar 2023,0.09,PH,Philippines,mobile_browser
+Android,Apr 2023,0.09,PH,Philippines,mobile_browser
+Android,May 2023,0.1,PH,Philippines,mobile_browser
+Android,June 2023,0.12,PH,Philippines,mobile_browser
+Android,July 2023,0.13,PH,Philippines,mobile_browser
+Android,Aug 2023,0.11,PH,Philippines,mobile_browser
+Android,Sept 2023,0.15,PH,Philippines,mobile_browser
+Android,Oct 2023,0.14,PH,Philippines,mobile_browser
+Android,Nov 2023,0.15,PH,Philippines,mobile_browser
+Android,Dec 2023,0.15,PH,Philippines,mobile_browser
+Android,Jan 2024,0.16,PH,Philippines,mobile_browser
+Android,Feb 2024,0.13,PH,Philippines,mobile_browser
+Android,Mar 2024,0.16,PH,Philippines,mobile_browser
+Android,Apr 2024,0.2,PH,Philippines,mobile_browser
+Android,May 2024,0.18,PH,Philippines,mobile_browser
+Android,June 2024,0.17,PH,Philippines,mobile_browser
+Android,July 2024,0.13,PH,Philippines,mobile_browser
+Android,Aug 2024,0.13,PH,Philippines,mobile_browser
+Android,Sept 2024,0.14,PH,Philippines,mobile_browser
+Android,Oct 2024,0.12,PH,Philippines,mobile_browser
+Android,Nov 2024,0.15,PH,Philippines,mobile_browser
+Android,Dec 2024,0.19,PH,Philippines,mobile_browser
+Android,Jan 2025,0.23,PH,Philippines,mobile_browser
+Firefox,Jan 2023,0.14,PH,Philippines,mobile_browser
+Firefox,Feb 2023,0.13,PH,Philippines,mobile_browser
+Firefox,Mar 2023,0.13,PH,Philippines,mobile_browser
+Firefox,Apr 2023,0.16,PH,Philippines,mobile_browser
+Firefox,May 2023,0.16,PH,Philippines,mobile_browser
+Firefox,June 2023,0.22,PH,Philippines,mobile_browser
+Firefox,July 2023,0.26,PH,Philippines,mobile_browser
+Firefox,Aug 2023,0.17,PH,Philippines,mobile_browser
+Firefox,Sept 2023,0.18,PH,Philippines,mobile_browser
+Firefox,Oct 2023,0.19,PH,Philippines,mobile_browser
+Firefox,Nov 2023,0.15,PH,Philippines,mobile_browser
+Firefox,Dec 2023,0.17,PH,Philippines,mobile_browser
+Firefox,Jan 2024,0.19,PH,Philippines,mobile_browser
+Firefox,Feb 2024,0.19,PH,Philippines,mobile_browser
+Firefox,Mar 2024,0.18,PH,Philippines,mobile_browser
+Firefox,Apr 2024,0.17,PH,Philippines,mobile_browser
+Firefox,May 2024,0.16,PH,Philippines,mobile_browser
+Firefox,June 2024,0.19,PH,Philippines,mobile_browser
+Firefox,July 2024,0.2,PH,Philippines,mobile_browser
+Firefox,Aug 2024,0.19,PH,Philippines,mobile_browser
+Firefox,Sept 2024,0.1,PH,Philippines,mobile_browser
+Firefox,Oct 2024,0.02,PH,Philippines,mobile_browser
+Firefox,Nov 2024,0.03,PH,Philippines,mobile_browser
+Firefox,Dec 2024,0.03,PH,Philippines,mobile_browser
+Firefox,Jan 2025,0.05,PH,Philippines,mobile_browser
+Edge,Jan 2023,0.06,PH,Philippines,mobile_browser
+Edge,Feb 2023,0.06,PH,Philippines,mobile_browser
+Edge,Mar 2023,0.07,PH,Philippines,mobile_browser
+Edge,Apr 2023,0.08,PH,Philippines,mobile_browser
+Edge,May 2023,0.08,PH,Philippines,mobile_browser
+Edge,June 2023,0.1,PH,Philippines,mobile_browser
+Edge,July 2023,0.1,PH,Philippines,mobile_browser
+Edge,Aug 2023,0.1,PH,Philippines,mobile_browser
+Edge,Sept 2023,0.09,PH,Philippines,mobile_browser
+Edge,Oct 2023,0.09,PH,Philippines,mobile_browser
+Edge,Nov 2023,0.1,PH,Philippines,mobile_browser
+Edge,Dec 2023,0.11,PH,Philippines,mobile_browser
+Edge,Jan 2024,0.12,PH,Philippines,mobile_browser
+Edge,Feb 2024,0.15,PH,Philippines,mobile_browser
+Edge,Mar 2024,0.12,PH,Philippines,mobile_browser
+Edge,Apr 2024,0.16,PH,Philippines,mobile_browser
+Edge,May 2024,0.15,PH,Philippines,mobile_browser
+Edge,June 2024,0.18,PH,Philippines,mobile_browser
+Edge,July 2024,0.18,PH,Philippines,mobile_browser
+Edge,Aug 2024,0.18,PH,Philippines,mobile_browser
+Edge,Sept 2024,0.11,PH,Philippines,mobile_browser
+Edge,Oct 2024,0.03,PH,Philippines,mobile_browser
+Edge,Nov 2024,0.03,PH,Philippines,mobile_browser
+Edge,Dec 2024,0.03,PH,Philippines,mobile_browser
+Edge,Jan 2025,0.05,PH,Philippines,mobile_browser
+Other,Jan 2023,0.05,PH,Philippines,mobile_browser
+Other,Feb 2023,0.08,PH,Philippines,mobile_browser
+Other,Mar 2023,0.09,PH,Philippines,mobile_browser
+Other,Apr 2023,0.11,PH,Philippines,mobile_browser
+Other,May 2023,0.07,PH,Philippines,mobile_browser
+Other,June 2023,0.08,PH,Philippines,mobile_browser
+Other,July 2023,0.11,PH,Philippines,mobile_browser
+Other,Aug 2023,0.15,PH,Philippines,mobile_browser
+Other,Sept 2023,0.14,PH,Philippines,mobile_browser
+Other,Oct 2023,0.08,PH,Philippines,mobile_browser
+Other,Nov 2023,0.13,PH,Philippines,mobile_browser
+Other,Dec 2023,0.18,PH,Philippines,mobile_browser
+Other,Jan 2024,0.19,PH,Philippines,mobile_browser
+Other,Feb 2024,0.19,PH,Philippines,mobile_browser
+Other,Mar 2024,0.17,PH,Philippines,mobile_browser
+Other,Apr 2024,0.17,PH,Philippines,mobile_browser
+Other,May 2024,0.16,PH,Philippines,mobile_browser
+Other,June 2024,0.13,PH,Philippines,mobile_browser
+Other,July 2024,0.14,PH,Philippines,mobile_browser
+Other,Aug 2024,0.15,PH,Philippines,mobile_browser
+Other,Sept 2024,0.08,PH,Philippines,mobile_browser
+Other,Oct 2024,0.02,PH,Philippines,mobile_browser
+Other,Nov 2024,0.02,PH,Philippines,mobile_browser
+Other,Dec 2024,0.02,PH,Philippines,mobile_browser
+Other,Jan 2025,0.03,PH,Philippines,mobile_browser
+Chrome,Jan 2023,66.86,TH,Thailand,mobile_browser
+Chrome,Feb 2023,67.23,TH,Thailand,mobile_browser
+Chrome,Mar 2023,68.2,TH,Thailand,mobile_browser
+Chrome,Apr 2023,63.38,TH,Thailand,mobile_browser
+Chrome,May 2023,61.35,TH,Thailand,mobile_browser
+Chrome,June 2023,66.36,TH,Thailand,mobile_browser
+Chrome,July 2023,66.38,TH,Thailand,mobile_browser
+Chrome,Aug 2023,66.09,TH,Thailand,mobile_browser
+Chrome,Sept 2023,65.06,TH,Thailand,mobile_browser
+Chrome,Oct 2023,63.04,TH,Thailand,mobile_browser
+Chrome,Nov 2023,62.53,TH,Thailand,mobile_browser
+Chrome,Dec 2023,63.91,TH,Thailand,mobile_browser
+Chrome,Jan 2024,64.25,TH,Thailand,mobile_browser
+Chrome,Feb 2024,63.55,TH,Thailand,mobile_browser
+Chrome,Mar 2024,63.94,TH,Thailand,mobile_browser
+Chrome,Apr 2024,66.19,TH,Thailand,mobile_browser
+Chrome,May 2024,65.88,TH,Thailand,mobile_browser
+Chrome,June 2024,66.58,TH,Thailand,mobile_browser
+Chrome,July 2024,67.29,TH,Thailand,mobile_browser
+Chrome,Aug 2024,66.52,TH,Thailand,mobile_browser
+Chrome,Sept 2024,67.19,TH,Thailand,mobile_browser
+Chrome,Oct 2024,67.58,TH,Thailand,mobile_browser
+Chrome,Nov 2024,67.33,TH,Thailand,mobile_browser
+Chrome,Dec 2024,67.98,TH,Thailand,mobile_browser
+Chrome,Jan 2025,68.18,TH,Thailand,mobile_browser
+Safari,Jan 2023,27.74,TH,Thailand,mobile_browser
+Safari,Feb 2023,27.25,TH,Thailand,mobile_browser
+Safari,Mar 2023,26.6,TH,Thailand,mobile_browser
+Safari,Apr 2023,31.08,TH,Thailand,mobile_browser
+Safari,May 2023,32.95,TH,Thailand,mobile_browser
+Safari,June 2023,28.51,TH,Thailand,mobile_browser
+Safari,July 2023,28.39,TH,Thailand,mobile_browser
+Safari,Aug 2023,28.37,TH,Thailand,mobile_browser
+Safari,Sept 2023,28.78,TH,Thailand,mobile_browser
+Safari,Oct 2023,30.66,TH,Thailand,mobile_browser
+Safari,Nov 2023,30.5,TH,Thailand,mobile_browser
+Safari,Dec 2023,28.56,TH,Thailand,mobile_browser
+Safari,Jan 2024,28.7,TH,Thailand,mobile_browser
+Safari,Feb 2024,28.99,TH,Thailand,mobile_browser
+Safari,Mar 2024,27.6,TH,Thailand,mobile_browser
+Safari,Apr 2024,26.76,TH,Thailand,mobile_browser
+Safari,May 2024,26.41,TH,Thailand,mobile_browser
+Safari,June 2024,27.56,TH,Thailand,mobile_browser
+Safari,July 2024,26.33,TH,Thailand,mobile_browser
+Safari,Aug 2024,27.12,TH,Thailand,mobile_browser
+Safari,Sept 2024,26.49,TH,Thailand,mobile_browser
+Safari,Oct 2024,25.86,TH,Thailand,mobile_browser
+Safari,Nov 2024,26.14,TH,Thailand,mobile_browser
+Safari,Dec 2024,25.33,TH,Thailand,mobile_browser
+Safari,Jan 2025,25.15,TH,Thailand,mobile_browser
+Samsung Internet,Jan 2023,4.44,TH,Thailand,mobile_browser
+Samsung Internet,Feb 2023,4.52,TH,Thailand,mobile_browser
+Samsung Internet,Mar 2023,4.24,TH,Thailand,mobile_browser
+Samsung Internet,Apr 2023,4.53,TH,Thailand,mobile_browser
+Samsung Internet,May 2023,4.74,TH,Thailand,mobile_browser
+Samsung Internet,June 2023,4.21,TH,Thailand,mobile_browser
+Samsung Internet,July 2023,4.3,TH,Thailand,mobile_browser
+Samsung Internet,Aug 2023,4.58,TH,Thailand,mobile_browser
+Samsung Internet,Sept 2023,4.95,TH,Thailand,mobile_browser
+Samsung Internet,Oct 2023,5.15,TH,Thailand,mobile_browser
+Samsung Internet,Nov 2023,5.76,TH,Thailand,mobile_browser
+Samsung Internet,Dec 2023,6.05,TH,Thailand,mobile_browser
+Samsung Internet,Jan 2024,5.53,TH,Thailand,mobile_browser
+Samsung Internet,Feb 2024,6.18,TH,Thailand,mobile_browser
+Samsung Internet,Mar 2024,7.07,TH,Thailand,mobile_browser
+Samsung Internet,Apr 2024,5.9,TH,Thailand,mobile_browser
+Samsung Internet,May 2024,6.46,TH,Thailand,mobile_browser
+Samsung Internet,June 2024,4.7,TH,Thailand,mobile_browser
+Samsung Internet,July 2024,5.14,TH,Thailand,mobile_browser
+Samsung Internet,Aug 2024,5.12,TH,Thailand,mobile_browser
+Samsung Internet,Sept 2024,4.95,TH,Thailand,mobile_browser
+Samsung Internet,Oct 2024,5.13,TH,Thailand,mobile_browser
+Samsung Internet,Nov 2024,5.13,TH,Thailand,mobile_browser
+Samsung Internet,Dec 2024,5.14,TH,Thailand,mobile_browser
+Samsung Internet,Jan 2025,5.1,TH,Thailand,mobile_browser
+Opera,Jan 2023,0.32,TH,Thailand,mobile_browser
+Opera,Feb 2023,0.33,TH,Thailand,mobile_browser
+Opera,Mar 2023,0.32,TH,Thailand,mobile_browser
+Opera,Apr 2023,0.35,TH,Thailand,mobile_browser
+Opera,May 2023,0.35,TH,Thailand,mobile_browser
+Opera,June 2023,0.34,TH,Thailand,mobile_browser
+Opera,July 2023,0.33,TH,Thailand,mobile_browser
+Opera,Aug 2023,0.36,TH,Thailand,mobile_browser
+Opera,Sept 2023,0.51,TH,Thailand,mobile_browser
+Opera,Oct 2023,0.46,TH,Thailand,mobile_browser
+Opera,Nov 2023,0.51,TH,Thailand,mobile_browser
+Opera,Dec 2023,0.74,TH,Thailand,mobile_browser
+Opera,Jan 2024,0.82,TH,Thailand,mobile_browser
+Opera,Feb 2024,0.61,TH,Thailand,mobile_browser
+Opera,Mar 2024,0.7,TH,Thailand,mobile_browser
+Opera,Apr 2024,0.42,TH,Thailand,mobile_browser
+Opera,May 2024,0.48,TH,Thailand,mobile_browser
+Opera,June 2024,0.37,TH,Thailand,mobile_browser
+Opera,July 2024,0.42,TH,Thailand,mobile_browser
+Opera,Aug 2024,0.39,TH,Thailand,mobile_browser
+Opera,Sept 2024,0.46,TH,Thailand,mobile_browser
+Opera,Oct 2024,0.42,TH,Thailand,mobile_browser
+Opera,Nov 2024,0.44,TH,Thailand,mobile_browser
+Opera,Dec 2024,0.49,TH,Thailand,mobile_browser
+Opera,Jan 2025,0.46,TH,Thailand,mobile_browser
+UC Browser,Jan 2023,0.26,TH,Thailand,mobile_browser
+UC Browser,Feb 2023,0.26,TH,Thailand,mobile_browser
+UC Browser,Mar 2023,0.27,TH,Thailand,mobile_browser
+UC Browser,Apr 2023,0.27,TH,Thailand,mobile_browser
+UC Browser,May 2023,0.25,TH,Thailand,mobile_browser
+UC Browser,June 2023,0.22,TH,Thailand,mobile_browser
+UC Browser,July 2023,0.27,TH,Thailand,mobile_browser
+UC Browser,Aug 2023,0.26,TH,Thailand,mobile_browser
+UC Browser,Sept 2023,0.26,TH,Thailand,mobile_browser
+UC Browser,Oct 2023,0.24,TH,Thailand,mobile_browser
+UC Browser,Nov 2023,0.25,TH,Thailand,mobile_browser
+UC Browser,Dec 2023,0.29,TH,Thailand,mobile_browser
+UC Browser,Jan 2024,0.27,TH,Thailand,mobile_browser
+UC Browser,Feb 2024,0.26,TH,Thailand,mobile_browser
+UC Browser,Mar 2024,0.22,TH,Thailand,mobile_browser
+UC Browser,Apr 2024,0.25,TH,Thailand,mobile_browser
+UC Browser,May 2024,0.28,TH,Thailand,mobile_browser
+UC Browser,June 2024,0.33,TH,Thailand,mobile_browser
+UC Browser,July 2024,0.3,TH,Thailand,mobile_browser
+UC Browser,Aug 2024,0.3,TH,Thailand,mobile_browser
+UC Browser,Sept 2024,0.3,TH,Thailand,mobile_browser
+UC Browser,Oct 2024,0.3,TH,Thailand,mobile_browser
+UC Browser,Nov 2024,0.32,TH,Thailand,mobile_browser
+UC Browser,Dec 2024,0.39,TH,Thailand,mobile_browser
+UC Browser,Jan 2025,0.44,TH,Thailand,mobile_browser
+Firefox,Jan 2023,0.17,TH,Thailand,mobile_browser
+Firefox,Feb 2023,0.16,TH,Thailand,mobile_browser
+Firefox,Mar 2023,0.15,TH,Thailand,mobile_browser
+Firefox,Apr 2023,0.16,TH,Thailand,mobile_browser
+Firefox,May 2023,0.17,TH,Thailand,mobile_browser
+Firefox,June 2023,0.16,TH,Thailand,mobile_browser
+Firefox,July 2023,0.15,TH,Thailand,mobile_browser
+Firefox,Aug 2023,0.14,TH,Thailand,mobile_browser
+Firefox,Sept 2023,0.19,TH,Thailand,mobile_browser
+Firefox,Oct 2023,0.18,TH,Thailand,mobile_browser
+Firefox,Nov 2023,0.19,TH,Thailand,mobile_browser
+Firefox,Dec 2023,0.18,TH,Thailand,mobile_browser
+Firefox,Jan 2024,0.18,TH,Thailand,mobile_browser
+Firefox,Feb 2024,0.18,TH,Thailand,mobile_browser
+Firefox,Mar 2024,0.26,TH,Thailand,mobile_browser
+Firefox,Apr 2024,0.19,TH,Thailand,mobile_browser
+Firefox,May 2024,0.19,TH,Thailand,mobile_browser
+Firefox,June 2024,0.17,TH,Thailand,mobile_browser
+Firefox,July 2024,0.22,TH,Thailand,mobile_browser
+Firefox,Aug 2024,0.23,TH,Thailand,mobile_browser
+Firefox,Sept 2024,0.2,TH,Thailand,mobile_browser
+Firefox,Oct 2024,0.24,TH,Thailand,mobile_browser
+Firefox,Nov 2024,0.28,TH,Thailand,mobile_browser
+Firefox,Dec 2024,0.31,TH,Thailand,mobile_browser
+Firefox,Jan 2025,0.3,TH,Thailand,mobile_browser
+Edge,Jan 2023,0.08,TH,Thailand,mobile_browser
+Edge,Feb 2023,0.07,TH,Thailand,mobile_browser
+Edge,Mar 2023,0.08,TH,Thailand,mobile_browser
+Edge,Apr 2023,0.1,TH,Thailand,mobile_browser
+Edge,May 2023,0.09,TH,Thailand,mobile_browser
+Edge,June 2023,0.09,TH,Thailand,mobile_browser
+Edge,July 2023,0.09,TH,Thailand,mobile_browser
+Edge,Aug 2023,0.1,TH,Thailand,mobile_browser
+Edge,Sept 2023,0.11,TH,Thailand,mobile_browser
+Edge,Oct 2023,0.12,TH,Thailand,mobile_browser
+Edge,Nov 2023,0.11,TH,Thailand,mobile_browser
+Edge,Dec 2023,0.1,TH,Thailand,mobile_browser
+Edge,Jan 2024,0.11,TH,Thailand,mobile_browser
+Edge,Feb 2024,0.1,TH,Thailand,mobile_browser
+Edge,Mar 2024,0.08,TH,Thailand,mobile_browser
+Edge,Apr 2024,0.11,TH,Thailand,mobile_browser
+Edge,May 2024,0.1,TH,Thailand,mobile_browser
+Edge,June 2024,0.11,TH,Thailand,mobile_browser
+Edge,July 2024,0.12,TH,Thailand,mobile_browser
+Edge,Aug 2024,0.13,TH,Thailand,mobile_browser
+Edge,Sept 2024,0.13,TH,Thailand,mobile_browser
+Edge,Oct 2024,0.13,TH,Thailand,mobile_browser
+Edge,Nov 2024,0.15,TH,Thailand,mobile_browser
+Edge,Dec 2024,0.18,TH,Thailand,mobile_browser
+Edge,Jan 2025,0.17,TH,Thailand,mobile_browser
+Android,Jan 2023,0.03,TH,Thailand,mobile_browser
+Android,Feb 2023,0.03,TH,Thailand,mobile_browser
+Android,Mar 2023,0.03,TH,Thailand,mobile_browser
+Android,Apr 2023,0.03,TH,Thailand,mobile_browser
+Android,May 2023,0.04,TH,Thailand,mobile_browser
+Android,June 2023,0.04,TH,Thailand,mobile_browser
+Android,July 2023,0.04,TH,Thailand,mobile_browser
+Android,Aug 2023,0.05,TH,Thailand,mobile_browser
+Android,Sept 2023,0.06,TH,Thailand,mobile_browser
+Android,Oct 2023,0.05,TH,Thailand,mobile_browser
+Android,Nov 2023,0.06,TH,Thailand,mobile_browser
+Android,Dec 2023,0.08,TH,Thailand,mobile_browser
+Android,Jan 2024,0.06,TH,Thailand,mobile_browser
+Android,Feb 2024,0.05,TH,Thailand,mobile_browser
+Android,Mar 2024,0.05,TH,Thailand,mobile_browser
+Android,Apr 2024,0.06,TH,Thailand,mobile_browser
+Android,May 2024,0.06,TH,Thailand,mobile_browser
+Android,June 2024,0.08,TH,Thailand,mobile_browser
+Android,July 2024,0.08,TH,Thailand,mobile_browser
+Android,Aug 2024,0.06,TH,Thailand,mobile_browser
+Android,Sept 2024,0.05,TH,Thailand,mobile_browser
+Android,Oct 2024,0.05,TH,Thailand,mobile_browser
+Android,Nov 2024,0.05,TH,Thailand,mobile_browser
+Android,Dec 2024,0.06,TH,Thailand,mobile_browser
+Android,Jan 2025,0.05,TH,Thailand,mobile_browser
+Puffin,Jan 2023,0.06,TH,Thailand,mobile_browser
+Puffin,Feb 2023,0.09,TH,Thailand,mobile_browser
+Puffin,Mar 2023,0.07,TH,Thailand,mobile_browser
+Puffin,Apr 2023,0.05,TH,Thailand,mobile_browser
+Puffin,May 2023,0.03,TH,Thailand,mobile_browser
+Puffin,June 2023,0.02,TH,Thailand,mobile_browser
+Puffin,July 2023,0.01,TH,Thailand,mobile_browser
+Puffin,Aug 2023,0.03,TH,Thailand,mobile_browser
+Puffin,Sept 2023,0.03,TH,Thailand,mobile_browser
+Puffin,Oct 2023,0.06,TH,Thailand,mobile_browser
+Puffin,Nov 2023,0.04,TH,Thailand,mobile_browser
+Puffin,Dec 2023,0.03,TH,Thailand,mobile_browser
+Puffin,Jan 2024,0.02,TH,Thailand,mobile_browser
+Puffin,Feb 2024,0.03,TH,Thailand,mobile_browser
+Puffin,Mar 2024,0.02,TH,Thailand,mobile_browser
+Puffin,Apr 2024,0.04,TH,Thailand,mobile_browser
+Puffin,May 2024,0.07,TH,Thailand,mobile_browser
+Puffin,June 2024,0.02,TH,Thailand,mobile_browser
+Puffin,July 2024,0.02,TH,Thailand,mobile_browser
+Puffin,Aug 2024,0.05,TH,Thailand,mobile_browser
+Puffin,Sept 2024,0.04,TH,Thailand,mobile_browser
+Puffin,Oct 2024,0.04,TH,Thailand,mobile_browser
+Puffin,Nov 2024,0.03,TH,Thailand,mobile_browser
+Puffin,Dec 2024,0.04,TH,Thailand,mobile_browser
+Puffin,Jan 2025,0.05,TH,Thailand,mobile_browser
+Other,Jan 2023,0.04,TH,Thailand,mobile_browser
+Other,Feb 2023,0.04,TH,Thailand,mobile_browser
+Other,Mar 2023,0.04,TH,Thailand,mobile_browser
+Other,Apr 2023,0.04,TH,Thailand,mobile_browser
+Other,May 2023,0.04,TH,Thailand,mobile_browser
+Other,June 2023,0.04,TH,Thailand,mobile_browser
+Other,July 2023,0.03,TH,Thailand,mobile_browser
+Other,Aug 2023,0.03,TH,Thailand,mobile_browser
+Other,Sept 2023,0.05,TH,Thailand,mobile_browser
+Other,Oct 2023,0.04,TH,Thailand,mobile_browser
+Other,Nov 2023,0.05,TH,Thailand,mobile_browser
+Other,Dec 2023,0.06,TH,Thailand,mobile_browser
+Other,Jan 2024,0.06,TH,Thailand,mobile_browser
+Other,Feb 2024,0.06,TH,Thailand,mobile_browser
+Other,Mar 2024,0.05,TH,Thailand,mobile_browser
+Other,Apr 2024,0.07,TH,Thailand,mobile_browser
+Other,May 2024,0.06,TH,Thailand,mobile_browser
+Other,June 2024,0.07,TH,Thailand,mobile_browser
+Other,July 2024,0.08,TH,Thailand,mobile_browser
+Other,Aug 2024,0.08,TH,Thailand,mobile_browser
+Other,Sept 2024,0.18,TH,Thailand,mobile_browser
+Other,Oct 2024,0.25,TH,Thailand,mobile_browser
+Other,Nov 2024,0.13,TH,Thailand,mobile_browser
+Other,Dec 2024,0.08,TH,Thailand,mobile_browser
+Other,Jan 2025,0.09,TH,Thailand,mobile_browser
+Chrome,Jan 2023,66.5,VN,Vietnam,mobile_browser
+Chrome,Feb 2023,66.0,VN,Vietnam,mobile_browser
+Chrome,Mar 2023,64.68,VN,Vietnam,mobile_browser
+Chrome,Apr 2023,63.32,VN,Vietnam,mobile_browser
+Chrome,May 2023,61.19,VN,Vietnam,mobile_browser
+Chrome,June 2023,62.78,VN,Vietnam,mobile_browser
+Chrome,July 2023,58.26,VN,Vietnam,mobile_browser
+Chrome,Aug 2023,57.38,VN,Vietnam,mobile_browser
+Chrome,Sept 2023,57.99,VN,Vietnam,mobile_browser
+Chrome,Oct 2023,59.89,VN,Vietnam,mobile_browser
+Chrome,Nov 2023,61.35,VN,Vietnam,mobile_browser
+Chrome,Dec 2023,61.73,VN,Vietnam,mobile_browser
+Chrome,Jan 2024,62.52,VN,Vietnam,mobile_browser
+Chrome,Feb 2024,63.63,VN,Vietnam,mobile_browser
+Chrome,Mar 2024,63.46,VN,Vietnam,mobile_browser
+Chrome,Apr 2024,63.75,VN,Vietnam,mobile_browser
+Chrome,May 2024,63.94,VN,Vietnam,mobile_browser
+Chrome,June 2024,63.53,VN,Vietnam,mobile_browser
+Chrome,July 2024,64.29,VN,Vietnam,mobile_browser
+Chrome,Aug 2024,64.02,VN,Vietnam,mobile_browser
+Chrome,Sept 2024,66.8,VN,Vietnam,mobile_browser
+Chrome,Oct 2024,66.31,VN,Vietnam,mobile_browser
+Chrome,Nov 2024,63.4,VN,Vietnam,mobile_browser
+Chrome,Dec 2024,61.82,VN,Vietnam,mobile_browser
+Chrome,Jan 2025,60.54,VN,Vietnam,mobile_browser
+Safari,Jan 2023,23.98,VN,Vietnam,mobile_browser
+Safari,Feb 2023,24.08,VN,Vietnam,mobile_browser
+Safari,Mar 2023,24.68,VN,Vietnam,mobile_browser
+Safari,Apr 2023,25.05,VN,Vietnam,mobile_browser
+Safari,May 2023,27.78,VN,Vietnam,mobile_browser
+Safari,June 2023,28.12,VN,Vietnam,mobile_browser
+Safari,July 2023,32.95,VN,Vietnam,mobile_browser
+Safari,Aug 2023,33.64,VN,Vietnam,mobile_browser
+Safari,Sept 2023,31.69,VN,Vietnam,mobile_browser
+Safari,Oct 2023,30.35,VN,Vietnam,mobile_browser
+Safari,Nov 2023,28.23,VN,Vietnam,mobile_browser
+Safari,Dec 2023,27.7,VN,Vietnam,mobile_browser
+Safari,Jan 2024,27.04,VN,Vietnam,mobile_browser
+Safari,Feb 2024,26.92,VN,Vietnam,mobile_browser
+Safari,Mar 2024,27.2,VN,Vietnam,mobile_browser
+Safari,Apr 2024,26.35,VN,Vietnam,mobile_browser
+Safari,May 2024,26.14,VN,Vietnam,mobile_browser
+Safari,June 2024,26.06,VN,Vietnam,mobile_browser
+Safari,July 2024,26.6,VN,Vietnam,mobile_browser
+Safari,Aug 2024,26.23,VN,Vietnam,mobile_browser
+Safari,Sept 2024,24.46,VN,Vietnam,mobile_browser
+Safari,Oct 2024,23.9,VN,Vietnam,mobile_browser
+Safari,Nov 2024,26.97,VN,Vietnam,mobile_browser
+Safari,Dec 2024,28.41,VN,Vietnam,mobile_browser
+Safari,Jan 2025,30.69,VN,Vietnam,mobile_browser
+Samsung Internet,Jan 2023,4.61,VN,Vietnam,mobile_browser
+Samsung Internet,Feb 2023,4.65,VN,Vietnam,mobile_browser
+Samsung Internet,Mar 2023,4.53,VN,Vietnam,mobile_browser
+Samsung Internet,Apr 2023,4.77,VN,Vietnam,mobile_browser
+Samsung Internet,May 2023,4.58,VN,Vietnam,mobile_browser
+Samsung Internet,June 2023,3.82,VN,Vietnam,mobile_browser
+Samsung Internet,July 2023,3.39,VN,Vietnam,mobile_browser
+Samsung Internet,Aug 2023,3.32,VN,Vietnam,mobile_browser
+Samsung Internet,Sept 2023,3.51,VN,Vietnam,mobile_browser
+Samsung Internet,Oct 2023,3.68,VN,Vietnam,mobile_browser
+Samsung Internet,Nov 2023,3.84,VN,Vietnam,mobile_browser
+Samsung Internet,Dec 2023,3.8,VN,Vietnam,mobile_browser
+Samsung Internet,Jan 2024,3.92,VN,Vietnam,mobile_browser
+Samsung Internet,Feb 2024,4.0,VN,Vietnam,mobile_browser
+Samsung Internet,Mar 2024,4.14,VN,Vietnam,mobile_browser
+Samsung Internet,Apr 2024,4.15,VN,Vietnam,mobile_browser
+Samsung Internet,May 2024,4.13,VN,Vietnam,mobile_browser
+Samsung Internet,June 2024,3.84,VN,Vietnam,mobile_browser
+Samsung Internet,July 2024,3.79,VN,Vietnam,mobile_browser
+Samsung Internet,Aug 2024,4.03,VN,Vietnam,mobile_browser
+Samsung Internet,Sept 2024,3.96,VN,Vietnam,mobile_browser
+Samsung Internet,Oct 2024,4.06,VN,Vietnam,mobile_browser
+Samsung Internet,Nov 2024,4.18,VN,Vietnam,mobile_browser
+Samsung Internet,Dec 2024,4.02,VN,Vietnam,mobile_browser
+Samsung Internet,Jan 2025,3.25,VN,Vietnam,mobile_browser
+UC Browser,Jan 2023,2.14,VN,Vietnam,mobile_browser
+UC Browser,Feb 2023,2.34,VN,Vietnam,mobile_browser
+UC Browser,Mar 2023,2.85,VN,Vietnam,mobile_browser
+UC Browser,Apr 2023,3.36,VN,Vietnam,mobile_browser
+UC Browser,May 2023,3.12,VN,Vietnam,mobile_browser
+UC Browser,June 2023,2.36,VN,Vietnam,mobile_browser
+UC Browser,July 2023,2.33,VN,Vietnam,mobile_browser
+UC Browser,Aug 2023,2.55,VN,Vietnam,mobile_browser
+UC Browser,Sept 2023,2.98,VN,Vietnam,mobile_browser
+UC Browser,Oct 2023,2.65,VN,Vietnam,mobile_browser
+UC Browser,Nov 2023,2.63,VN,Vietnam,mobile_browser
+UC Browser,Dec 2023,2.67,VN,Vietnam,mobile_browser
+UC Browser,Jan 2024,2.73,VN,Vietnam,mobile_browser
+UC Browser,Feb 2024,2.59,VN,Vietnam,mobile_browser
+UC Browser,Mar 2024,2.68,VN,Vietnam,mobile_browser
+UC Browser,Apr 2024,2.9,VN,Vietnam,mobile_browser
+UC Browser,May 2024,3.04,VN,Vietnam,mobile_browser
+UC Browser,June 2024,3.6,VN,Vietnam,mobile_browser
+UC Browser,July 2024,2.8,VN,Vietnam,mobile_browser
+UC Browser,Aug 2024,2.69,VN,Vietnam,mobile_browser
+UC Browser,Sept 2024,2.18,VN,Vietnam,mobile_browser
+UC Browser,Oct 2024,2.35,VN,Vietnam,mobile_browser
+UC Browser,Nov 2024,2.43,VN,Vietnam,mobile_browser
+UC Browser,Dec 2024,2.23,VN,Vietnam,mobile_browser
+UC Browser,Jan 2025,2.35,VN,Vietnam,mobile_browser
+Coc Coc,Jan 2023,1.95,VN,Vietnam,mobile_browser
+Coc Coc,Feb 2023,2.16,VN,Vietnam,mobile_browser
+Coc Coc,Mar 2023,2.43,VN,Vietnam,mobile_browser
+Coc Coc,Apr 2023,2.63,VN,Vietnam,mobile_browser
+Coc Coc,May 2023,2.51,VN,Vietnam,mobile_browser
+Coc Coc,June 2023,2.2,VN,Vietnam,mobile_browser
+Coc Coc,July 2023,2.31,VN,Vietnam,mobile_browser
+Coc Coc,Aug 2023,2.35,VN,Vietnam,mobile_browser
+Coc Coc,Sept 2023,2.91,VN,Vietnam,mobile_browser
+Coc Coc,Oct 2023,2.54,VN,Vietnam,mobile_browser
+Coc Coc,Nov 2023,2.98,VN,Vietnam,mobile_browser
+Coc Coc,Dec 2023,3.1,VN,Vietnam,mobile_browser
+Coc Coc,Jan 2024,2.86,VN,Vietnam,mobile_browser
+Coc Coc,Feb 2024,1.99,VN,Vietnam,mobile_browser
+Coc Coc,Mar 2024,1.68,VN,Vietnam,mobile_browser
+Coc Coc,Apr 2024,1.98,VN,Vietnam,mobile_browser
+Coc Coc,May 2024,1.91,VN,Vietnam,mobile_browser
+Coc Coc,June 2024,2.03,VN,Vietnam,mobile_browser
+Coc Coc,July 2024,1.72,VN,Vietnam,mobile_browser
+Coc Coc,Aug 2024,2.17,VN,Vietnam,mobile_browser
+Coc Coc,Sept 2024,1.83,VN,Vietnam,mobile_browser
+Coc Coc,Oct 2024,2.5,VN,Vietnam,mobile_browser
+Coc Coc,Nov 2024,2.24,VN,Vietnam,mobile_browser
+Coc Coc,Dec 2024,2.67,VN,Vietnam,mobile_browser
+Coc Coc,Jan 2025,2.43,VN,Vietnam,mobile_browser
+Opera,Jan 2023,0.55,VN,Vietnam,mobile_browser
+Opera,Feb 2023,0.52,VN,Vietnam,mobile_browser
+Opera,Mar 2023,0.54,VN,Vietnam,mobile_browser
+Opera,Apr 2023,0.59,VN,Vietnam,mobile_browser
+Opera,May 2023,0.57,VN,Vietnam,mobile_browser
+Opera,June 2023,0.49,VN,Vietnam,mobile_browser
+Opera,July 2023,0.49,VN,Vietnam,mobile_browser
+Opera,Aug 2023,0.49,VN,Vietnam,mobile_browser
+Opera,Sept 2023,0.57,VN,Vietnam,mobile_browser
+Opera,Oct 2023,0.56,VN,Vietnam,mobile_browser
+Opera,Nov 2023,0.63,VN,Vietnam,mobile_browser
+Opera,Dec 2023,0.64,VN,Vietnam,mobile_browser
+Opera,Jan 2024,0.62,VN,Vietnam,mobile_browser
+Opera,Feb 2024,0.6,VN,Vietnam,mobile_browser
+Opera,Mar 2024,0.59,VN,Vietnam,mobile_browser
+Opera,Apr 2024,0.57,VN,Vietnam,mobile_browser
+Opera,May 2024,0.57,VN,Vietnam,mobile_browser
+Opera,June 2024,0.54,VN,Vietnam,mobile_browser
+Opera,July 2024,0.5,VN,Vietnam,mobile_browser
+Opera,Aug 2024,0.51,VN,Vietnam,mobile_browser
+Opera,Sept 2024,0.48,VN,Vietnam,mobile_browser
+Opera,Oct 2024,0.53,VN,Vietnam,mobile_browser
+Opera,Nov 2024,0.5,VN,Vietnam,mobile_browser
+Opera,Dec 2024,0.53,VN,Vietnam,mobile_browser
+Opera,Jan 2025,0.45,VN,Vietnam,mobile_browser
+Firefox,Jan 2023,0.07,VN,Vietnam,mobile_browser
+Firefox,Feb 2023,0.07,VN,Vietnam,mobile_browser
+Firefox,Mar 2023,0.08,VN,Vietnam,mobile_browser
+Firefox,Apr 2023,0.08,VN,Vietnam,mobile_browser
+Firefox,May 2023,0.08,VN,Vietnam,mobile_browser
+Firefox,June 2023,0.08,VN,Vietnam,mobile_browser
+Firefox,July 2023,0.11,VN,Vietnam,mobile_browser
+Firefox,Aug 2023,0.09,VN,Vietnam,mobile_browser
+Firefox,Sept 2023,0.12,VN,Vietnam,mobile_browser
+Firefox,Oct 2023,0.12,VN,Vietnam,mobile_browser
+Firefox,Nov 2023,0.11,VN,Vietnam,mobile_browser
+Firefox,Dec 2023,0.11,VN,Vietnam,mobile_browser
+Firefox,Jan 2024,0.11,VN,Vietnam,mobile_browser
+Firefox,Feb 2024,0.1,VN,Vietnam,mobile_browser
+Firefox,Mar 2024,0.1,VN,Vietnam,mobile_browser
+Firefox,Apr 2024,0.11,VN,Vietnam,mobile_browser
+Firefox,May 2024,0.1,VN,Vietnam,mobile_browser
+Firefox,June 2024,0.11,VN,Vietnam,mobile_browser
+Firefox,July 2024,0.12,VN,Vietnam,mobile_browser
+Firefox,Aug 2024,0.13,VN,Vietnam,mobile_browser
+Firefox,Sept 2024,0.12,VN,Vietnam,mobile_browser
+Firefox,Oct 2024,0.13,VN,Vietnam,mobile_browser
+Firefox,Nov 2024,0.11,VN,Vietnam,mobile_browser
+Firefox,Dec 2024,0.12,VN,Vietnam,mobile_browser
+Firefox,Jan 2025,0.12,VN,Vietnam,mobile_browser
+Edge,Jan 2023,0.06,VN,Vietnam,mobile_browser
+Edge,Feb 2023,0.06,VN,Vietnam,mobile_browser
+Edge,Mar 2023,0.06,VN,Vietnam,mobile_browser
+Edge,Apr 2023,0.06,VN,Vietnam,mobile_browser
+Edge,May 2023,0.06,VN,Vietnam,mobile_browser
+Edge,June 2023,0.06,VN,Vietnam,mobile_browser
+Edge,July 2023,0.09,VN,Vietnam,mobile_browser
+Edge,Aug 2023,0.09,VN,Vietnam,mobile_browser
+Edge,Sept 2023,0.11,VN,Vietnam,mobile_browser
+Edge,Oct 2023,0.1,VN,Vietnam,mobile_browser
+Edge,Nov 2023,0.09,VN,Vietnam,mobile_browser
+Edge,Dec 2023,0.1,VN,Vietnam,mobile_browser
+Edge,Jan 2024,0.1,VN,Vietnam,mobile_browser
+Edge,Feb 2024,0.07,VN,Vietnam,mobile_browser
+Edge,Mar 2024,0.07,VN,Vietnam,mobile_browser
+Edge,Apr 2024,0.08,VN,Vietnam,mobile_browser
+Edge,May 2024,0.08,VN,Vietnam,mobile_browser
+Edge,June 2024,0.12,VN,Vietnam,mobile_browser
+Edge,July 2024,0.09,VN,Vietnam,mobile_browser
+Edge,Aug 2024,0.11,VN,Vietnam,mobile_browser
+Edge,Sept 2024,0.11,VN,Vietnam,mobile_browser
+Edge,Oct 2024,0.13,VN,Vietnam,mobile_browser
+Edge,Nov 2024,0.12,VN,Vietnam,mobile_browser
+Edge,Dec 2024,0.13,VN,Vietnam,mobile_browser
+Edge,Jan 2025,0.12,VN,Vietnam,mobile_browser
+Instabridge,Jan 2023,0.08,VN,Vietnam,mobile_browser
+Instabridge,Feb 2023,0.06,VN,Vietnam,mobile_browser
+Instabridge,Mar 2023,0.07,VN,Vietnam,mobile_browser
+Instabridge,Apr 2023,0.06,VN,Vietnam,mobile_browser
+Instabridge,May 2023,0.03,VN,Vietnam,mobile_browser
+Instabridge,June 2023,0.04,VN,Vietnam,mobile_browser
+Instabridge,July 2023,0.02,VN,Vietnam,mobile_browser
+Instabridge,Aug 2023,0.04,VN,Vietnam,mobile_browser
+Instabridge,Sept 2023,0.03,VN,Vietnam,mobile_browser
+Instabridge,Oct 2023,0.02,VN,Vietnam,mobile_browser
+Instabridge,Nov 2023,0.03,VN,Vietnam,mobile_browser
+Instabridge,Dec 2023,0.05,VN,Vietnam,mobile_browser
+Instabridge,Jan 2024,0.03,VN,Vietnam,mobile_browser
+Instabridge,Feb 2024,0.04,VN,Vietnam,mobile_browser
+Instabridge,Mar 2024,0.03,VN,Vietnam,mobile_browser
+Instabridge,Apr 2024,0.06,VN,Vietnam,mobile_browser
+Instabridge,May 2024,0.03,VN,Vietnam,mobile_browser
+Instabridge,June 2024,0.06,VN,Vietnam,mobile_browser
+Instabridge,July 2024,0.03,VN,Vietnam,mobile_browser
+Instabridge,Aug 2024,0.05,VN,Vietnam,mobile_browser
+Instabridge,Sept 2024,0.03,VN,Vietnam,mobile_browser
+Instabridge,Oct 2024,0.01,VN,Vietnam,mobile_browser
+Instabridge,Nov 2024,0.01,VN,Vietnam,mobile_browser
+Instabridge,Dec 2024,0.0,VN,Vietnam,mobile_browser
+Instabridge,Jan 2025,0.0,VN,Vietnam,mobile_browser
+Other,Jan 2023,0.07,VN,Vietnam,mobile_browser
+Other,Feb 2023,0.06,VN,Vietnam,mobile_browser
+Other,Mar 2023,0.07,VN,Vietnam,mobile_browser
+Other,Apr 2023,0.07,VN,Vietnam,mobile_browser
+Other,May 2023,0.07,VN,Vietnam,mobile_browser
+Other,June 2023,0.05,VN,Vietnam,mobile_browser
+Other,July 2023,0.05,VN,Vietnam,mobile_browser
+Other,Aug 2023,0.05,VN,Vietnam,mobile_browser
+Other,Sept 2023,0.07,VN,Vietnam,mobile_browser
+Other,Oct 2023,0.08,VN,Vietnam,mobile_browser
+Other,Nov 2023,0.09,VN,Vietnam,mobile_browser
+Other,Dec 2023,0.09,VN,Vietnam,mobile_browser
+Other,Jan 2024,0.07,VN,Vietnam,mobile_browser
+Other,Feb 2024,0.05,VN,Vietnam,mobile_browser
+Other,Mar 2024,0.05,VN,Vietnam,mobile_browser
+Other,Apr 2024,0.05,VN,Vietnam,mobile_browser
+Other,May 2024,0.05,VN,Vietnam,mobile_browser
+Other,June 2024,0.11,VN,Vietnam,mobile_browser
+Other,July 2024,0.06,VN,Vietnam,mobile_browser
+Other,Aug 2024,0.06,VN,Vietnam,mobile_browser
+Other,Sept 2024,0.05,VN,Vietnam,mobile_browser
+Other,Oct 2024,0.1,VN,Vietnam,mobile_browser
+Other,Nov 2024,0.06,VN,Vietnam,mobile_browser
+Other,Dec 2024,0.06,VN,Vietnam,mobile_browser
+Other,Jan 2025,0.05,VN,Vietnam,mobile_browser
+Chrome,Jan 2023,67.13,MY,Malaysia,mobile_browser
+Chrome,Feb 2023,66.6,MY,Malaysia,mobile_browser
+Chrome,Mar 2023,63.77,MY,Malaysia,mobile_browser
+Chrome,Apr 2023,62.34,MY,Malaysia,mobile_browser
+Chrome,May 2023,61.84,MY,Malaysia,mobile_browser
+Chrome,June 2023,65.27,MY,Malaysia,mobile_browser
+Chrome,July 2023,65.36,MY,Malaysia,mobile_browser
+Chrome,Aug 2023,65.95,MY,Malaysia,mobile_browser
+Chrome,Sept 2023,65.45,MY,Malaysia,mobile_browser
+Chrome,Oct 2023,67.76,MY,Malaysia,mobile_browser
+Chrome,Nov 2023,68.83,MY,Malaysia,mobile_browser
+Chrome,Dec 2023,66.82,MY,Malaysia,mobile_browser
+Chrome,Jan 2024,66.46,MY,Malaysia,mobile_browser
+Chrome,Feb 2024,68.4,MY,Malaysia,mobile_browser
+Chrome,Mar 2024,64.92,MY,Malaysia,mobile_browser
+Chrome,Apr 2024,66.55,MY,Malaysia,mobile_browser
+Chrome,May 2024,68.91,MY,Malaysia,mobile_browser
+Chrome,June 2024,67.57,MY,Malaysia,mobile_browser
+Chrome,July 2024,66.39,MY,Malaysia,mobile_browser
+Chrome,Aug 2024,67.82,MY,Malaysia,mobile_browser
+Chrome,Sept 2024,66.75,MY,Malaysia,mobile_browser
+Chrome,Oct 2024,66.79,MY,Malaysia,mobile_browser
+Chrome,Nov 2024,70.08,MY,Malaysia,mobile_browser
+Chrome,Dec 2024,69.63,MY,Malaysia,mobile_browser
+Chrome,Jan 2025,69.09,MY,Malaysia,mobile_browser
+Safari,Jan 2023,24.97,MY,Malaysia,mobile_browser
+Safari,Feb 2023,24.95,MY,Malaysia,mobile_browser
+Safari,Mar 2023,28.36,MY,Malaysia,mobile_browser
+Safari,Apr 2023,28.33,MY,Malaysia,mobile_browser
+Safari,May 2023,29.39,MY,Malaysia,mobile_browser
+Safari,June 2023,27.4,MY,Malaysia,mobile_browser
+Safari,July 2023,27.53,MY,Malaysia,mobile_browser
+Safari,Aug 2023,26.73,MY,Malaysia,mobile_browser
+Safari,Sept 2023,27.44,MY,Malaysia,mobile_browser
+Safari,Oct 2023,25.14,MY,Malaysia,mobile_browser
+Safari,Nov 2023,23.84,MY,Malaysia,mobile_browser
+Safari,Dec 2023,25.28,MY,Malaysia,mobile_browser
+Safari,Jan 2024,25.55,MY,Malaysia,mobile_browser
+Safari,Feb 2024,23.53,MY,Malaysia,mobile_browser
+Safari,Mar 2024,27.23,MY,Malaysia,mobile_browser
+Safari,Apr 2024,25.88,MY,Malaysia,mobile_browser
+Safari,May 2024,23.52,MY,Malaysia,mobile_browser
+Safari,June 2024,25.18,MY,Malaysia,mobile_browser
+Safari,July 2024,26.22,MY,Malaysia,mobile_browser
+Safari,Aug 2024,24.87,MY,Malaysia,mobile_browser
+Safari,Sept 2024,26.52,MY,Malaysia,mobile_browser
+Safari,Oct 2024,26.63,MY,Malaysia,mobile_browser
+Safari,Nov 2024,22.42,MY,Malaysia,mobile_browser
+Safari,Dec 2024,23.01,MY,Malaysia,mobile_browser
+Safari,Jan 2025,23.57,MY,Malaysia,mobile_browser
+Samsung Internet,Jan 2023,4.67,MY,Malaysia,mobile_browser
+Samsung Internet,Feb 2023,5.05,MY,Malaysia,mobile_browser
+Samsung Internet,Mar 2023,4.88,MY,Malaysia,mobile_browser
+Samsung Internet,Apr 2023,5.95,MY,Malaysia,mobile_browser
+Samsung Internet,May 2023,5.52,MY,Malaysia,mobile_browser
+Samsung Internet,June 2023,4.57,MY,Malaysia,mobile_browser
+Samsung Internet,July 2023,4.42,MY,Malaysia,mobile_browser
+Samsung Internet,Aug 2023,4.37,MY,Malaysia,mobile_browser
+Samsung Internet,Sept 2023,4.13,MY,Malaysia,mobile_browser
+Samsung Internet,Oct 2023,3.93,MY,Malaysia,mobile_browser
+Samsung Internet,Nov 2023,4.09,MY,Malaysia,mobile_browser
+Samsung Internet,Dec 2023,3.84,MY,Malaysia,mobile_browser
+Samsung Internet,Jan 2024,3.86,MY,Malaysia,mobile_browser
+Samsung Internet,Feb 2024,3.75,MY,Malaysia,mobile_browser
+Samsung Internet,Mar 2024,3.86,MY,Malaysia,mobile_browser
+Samsung Internet,Apr 2024,4.19,MY,Malaysia,mobile_browser
+Samsung Internet,May 2024,3.71,MY,Malaysia,mobile_browser
+Samsung Internet,June 2024,3.65,MY,Malaysia,mobile_browser
+Samsung Internet,July 2024,3.76,MY,Malaysia,mobile_browser
+Samsung Internet,Aug 2024,3.35,MY,Malaysia,mobile_browser
+Samsung Internet,Sept 2024,3.16,MY,Malaysia,mobile_browser
+Samsung Internet,Oct 2024,3.06,MY,Malaysia,mobile_browser
+Samsung Internet,Nov 2024,3.23,MY,Malaysia,mobile_browser
+Samsung Internet,Dec 2024,3.17,MY,Malaysia,mobile_browser
+Samsung Internet,Jan 2025,3.1,MY,Malaysia,mobile_browser
+UC Browser,Jan 2023,1.57,MY,Malaysia,mobile_browser
+UC Browser,Feb 2023,1.75,MY,Malaysia,mobile_browser
+UC Browser,Mar 2023,1.5,MY,Malaysia,mobile_browser
+UC Browser,Apr 2023,1.72,MY,Malaysia,mobile_browser
+UC Browser,May 2023,1.57,MY,Malaysia,mobile_browser
+UC Browser,June 2023,1.31,MY,Malaysia,mobile_browser
+UC Browser,July 2023,1.29,MY,Malaysia,mobile_browser
+UC Browser,Aug 2023,1.44,MY,Malaysia,mobile_browser
+UC Browser,Sept 2023,1.45,MY,Malaysia,mobile_browser
+UC Browser,Oct 2023,1.49,MY,Malaysia,mobile_browser
+UC Browser,Nov 2023,1.52,MY,Malaysia,mobile_browser
+UC Browser,Dec 2023,2.01,MY,Malaysia,mobile_browser
+UC Browser,Jan 2024,2.03,MY,Malaysia,mobile_browser
+UC Browser,Feb 2024,2.04,MY,Malaysia,mobile_browser
+UC Browser,Mar 2024,1.89,MY,Malaysia,mobile_browser
+UC Browser,Apr 2024,1.36,MY,Malaysia,mobile_browser
+UC Browser,May 2024,1.59,MY,Malaysia,mobile_browser
+UC Browser,June 2024,1.48,MY,Malaysia,mobile_browser
+UC Browser,July 2024,1.47,MY,Malaysia,mobile_browser
+UC Browser,Aug 2024,1.62,MY,Malaysia,mobile_browser
+UC Browser,Sept 2024,1.45,MY,Malaysia,mobile_browser
+UC Browser,Oct 2024,1.45,MY,Malaysia,mobile_browser
+UC Browser,Nov 2024,1.75,MY,Malaysia,mobile_browser
+UC Browser,Dec 2024,1.65,MY,Malaysia,mobile_browser
+UC Browser,Jan 2025,1.67,MY,Malaysia,mobile_browser
+Opera,Jan 2023,1.0,MY,Malaysia,mobile_browser
+Opera,Feb 2023,1.03,MY,Malaysia,mobile_browser
+Opera,Mar 2023,0.88,MY,Malaysia,mobile_browser
+Opera,Apr 2023,0.99,MY,Malaysia,mobile_browser
+Opera,May 2023,0.97,MY,Malaysia,mobile_browser
+Opera,June 2023,0.85,MY,Malaysia,mobile_browser
+Opera,July 2023,0.8,MY,Malaysia,mobile_browser
+Opera,Aug 2023,0.89,MY,Malaysia,mobile_browser
+Opera,Sept 2023,0.94,MY,Malaysia,mobile_browser
+Opera,Oct 2023,1.05,MY,Malaysia,mobile_browser
+Opera,Nov 2023,1.08,MY,Malaysia,mobile_browser
+Opera,Dec 2023,1.33,MY,Malaysia,mobile_browser
+Opera,Jan 2024,1.37,MY,Malaysia,mobile_browser
+Opera,Feb 2024,1.54,MY,Malaysia,mobile_browser
+Opera,Mar 2024,1.34,MY,Malaysia,mobile_browser
+Opera,Apr 2024,1.27,MY,Malaysia,mobile_browser
+Opera,May 2024,1.36,MY,Malaysia,mobile_browser
+Opera,June 2024,1.29,MY,Malaysia,mobile_browser
+Opera,July 2024,1.34,MY,Malaysia,mobile_browser
+Opera,Aug 2024,1.44,MY,Malaysia,mobile_browser
+Opera,Sept 2024,1.29,MY,Malaysia,mobile_browser
+Opera,Oct 2024,1.22,MY,Malaysia,mobile_browser
+Opera,Nov 2024,1.45,MY,Malaysia,mobile_browser
+Opera,Dec 2024,1.48,MY,Malaysia,mobile_browser
+Opera,Jan 2025,1.51,MY,Malaysia,mobile_browser
+Firefox,Jan 2023,0.28,MY,Malaysia,mobile_browser
+Firefox,Feb 2023,0.28,MY,Malaysia,mobile_browser
+Firefox,Mar 2023,0.27,MY,Malaysia,mobile_browser
+Firefox,Apr 2023,0.28,MY,Malaysia,mobile_browser
+Firefox,May 2023,0.33,MY,Malaysia,mobile_browser
+Firefox,June 2023,0.33,MY,Malaysia,mobile_browser
+Firefox,July 2023,0.34,MY,Malaysia,mobile_browser
+Firefox,Aug 2023,0.36,MY,Malaysia,mobile_browser
+Firefox,Sept 2023,0.34,MY,Malaysia,mobile_browser
+Firefox,Oct 2023,0.35,MY,Malaysia,mobile_browser
+Firefox,Nov 2023,0.33,MY,Malaysia,mobile_browser
+Firefox,Dec 2023,0.39,MY,Malaysia,mobile_browser
+Firefox,Jan 2024,0.38,MY,Malaysia,mobile_browser
+Firefox,Feb 2024,0.42,MY,Malaysia,mobile_browser
+Firefox,Mar 2024,0.43,MY,Malaysia,mobile_browser
+Firefox,Apr 2024,0.45,MY,Malaysia,mobile_browser
+Firefox,May 2024,0.53,MY,Malaysia,mobile_browser
+Firefox,June 2024,0.51,MY,Malaysia,mobile_browser
+Firefox,July 2024,0.51,MY,Malaysia,mobile_browser
+Firefox,Aug 2024,0.54,MY,Malaysia,mobile_browser
+Firefox,Sept 2024,0.5,MY,Malaysia,mobile_browser
+Firefox,Oct 2024,0.51,MY,Malaysia,mobile_browser
+Firefox,Nov 2024,0.65,MY,Malaysia,mobile_browser
+Firefox,Dec 2024,0.61,MY,Malaysia,mobile_browser
+Firefox,Jan 2025,0.62,MY,Malaysia,mobile_browser
+Edge,Jan 2023,0.08,MY,Malaysia,mobile_browser
+Edge,Feb 2023,0.07,MY,Malaysia,mobile_browser
+Edge,Mar 2023,0.08,MY,Malaysia,mobile_browser
+Edge,Apr 2023,0.1,MY,Malaysia,mobile_browser
+Edge,May 2023,0.08,MY,Malaysia,mobile_browser
+Edge,June 2023,0.09,MY,Malaysia,mobile_browser
+Edge,July 2023,0.08,MY,Malaysia,mobile_browser
+Edge,Aug 2023,0.08,MY,Malaysia,mobile_browser
+Edge,Sept 2023,0.08,MY,Malaysia,mobile_browser
+Edge,Oct 2023,0.09,MY,Malaysia,mobile_browser
+Edge,Nov 2023,0.1,MY,Malaysia,mobile_browser
+Edge,Dec 2023,0.1,MY,Malaysia,mobile_browser
+Edge,Jan 2024,0.13,MY,Malaysia,mobile_browser
+Edge,Feb 2024,0.12,MY,Malaysia,mobile_browser
+Edge,Mar 2024,0.13,MY,Malaysia,mobile_browser
+Edge,Apr 2024,0.13,MY,Malaysia,mobile_browser
+Edge,May 2024,0.17,MY,Malaysia,mobile_browser
+Edge,June 2024,0.13,MY,Malaysia,mobile_browser
+Edge,July 2024,0.13,MY,Malaysia,mobile_browser
+Edge,Aug 2024,0.15,MY,Malaysia,mobile_browser
+Edge,Sept 2024,0.15,MY,Malaysia,mobile_browser
+Edge,Oct 2024,0.15,MY,Malaysia,mobile_browser
+Edge,Nov 2024,0.19,MY,Malaysia,mobile_browser
+Edge,Dec 2024,0.22,MY,Malaysia,mobile_browser
+Edge,Jan 2025,0.23,MY,Malaysia,mobile_browser
+Puffin,Jan 2023,0.19,MY,Malaysia,mobile_browser
+Puffin,Feb 2023,0.15,MY,Malaysia,mobile_browser
+Puffin,Mar 2023,0.15,MY,Malaysia,mobile_browser
+Puffin,Apr 2023,0.15,MY,Malaysia,mobile_browser
+Puffin,May 2023,0.12,MY,Malaysia,mobile_browser
+Puffin,June 2023,0.06,MY,Malaysia,mobile_browser
+Puffin,July 2023,0.06,MY,Malaysia,mobile_browser
+Puffin,Aug 2023,0.06,MY,Malaysia,mobile_browser
+Puffin,Sept 2023,0.06,MY,Malaysia,mobile_browser
+Puffin,Oct 2023,0.06,MY,Malaysia,mobile_browser
+Puffin,Nov 2023,0.06,MY,Malaysia,mobile_browser
+Puffin,Dec 2023,0.08,MY,Malaysia,mobile_browser
+Puffin,Jan 2024,0.07,MY,Malaysia,mobile_browser
+Puffin,Feb 2024,0.08,MY,Malaysia,mobile_browser
+Puffin,Mar 2024,0.07,MY,Malaysia,mobile_browser
+Puffin,Apr 2024,0.06,MY,Malaysia,mobile_browser
+Puffin,May 2024,0.07,MY,Malaysia,mobile_browser
+Puffin,June 2024,0.07,MY,Malaysia,mobile_browser
+Puffin,July 2024,0.06,MY,Malaysia,mobile_browser
+Puffin,Aug 2024,0.08,MY,Malaysia,mobile_browser
+Puffin,Sept 2024,0.07,MY,Malaysia,mobile_browser
+Puffin,Oct 2024,0.07,MY,Malaysia,mobile_browser
+Puffin,Nov 2024,0.1,MY,Malaysia,mobile_browser
+Puffin,Dec 2024,0.11,MY,Malaysia,mobile_browser
+Puffin,Jan 2025,0.07,MY,Malaysia,mobile_browser
+Android,Jan 2023,0.05,MY,Malaysia,mobile_browser
+Android,Feb 2023,0.06,MY,Malaysia,mobile_browser
+Android,Mar 2023,0.04,MY,Malaysia,mobile_browser
+Android,Apr 2023,0.05,MY,Malaysia,mobile_browser
+Android,May 2023,0.07,MY,Malaysia,mobile_browser
+Android,June 2023,0.07,MY,Malaysia,mobile_browser
+Android,July 2023,0.07,MY,Malaysia,mobile_browser
+Android,Aug 2023,0.06,MY,Malaysia,mobile_browser
+Android,Sept 2023,0.05,MY,Malaysia,mobile_browser
+Android,Oct 2023,0.07,MY,Malaysia,mobile_browser
+Android,Nov 2023,0.08,MY,Malaysia,mobile_browser
+Android,Dec 2023,0.08,MY,Malaysia,mobile_browser
+Android,Jan 2024,0.07,MY,Malaysia,mobile_browser
+Android,Feb 2024,0.06,MY,Malaysia,mobile_browser
+Android,Mar 2024,0.06,MY,Malaysia,mobile_browser
+Android,Apr 2024,0.04,MY,Malaysia,mobile_browser
+Android,May 2024,0.05,MY,Malaysia,mobile_browser
+Android,June 2024,0.04,MY,Malaysia,mobile_browser
+Android,July 2024,0.04,MY,Malaysia,mobile_browser
+Android,Aug 2024,0.04,MY,Malaysia,mobile_browser
+Android,Sept 2024,0.03,MY,Malaysia,mobile_browser
+Android,Oct 2024,0.04,MY,Malaysia,mobile_browser
+Android,Nov 2024,0.05,MY,Malaysia,mobile_browser
+Android,Dec 2024,0.05,MY,Malaysia,mobile_browser
+Android,Jan 2025,0.04,MY,Malaysia,mobile_browser
+Other,Jan 2023,0.06,MY,Malaysia,mobile_browser
+Other,Feb 2023,0.07,MY,Malaysia,mobile_browser
+Other,Mar 2023,0.07,MY,Malaysia,mobile_browser
+Other,Apr 2023,0.08,MY,Malaysia,mobile_browser
+Other,May 2023,0.11,MY,Malaysia,mobile_browser
+Other,June 2023,0.06,MY,Malaysia,mobile_browser
+Other,July 2023,0.06,MY,Malaysia,mobile_browser
+Other,Aug 2023,0.06,MY,Malaysia,mobile_browser
+Other,Sept 2023,0.07,MY,Malaysia,mobile_browser
+Other,Oct 2023,0.06,MY,Malaysia,mobile_browser
+Other,Nov 2023,0.07,MY,Malaysia,mobile_browser
+Other,Dec 2023,0.07,MY,Malaysia,mobile_browser
+Other,Jan 2024,0.08,MY,Malaysia,mobile_browser
+Other,Feb 2024,0.07,MY,Malaysia,mobile_browser
+Other,Mar 2024,0.07,MY,Malaysia,mobile_browser
+Other,Apr 2024,0.07,MY,Malaysia,mobile_browser
+Other,May 2024,0.09,MY,Malaysia,mobile_browser
+Other,June 2024,0.09,MY,Malaysia,mobile_browser
+Other,July 2024,0.08,MY,Malaysia,mobile_browser
+Other,Aug 2024,0.09,MY,Malaysia,mobile_browser
+Other,Sept 2024,0.08,MY,Malaysia,mobile_browser
+Other,Oct 2024,0.07,MY,Malaysia,mobile_browser
+Other,Nov 2024,0.09,MY,Malaysia,mobile_browser
+Other,Dec 2024,0.09,MY,Malaysia,mobile_browser
+Other,Jan 2025,0.1,MY,Malaysia,mobile_browser
+Android,Jan 2023,49.04,SG,Singapore,mobile_browser
+Android,Feb 2023,48.21,SG,Singapore,mobile_browser
+Android,Mar 2023,43.58,SG,Singapore,mobile_browser
+Android,Apr 2023,47.83,SG,Singapore,mobile_browser
+Android,May 2023,47.01,SG,Singapore,mobile_browser
+Android,June 2023,39.71,SG,Singapore,mobile_browser
+Android,July 2023,29.65,SG,Singapore,mobile_browser
+Android,Aug 2023,30.83,SG,Singapore,mobile_browser
+Android,Sept 2023,30.69,SG,Singapore,mobile_browser
+Android,Oct 2023,26.48,SG,Singapore,mobile_browser
+Android,Nov 2023,18.84,SG,Singapore,mobile_browser
+Android,Dec 2023,17.43,SG,Singapore,mobile_browser
+Android,Jan 2024,23.71,SG,Singapore,mobile_browser
+Android,Feb 2024,24.39,SG,Singapore,mobile_browser
+Android,Mar 2024,27.21,SG,Singapore,mobile_browser
+Android,Apr 2024,21.88,SG,Singapore,mobile_browser
+Android,May 2024,21.27,SG,Singapore,mobile_browser
+Android,June 2024,20.51,SG,Singapore,mobile_browser
+Android,July 2024,26.47,SG,Singapore,mobile_browser
+Android,Aug 2024,26.03,SG,Singapore,mobile_browser
+Android,Sept 2024,28.88,SG,Singapore,mobile_browser
+Android,Oct 2024,27.9,SG,Singapore,mobile_browser
+Android,Nov 2024,24.0,SG,Singapore,mobile_browser
+Android,Dec 2024,26.18,SG,Singapore,mobile_browser
+Android,Jan 2025,28.42,SG,Singapore,mobile_browser
+Chrome,Jan 2023,21.94,SG,Singapore,mobile_browser
+Chrome,Feb 2023,22.19,SG,Singapore,mobile_browser
+Chrome,Mar 2023,24.41,SG,Singapore,mobile_browser
+Chrome,Apr 2023,21.48,SG,Singapore,mobile_browser
+Chrome,May 2023,20.9,SG,Singapore,mobile_browser
+Chrome,June 2023,28.2,SG,Singapore,mobile_browser
+Chrome,July 2023,32.63,SG,Singapore,mobile_browser
+Chrome,Aug 2023,32.12,SG,Singapore,mobile_browser
+Chrome,Sept 2023,32.23,SG,Singapore,mobile_browser
+Chrome,Oct 2023,36.24,SG,Singapore,mobile_browser
+Chrome,Nov 2023,40.97,SG,Singapore,mobile_browser
+Chrome,Dec 2023,42.72,SG,Singapore,mobile_browser
+Chrome,Jan 2024,39.32,SG,Singapore,mobile_browser
+Chrome,Feb 2024,39.03,SG,Singapore,mobile_browser
+Chrome,Mar 2024,37.68,SG,Singapore,mobile_browser
+Chrome,Apr 2024,41.08,SG,Singapore,mobile_browser
+Chrome,May 2024,41.91,SG,Singapore,mobile_browser
+Chrome,June 2024,42.92,SG,Singapore,mobile_browser
+Chrome,July 2024,40.07,SG,Singapore,mobile_browser
+Chrome,Aug 2024,40.02,SG,Singapore,mobile_browser
+Chrome,Sept 2024,39.0,SG,Singapore,mobile_browser
+Chrome,Oct 2024,40.14,SG,Singapore,mobile_browser
+Chrome,Nov 2024,42.86,SG,Singapore,mobile_browser
+Chrome,Dec 2024,41.18,SG,Singapore,mobile_browser
+Chrome,Jan 2025,40.94,SG,Singapore,mobile_browser
+Safari,Jan 2023,17.25,SG,Singapore,mobile_browser
+Safari,Feb 2023,17.6,SG,Singapore,mobile_browser
+Safari,Mar 2023,19.51,SG,Singapore,mobile_browser
+Safari,Apr 2023,18.83,SG,Singapore,mobile_browser
+Safari,May 2023,19.93,SG,Singapore,mobile_browser
+Safari,June 2023,22.71,SG,Singapore,mobile_browser
+Safari,July 2023,26.44,SG,Singapore,mobile_browser
+Safari,Aug 2023,25.92,SG,Singapore,mobile_browser
+Safari,Sept 2023,25.8,SG,Singapore,mobile_browser
+Safari,Oct 2023,25.6,SG,Singapore,mobile_browser
+Safari,Nov 2023,27.64,SG,Singapore,mobile_browser
+Safari,Dec 2023,26.81,SG,Singapore,mobile_browser
+Safari,Jan 2024,24.64,SG,Singapore,mobile_browser
+Safari,Feb 2024,24.08,SG,Singapore,mobile_browser
+Safari,Mar 2024,23.08,SG,Singapore,mobile_browser
+Safari,Apr 2024,24.03,SG,Singapore,mobile_browser
+Safari,May 2024,23.63,SG,Singapore,mobile_browser
+Safari,June 2024,23.8,SG,Singapore,mobile_browser
+Safari,July 2024,21.51,SG,Singapore,mobile_browser
+Safari,Aug 2024,21.41,SG,Singapore,mobile_browser
+Safari,Sept 2024,20.46,SG,Singapore,mobile_browser
+Safari,Oct 2024,20.49,SG,Singapore,mobile_browser
+Safari,Nov 2024,21.23,SG,Singapore,mobile_browser
+Safari,Dec 2024,20.88,SG,Singapore,mobile_browser
+Safari,Jan 2025,19.62,SG,Singapore,mobile_browser
+Samsung Internet,Jan 2023,4.08,SG,Singapore,mobile_browser
+Samsung Internet,Feb 2023,4.15,SG,Singapore,mobile_browser
+Samsung Internet,Mar 2023,4.59,SG,Singapore,mobile_browser
+Samsung Internet,Apr 2023,4.43,SG,Singapore,mobile_browser
+Samsung Internet,May 2023,4.52,SG,Singapore,mobile_browser
+Samsung Internet,June 2023,5.24,SG,Singapore,mobile_browser
+Samsung Internet,July 2023,5.99,SG,Singapore,mobile_browser
+Samsung Internet,Aug 2023,5.94,SG,Singapore,mobile_browser
+Samsung Internet,Sept 2023,5.84,SG,Singapore,mobile_browser
+Samsung Internet,Oct 2023,6.18,SG,Singapore,mobile_browser
+Samsung Internet,Nov 2023,6.98,SG,Singapore,mobile_browser
+Samsung Internet,Dec 2023,7.3,SG,Singapore,mobile_browser
+Samsung Internet,Jan 2024,6.6,SG,Singapore,mobile_browser
+Samsung Internet,Feb 2024,6.52,SG,Singapore,mobile_browser
+Samsung Internet,Mar 2024,6.19,SG,Singapore,mobile_browser
+Samsung Internet,Apr 2024,6.33,SG,Singapore,mobile_browser
+Samsung Internet,May 2024,6.62,SG,Singapore,mobile_browser
+Samsung Internet,June 2024,6.38,SG,Singapore,mobile_browser
+Samsung Internet,July 2024,5.84,SG,Singapore,mobile_browser
+Samsung Internet,Aug 2024,5.56,SG,Singapore,mobile_browser
+Samsung Internet,Sept 2024,4.91,SG,Singapore,mobile_browser
+Samsung Internet,Oct 2024,4.81,SG,Singapore,mobile_browser
+Samsung Internet,Nov 2024,5.15,SG,Singapore,mobile_browser
+Samsung Internet,Dec 2024,5.03,SG,Singapore,mobile_browser
+Samsung Internet,Jan 2025,4.65,SG,Singapore,mobile_browser
+Puffin,Jan 2023,5.91,SG,Singapore,mobile_browser
+Puffin,Feb 2023,5.94,SG,Singapore,mobile_browser
+Puffin,Mar 2023,5.73,SG,Singapore,mobile_browser
+Puffin,Apr 2023,5.26,SG,Singapore,mobile_browser
+Puffin,May 2023,5.71,SG,Singapore,mobile_browser
+Puffin,June 2023,1.82,SG,Singapore,mobile_browser
+Puffin,July 2023,2.4,SG,Singapore,mobile_browser
+Puffin,Aug 2023,2.35,SG,Singapore,mobile_browser
+Puffin,Sept 2023,2.49,SG,Singapore,mobile_browser
+Puffin,Oct 2023,2.32,SG,Singapore,mobile_browser
+Puffin,Nov 2023,1.91,SG,Singapore,mobile_browser
+Puffin,Dec 2023,1.93,SG,Singapore,mobile_browser
+Puffin,Jan 2024,2.02,SG,Singapore,mobile_browser
+Puffin,Feb 2024,2.13,SG,Singapore,mobile_browser
+Puffin,Mar 2024,1.69,SG,Singapore,mobile_browser
+Puffin,Apr 2024,2.01,SG,Singapore,mobile_browser
+Puffin,May 2024,2.08,SG,Singapore,mobile_browser
+Puffin,June 2024,2.01,SG,Singapore,mobile_browser
+Puffin,July 2024,1.85,SG,Singapore,mobile_browser
+Puffin,Aug 2024,1.83,SG,Singapore,mobile_browser
+Puffin,Sept 2024,1.72,SG,Singapore,mobile_browser
+Puffin,Oct 2024,1.67,SG,Singapore,mobile_browser
+Puffin,Nov 2024,1.77,SG,Singapore,mobile_browser
+Puffin,Dec 2024,1.78,SG,Singapore,mobile_browser
+Puffin,Jan 2025,1.64,SG,Singapore,mobile_browser
+Opera,Jan 2023,0.54,SG,Singapore,mobile_browser
+Opera,Feb 2023,0.59,SG,Singapore,mobile_browser
+Opera,Mar 2023,0.64,SG,Singapore,mobile_browser
+Opera,Apr 2023,0.65,SG,Singapore,mobile_browser
+Opera,May 2023,0.61,SG,Singapore,mobile_browser
+Opera,June 2023,0.82,SG,Singapore,mobile_browser
+Opera,July 2023,1.07,SG,Singapore,mobile_browser
+Opera,Aug 2023,1.1,SG,Singapore,mobile_browser
+Opera,Sept 2023,1.13,SG,Singapore,mobile_browser
+Opera,Oct 2023,1.22,SG,Singapore,mobile_browser
+Opera,Nov 2023,1.33,SG,Singapore,mobile_browser
+Opera,Dec 2023,1.44,SG,Singapore,mobile_browser
+Opera,Jan 2024,1.27,SG,Singapore,mobile_browser
+Opera,Feb 2024,1.39,SG,Singapore,mobile_browser
+Opera,Mar 2024,1.91,SG,Singapore,mobile_browser
+Opera,Apr 2024,2.04,SG,Singapore,mobile_browser
+Opera,May 2024,2.09,SG,Singapore,mobile_browser
+Opera,June 2024,1.98,SG,Singapore,mobile_browser
+Opera,July 2024,1.77,SG,Singapore,mobile_browser
+Opera,Aug 2024,2.66,SG,Singapore,mobile_browser
+Opera,Sept 2024,2.5,SG,Singapore,mobile_browser
+Opera,Oct 2024,2.37,SG,Singapore,mobile_browser
+Opera,Nov 2024,2.52,SG,Singapore,mobile_browser
+Opera,Dec 2024,2.42,SG,Singapore,mobile_browser
+Opera,Jan 2025,2.39,SG,Singapore,mobile_browser
+Firefox,Jan 2023,0.52,SG,Singapore,mobile_browser
+Firefox,Feb 2023,0.55,SG,Singapore,mobile_browser
+Firefox,Mar 2023,0.59,SG,Singapore,mobile_browser
+Firefox,Apr 2023,0.58,SG,Singapore,mobile_browser
+Firefox,May 2023,0.53,SG,Singapore,mobile_browser
+Firefox,June 2023,0.57,SG,Singapore,mobile_browser
+Firefox,July 2023,0.75,SG,Singapore,mobile_browser
+Firefox,Aug 2023,0.67,SG,Singapore,mobile_browser
+Firefox,Sept 2023,0.71,SG,Singapore,mobile_browser
+Firefox,Oct 2023,0.83,SG,Singapore,mobile_browser
+Firefox,Nov 2023,0.88,SG,Singapore,mobile_browser
+Firefox,Dec 2023,0.88,SG,Singapore,mobile_browser
+Firefox,Jan 2024,0.93,SG,Singapore,mobile_browser
+Firefox,Feb 2024,0.99,SG,Singapore,mobile_browser
+Firefox,Mar 2024,0.92,SG,Singapore,mobile_browser
+Firefox,Apr 2024,1.06,SG,Singapore,mobile_browser
+Firefox,May 2024,1.09,SG,Singapore,mobile_browser
+Firefox,June 2024,1.04,SG,Singapore,mobile_browser
+Firefox,July 2024,0.99,SG,Singapore,mobile_browser
+Firefox,Aug 2024,0.96,SG,Singapore,mobile_browser
+Firefox,Sept 2024,0.97,SG,Singapore,mobile_browser
+Firefox,Oct 2024,0.99,SG,Singapore,mobile_browser
+Firefox,Nov 2024,0.98,SG,Singapore,mobile_browser
+Firefox,Dec 2024,1.06,SG,Singapore,mobile_browser
+Firefox,Jan 2025,0.95,SG,Singapore,mobile_browser
+UC Browser,Jan 2023,0.58,SG,Singapore,mobile_browser
+UC Browser,Feb 2023,0.61,SG,Singapore,mobile_browser
+UC Browser,Mar 2023,0.75,SG,Singapore,mobile_browser
+UC Browser,Apr 2023,0.76,SG,Singapore,mobile_browser
+UC Browser,May 2023,0.59,SG,Singapore,mobile_browser
+UC Browser,June 2023,0.7,SG,Singapore,mobile_browser
+UC Browser,July 2023,0.81,SG,Singapore,mobile_browser
+UC Browser,Aug 2023,0.81,SG,Singapore,mobile_browser
+UC Browser,Sept 2023,0.78,SG,Singapore,mobile_browser
+UC Browser,Oct 2023,0.85,SG,Singapore,mobile_browser
+UC Browser,Nov 2023,0.98,SG,Singapore,mobile_browser
+UC Browser,Dec 2023,1.08,SG,Singapore,mobile_browser
+UC Browser,Jan 2024,0.94,SG,Singapore,mobile_browser
+UC Browser,Feb 2024,0.96,SG,Singapore,mobile_browser
+UC Browser,Mar 2024,0.88,SG,Singapore,mobile_browser
+UC Browser,Apr 2024,0.78,SG,Singapore,mobile_browser
+UC Browser,May 2024,0.76,SG,Singapore,mobile_browser
+UC Browser,June 2024,0.74,SG,Singapore,mobile_browser
+UC Browser,July 2024,0.81,SG,Singapore,mobile_browser
+UC Browser,Aug 2024,0.79,SG,Singapore,mobile_browser
+UC Browser,Sept 2024,0.69,SG,Singapore,mobile_browser
+UC Browser,Oct 2024,0.69,SG,Singapore,mobile_browser
+UC Browser,Nov 2024,0.62,SG,Singapore,mobile_browser
+UC Browser,Dec 2024,0.61,SG,Singapore,mobile_browser
+UC Browser,Jan 2025,0.57,SG,Singapore,mobile_browser
+Edge,Jan 2023,0.09,SG,Singapore,mobile_browser
+Edge,Feb 2023,0.09,SG,Singapore,mobile_browser
+Edge,Mar 2023,0.11,SG,Singapore,mobile_browser
+Edge,Apr 2023,0.1,SG,Singapore,mobile_browser
+Edge,May 2023,0.11,SG,Singapore,mobile_browser
+Edge,June 2023,0.14,SG,Singapore,mobile_browser
+Edge,July 2023,0.16,SG,Singapore,mobile_browser
+Edge,Aug 2023,0.17,SG,Singapore,mobile_browser
+Edge,Sept 2023,0.18,SG,Singapore,mobile_browser
+Edge,Oct 2023,0.19,SG,Singapore,mobile_browser
+Edge,Nov 2023,0.26,SG,Singapore,mobile_browser
+Edge,Dec 2023,0.24,SG,Singapore,mobile_browser
+Edge,Jan 2024,0.31,SG,Singapore,mobile_browser
+Edge,Feb 2024,0.28,SG,Singapore,mobile_browser
+Edge,Mar 2024,0.28,SG,Singapore,mobile_browser
+Edge,Apr 2024,0.35,SG,Singapore,mobile_browser
+Edge,May 2024,0.36,SG,Singapore,mobile_browser
+Edge,June 2024,0.43,SG,Singapore,mobile_browser
+Edge,July 2024,0.45,SG,Singapore,mobile_browser
+Edge,Aug 2024,0.5,SG,Singapore,mobile_browser
+Edge,Sept 2024,0.58,SG,Singapore,mobile_browser
+Edge,Oct 2024,0.56,SG,Singapore,mobile_browser
+Edge,Nov 2024,0.63,SG,Singapore,mobile_browser
+Edge,Dec 2024,0.64,SG,Singapore,mobile_browser
+Edge,Jan 2025,0.59,SG,Singapore,mobile_browser
+Other,Jan 2023,0.04,SG,Singapore,mobile_browser
+Other,Feb 2023,0.07,SG,Singapore,mobile_browser
+Other,Mar 2023,0.08,SG,Singapore,mobile_browser
+Other,Apr 2023,0.08,SG,Singapore,mobile_browser
+Other,May 2023,0.1,SG,Singapore,mobile_browser
+Other,June 2023,0.09,SG,Singapore,mobile_browser
+Other,July 2023,0.08,SG,Singapore,mobile_browser
+Other,Aug 2023,0.09,SG,Singapore,mobile_browser
+Other,Sept 2023,0.14,SG,Singapore,mobile_browser
+Other,Oct 2023,0.1,SG,Singapore,mobile_browser
+Other,Nov 2023,0.19,SG,Singapore,mobile_browser
+Other,Dec 2023,0.17,SG,Singapore,mobile_browser
+Other,Jan 2024,0.27,SG,Singapore,mobile_browser
+Other,Feb 2024,0.21,SG,Singapore,mobile_browser
+Other,Mar 2024,0.15,SG,Singapore,mobile_browser
+Other,Apr 2024,0.45,SG,Singapore,mobile_browser
+Other,May 2024,0.18,SG,Singapore,mobile_browser
+Other,June 2024,0.2,SG,Singapore,mobile_browser
+Other,July 2024,0.24,SG,Singapore,mobile_browser
+Other,Aug 2024,0.25,SG,Singapore,mobile_browser
+Other,Sept 2024,0.28,SG,Singapore,mobile_browser
+Other,Oct 2024,0.37,SG,Singapore,mobile_browser
+Other,Nov 2024,0.25,SG,Singapore,mobile_browser
+Other,Dec 2024,0.21,SG,Singapore,mobile_browser
+Other,Jan 2025,0.22,SG,Singapore,mobile_browser
+Safari,Jan 2023,51.93,AU,Australia,mobile_browser
+Safari,Feb 2023,51.43,AU,Australia,mobile_browser
+Safari,Mar 2023,51.97,AU,Australia,mobile_browser
+Safari,Apr 2023,54.28,AU,Australia,mobile_browser
+Safari,May 2023,55.27,AU,Australia,mobile_browser
+Safari,June 2023,51.96,AU,Australia,mobile_browser
+Safari,July 2023,51.77,AU,Australia,mobile_browser
+Safari,Aug 2023,52.6,AU,Australia,mobile_browser
+Safari,Sept 2023,53.58,AU,Australia,mobile_browser
+Safari,Oct 2023,53.81,AU,Australia,mobile_browser
+Safari,Nov 2023,52.67,AU,Australia,mobile_browser
+Safari,Dec 2023,50.95,AU,Australia,mobile_browser
+Safari,Jan 2024,51.66,AU,Australia,mobile_browser
+Safari,Feb 2024,50.05,AU,Australia,mobile_browser
+Safari,Mar 2024,49.04,AU,Australia,mobile_browser
+Safari,Apr 2024,48.09,AU,Australia,mobile_browser
+Safari,May 2024,45.98,AU,Australia,mobile_browser
+Safari,June 2024,43.67,AU,Australia,mobile_browser
+Safari,July 2024,41.93,AU,Australia,mobile_browser
+Safari,Aug 2024,44.73,AU,Australia,mobile_browser
+Safari,Sept 2024,45.24,AU,Australia,mobile_browser
+Safari,Oct 2024,46.14,AU,Australia,mobile_browser
+Safari,Nov 2024,43.82,AU,Australia,mobile_browser
+Safari,Dec 2024,43.85,AU,Australia,mobile_browser
+Safari,Jan 2025,44.75,AU,Australia,mobile_browser
+Chrome,Jan 2023,38.99,AU,Australia,mobile_browser
+Chrome,Feb 2023,39.43,AU,Australia,mobile_browser
+Chrome,Mar 2023,38.77,AU,Australia,mobile_browser
+Chrome,Apr 2023,36.06,AU,Australia,mobile_browser
+Chrome,May 2023,34.89,AU,Australia,mobile_browser
+Chrome,June 2023,38.84,AU,Australia,mobile_browser
+Chrome,July 2023,38.93,AU,Australia,mobile_browser
+Chrome,Aug 2023,38.23,AU,Australia,mobile_browser
+Chrome,Sept 2023,37.49,AU,Australia,mobile_browser
+Chrome,Oct 2023,37.68,AU,Australia,mobile_browser
+Chrome,Nov 2023,38.66,AU,Australia,mobile_browser
+Chrome,Dec 2023,39.93,AU,Australia,mobile_browser
+Chrome,Jan 2024,39.41,AU,Australia,mobile_browser
+Chrome,Feb 2024,40.56,AU,Australia,mobile_browser
+Chrome,Mar 2024,41.82,AU,Australia,mobile_browser
+Chrome,Apr 2024,43.01,AU,Australia,mobile_browser
+Chrome,May 2024,45.43,AU,Australia,mobile_browser
+Chrome,June 2024,47.92,AU,Australia,mobile_browser
+Chrome,July 2024,49.62,AU,Australia,mobile_browser
+Chrome,Aug 2024,46.5,AU,Australia,mobile_browser
+Chrome,Sept 2024,46.18,AU,Australia,mobile_browser
+Chrome,Oct 2024,45.57,AU,Australia,mobile_browser
+Chrome,Nov 2024,48.0,AU,Australia,mobile_browser
+Chrome,Dec 2024,47.86,AU,Australia,mobile_browser
+Chrome,Jan 2025,46.8,AU,Australia,mobile_browser
+Samsung Internet,Jan 2023,7.06,AU,Australia,mobile_browser
+Samsung Internet,Feb 2023,7.16,AU,Australia,mobile_browser
+Samsung Internet,Mar 2023,7.1,AU,Australia,mobile_browser
+Samsung Internet,Apr 2023,7.34,AU,Australia,mobile_browser
+Samsung Internet,May 2023,7.42,AU,Australia,mobile_browser
+Samsung Internet,June 2023,6.95,AU,Australia,mobile_browser
+Samsung Internet,July 2023,7.07,AU,Australia,mobile_browser
+Samsung Internet,Aug 2023,7.14,AU,Australia,mobile_browser
+Samsung Internet,Sept 2023,6.75,AU,Australia,mobile_browser
+Samsung Internet,Oct 2023,6.72,AU,Australia,mobile_browser
+Samsung Internet,Nov 2023,6.83,AU,Australia,mobile_browser
+Samsung Internet,Dec 2023,7.17,AU,Australia,mobile_browser
+Samsung Internet,Jan 2024,7.01,AU,Australia,mobile_browser
+Samsung Internet,Feb 2024,7.26,AU,Australia,mobile_browser
+Samsung Internet,Mar 2024,7.08,AU,Australia,mobile_browser
+Samsung Internet,Apr 2024,6.73,AU,Australia,mobile_browser
+Samsung Internet,May 2024,6.48,AU,Australia,mobile_browser
+Samsung Internet,June 2024,6.37,AU,Australia,mobile_browser
+Samsung Internet,July 2024,6.43,AU,Australia,mobile_browser
+Samsung Internet,Aug 2024,6.52,AU,Australia,mobile_browser
+Samsung Internet,Sept 2024,6.11,AU,Australia,mobile_browser
+Samsung Internet,Oct 2024,6.11,AU,Australia,mobile_browser
+Samsung Internet,Nov 2024,6.08,AU,Australia,mobile_browser
+Samsung Internet,Dec 2024,6.26,AU,Australia,mobile_browser
+Samsung Internet,Jan 2025,6.25,AU,Australia,mobile_browser
+Firefox,Jan 2023,0.95,AU,Australia,mobile_browser
+Firefox,Feb 2023,0.91,AU,Australia,mobile_browser
+Firefox,Mar 2023,0.98,AU,Australia,mobile_browser
+Firefox,Apr 2023,1.11,AU,Australia,mobile_browser
+Firefox,May 2023,1.17,AU,Australia,mobile_browser
+Firefox,June 2023,1.11,AU,Australia,mobile_browser
+Firefox,July 2023,1.04,AU,Australia,mobile_browser
+Firefox,Aug 2023,0.86,AU,Australia,mobile_browser
+Firefox,Sept 2023,0.84,AU,Australia,mobile_browser
+Firefox,Oct 2023,0.77,AU,Australia,mobile_browser
+Firefox,Nov 2023,0.8,AU,Australia,mobile_browser
+Firefox,Dec 2023,0.79,AU,Australia,mobile_browser
+Firefox,Jan 2024,0.72,AU,Australia,mobile_browser
+Firefox,Feb 2024,0.79,AU,Australia,mobile_browser
+Firefox,Mar 2024,0.79,AU,Australia,mobile_browser
+Firefox,Apr 2024,0.91,AU,Australia,mobile_browser
+Firefox,May 2024,0.92,AU,Australia,mobile_browser
+Firefox,June 2024,0.87,AU,Australia,mobile_browser
+Firefox,July 2024,0.83,AU,Australia,mobile_browser
+Firefox,Aug 2024,0.87,AU,Australia,mobile_browser
+Firefox,Sept 2024,0.91,AU,Australia,mobile_browser
+Firefox,Oct 2024,0.91,AU,Australia,mobile_browser
+Firefox,Nov 2024,0.94,AU,Australia,mobile_browser
+Firefox,Dec 2024,0.92,AU,Australia,mobile_browser
+Firefox,Jan 2025,1.04,AU,Australia,mobile_browser
+Edge,Jan 2023,0.29,AU,Australia,mobile_browser
+Edge,Feb 2023,0.28,AU,Australia,mobile_browser
+Edge,Mar 2023,0.3,AU,Australia,mobile_browser
+Edge,Apr 2023,0.31,AU,Australia,mobile_browser
+Edge,May 2023,0.32,AU,Australia,mobile_browser
+Edge,June 2023,0.34,AU,Australia,mobile_browser
+Edge,July 2023,0.34,AU,Australia,mobile_browser
+Edge,Aug 2023,0.34,AU,Australia,mobile_browser
+Edge,Sept 2023,0.35,AU,Australia,mobile_browser
+Edge,Oct 2023,0.33,AU,Australia,mobile_browser
+Edge,Nov 2023,0.34,AU,Australia,mobile_browser
+Edge,Dec 2023,0.36,AU,Australia,mobile_browser
+Edge,Jan 2024,0.36,AU,Australia,mobile_browser
+Edge,Feb 2024,0.4,AU,Australia,mobile_browser
+Edge,Mar 2024,0.37,AU,Australia,mobile_browser
+Edge,Apr 2024,0.43,AU,Australia,mobile_browser
+Edge,May 2024,0.4,AU,Australia,mobile_browser
+Edge,June 2024,0.4,AU,Australia,mobile_browser
+Edge,July 2024,0.41,AU,Australia,mobile_browser
+Edge,Aug 2024,0.42,AU,Australia,mobile_browser
+Edge,Sept 2024,0.43,AU,Australia,mobile_browser
+Edge,Oct 2024,0.43,AU,Australia,mobile_browser
+Edge,Nov 2024,0.44,AU,Australia,mobile_browser
+Edge,Dec 2024,0.46,AU,Australia,mobile_browser
+Edge,Jan 2025,0.42,AU,Australia,mobile_browser
+Opera,Jan 2023,0.36,AU,Australia,mobile_browser
+Opera,Feb 2023,0.35,AU,Australia,mobile_browser
+Opera,Mar 2023,0.34,AU,Australia,mobile_browser
+Opera,Apr 2023,0.34,AU,Australia,mobile_browser
+Opera,May 2023,0.34,AU,Australia,mobile_browser
+Opera,June 2023,0.29,AU,Australia,mobile_browser
+Opera,July 2023,0.34,AU,Australia,mobile_browser
+Opera,Aug 2023,0.34,AU,Australia,mobile_browser
+Opera,Sept 2023,0.37,AU,Australia,mobile_browser
+Opera,Oct 2023,0.32,AU,Australia,mobile_browser
+Opera,Nov 2023,0.29,AU,Australia,mobile_browser
+Opera,Dec 2023,0.34,AU,Australia,mobile_browser
+Opera,Jan 2024,0.33,AU,Australia,mobile_browser
+Opera,Feb 2024,0.36,AU,Australia,mobile_browser
+Opera,Mar 2024,0.33,AU,Australia,mobile_browser
+Opera,Apr 2024,0.3,AU,Australia,mobile_browser
+Opera,May 2024,0.28,AU,Australia,mobile_browser
+Opera,June 2024,0.26,AU,Australia,mobile_browser
+Opera,July 2024,0.24,AU,Australia,mobile_browser
+Opera,Aug 2024,0.29,AU,Australia,mobile_browser
+Opera,Sept 2024,0.3,AU,Australia,mobile_browser
+Opera,Oct 2024,0.27,AU,Australia,mobile_browser
+Opera,Nov 2024,0.28,AU,Australia,mobile_browser
+Opera,Dec 2024,0.28,AU,Australia,mobile_browser
+Opera,Jan 2025,0.41,AU,Australia,mobile_browser
+Android,Jan 2023,0.11,AU,Australia,mobile_browser
+Android,Feb 2023,0.11,AU,Australia,mobile_browser
+Android,Mar 2023,0.13,AU,Australia,mobile_browser
+Android,Apr 2023,0.14,AU,Australia,mobile_browser
+Android,May 2023,0.16,AU,Australia,mobile_browser
+Android,June 2023,0.16,AU,Australia,mobile_browser
+Android,July 2023,0.16,AU,Australia,mobile_browser
+Android,Aug 2023,0.16,AU,Australia,mobile_browser
+Android,Sept 2023,0.15,AU,Australia,mobile_browser
+Android,Oct 2023,0.1,AU,Australia,mobile_browser
+Android,Nov 2023,0.12,AU,Australia,mobile_browser
+Android,Dec 2023,0.12,AU,Australia,mobile_browser
+Android,Jan 2024,0.15,AU,Australia,mobile_browser
+Android,Feb 2024,0.17,AU,Australia,mobile_browser
+Android,Mar 2024,0.19,AU,Australia,mobile_browser
+Android,Apr 2024,0.17,AU,Australia,mobile_browser
+Android,May 2024,0.16,AU,Australia,mobile_browser
+Android,June 2024,0.16,AU,Australia,mobile_browser
+Android,July 2024,0.19,AU,Australia,mobile_browser
+Android,Aug 2024,0.25,AU,Australia,mobile_browser
+Android,Sept 2024,0.29,AU,Australia,mobile_browser
+Android,Oct 2024,0.17,AU,Australia,mobile_browser
+Android,Nov 2024,0.11,AU,Australia,mobile_browser
+Android,Dec 2024,0.07,AU,Australia,mobile_browser
+Android,Jan 2025,0.06,AU,Australia,mobile_browser
+UC Browser,Jan 2023,0.12,AU,Australia,mobile_browser
+UC Browser,Feb 2023,0.13,AU,Australia,mobile_browser
+UC Browser,Mar 2023,0.14,AU,Australia,mobile_browser
+UC Browser,Apr 2023,0.15,AU,Australia,mobile_browser
+UC Browser,May 2023,0.16,AU,Australia,mobile_browser
+UC Browser,June 2023,0.13,AU,Australia,mobile_browser
+UC Browser,July 2023,0.13,AU,Australia,mobile_browser
+UC Browser,Aug 2023,0.12,AU,Australia,mobile_browser
+UC Browser,Sept 2023,0.12,AU,Australia,mobile_browser
+UC Browser,Oct 2023,0.09,AU,Australia,mobile_browser
+UC Browser,Nov 2023,0.09,AU,Australia,mobile_browser
+UC Browser,Dec 2023,0.11,AU,Australia,mobile_browser
+UC Browser,Jan 2024,0.11,AU,Australia,mobile_browser
+UC Browser,Feb 2024,0.17,AU,Australia,mobile_browser
+UC Browser,Mar 2024,0.11,AU,Australia,mobile_browser
+UC Browser,Apr 2024,0.1,AU,Australia,mobile_browser
+UC Browser,May 2024,0.1,AU,Australia,mobile_browser
+UC Browser,June 2024,0.12,AU,Australia,mobile_browser
+UC Browser,July 2024,0.12,AU,Australia,mobile_browser
+UC Browser,Aug 2024,0.13,AU,Australia,mobile_browser
+UC Browser,Sept 2024,0.13,AU,Australia,mobile_browser
+UC Browser,Oct 2024,0.1,AU,Australia,mobile_browser
+UC Browser,Nov 2024,0.09,AU,Australia,mobile_browser
+UC Browser,Dec 2024,0.09,AU,Australia,mobile_browser
+UC Browser,Jan 2025,0.08,AU,Australia,mobile_browser
+Yandex Browser,Jan 2023,0.05,AU,Australia,mobile_browser
+Yandex Browser,Feb 2023,0.05,AU,Australia,mobile_browser
+Yandex Browser,Mar 2023,0.08,AU,Australia,mobile_browser
+Yandex Browser,Apr 2023,0.08,AU,Australia,mobile_browser
+Yandex Browser,May 2023,0.07,AU,Australia,mobile_browser
+Yandex Browser,June 2023,0.04,AU,Australia,mobile_browser
+Yandex Browser,July 2023,0.04,AU,Australia,mobile_browser
+Yandex Browser,Aug 2023,0.04,AU,Australia,mobile_browser
+Yandex Browser,Sept 2023,0.04,AU,Australia,mobile_browser
+Yandex Browser,Oct 2023,0.04,AU,Australia,mobile_browser
+Yandex Browser,Nov 2023,0.05,AU,Australia,mobile_browser
+Yandex Browser,Dec 2023,0.04,AU,Australia,mobile_browser
+Yandex Browser,Jan 2024,0.04,AU,Australia,mobile_browser
+Yandex Browser,Feb 2024,0.04,AU,Australia,mobile_browser
+Yandex Browser,Mar 2024,0.05,AU,Australia,mobile_browser
+Yandex Browser,Apr 2024,0.05,AU,Australia,mobile_browser
+Yandex Browser,May 2024,0.04,AU,Australia,mobile_browser
+Yandex Browser,June 2024,0.04,AU,Australia,mobile_browser
+Yandex Browser,July 2024,0.04,AU,Australia,mobile_browser
+Yandex Browser,Aug 2024,0.05,AU,Australia,mobile_browser
+Yandex Browser,Sept 2024,0.16,AU,Australia,mobile_browser
+Yandex Browser,Oct 2024,0.1,AU,Australia,mobile_browser
+Yandex Browser,Nov 2024,0.07,AU,Australia,mobile_browser
+Yandex Browser,Dec 2024,0.06,AU,Australia,mobile_browser
+Yandex Browser,Jan 2025,0.05,AU,Australia,mobile_browser
+Other,Jan 2023,0.14,AU,Australia,mobile_browser
+Other,Feb 2023,0.15,AU,Australia,mobile_browser
+Other,Mar 2023,0.21,AU,Australia,mobile_browser
+Other,Apr 2023,0.19,AU,Australia,mobile_browser
+Other,May 2023,0.19,AU,Australia,mobile_browser
+Other,June 2023,0.17,AU,Australia,mobile_browser
+Other,July 2023,0.18,AU,Australia,mobile_browser
+Other,Aug 2023,0.18,AU,Australia,mobile_browser
+Other,Sept 2023,0.32,AU,Australia,mobile_browser
+Other,Oct 2023,0.12,AU,Australia,mobile_browser
+Other,Nov 2023,0.16,AU,Australia,mobile_browser
+Other,Dec 2023,0.18,AU,Australia,mobile_browser
+Other,Jan 2024,0.2,AU,Australia,mobile_browser
+Other,Feb 2024,0.2,AU,Australia,mobile_browser
+Other,Mar 2024,0.22,AU,Australia,mobile_browser
+Other,Apr 2024,0.22,AU,Australia,mobile_browser
+Other,May 2024,0.2,AU,Australia,mobile_browser
+Other,June 2024,0.2,AU,Australia,mobile_browser
+Other,July 2024,0.19,AU,Australia,mobile_browser
+Other,Aug 2024,0.24,AU,Australia,mobile_browser
+Other,Sept 2024,0.25,AU,Australia,mobile_browser
+Other,Oct 2024,0.19,AU,Australia,mobile_browser
+Other,Nov 2024,0.15,AU,Australia,mobile_browser
+Other,Dec 2024,0.15,AU,Australia,mobile_browser
+Other,Jan 2025,0.13,AU,Australia,mobile_browser
+Chrome,Jan 2023,88.12,PK,Pakistan,mobile_browser
+Chrome,Feb 2023,88.65,PK,Pakistan,mobile_browser
+Chrome,Mar 2023,87.26,PK,Pakistan,mobile_browser
+Chrome,Apr 2023,86.53,PK,Pakistan,mobile_browser
+Chrome,May 2023,85.63,PK,Pakistan,mobile_browser
+Chrome,June 2023,86.03,PK,Pakistan,mobile_browser
+Chrome,July 2023,86.06,PK,Pakistan,mobile_browser
+Chrome,Aug 2023,87.5,PK,Pakistan,mobile_browser
+Chrome,Sept 2023,86.4,PK,Pakistan,mobile_browser
+Chrome,Oct 2023,86.19,PK,Pakistan,mobile_browser
+Chrome,Nov 2023,86.63,PK,Pakistan,mobile_browser
+Chrome,Dec 2023,83.76,PK,Pakistan,mobile_browser
+Chrome,Jan 2024,84.9,PK,Pakistan,mobile_browser
+Chrome,Feb 2024,84.79,PK,Pakistan,mobile_browser
+Chrome,Mar 2024,84.2,PK,Pakistan,mobile_browser
+Chrome,Apr 2024,85.37,PK,Pakistan,mobile_browser
+Chrome,May 2024,87.41,PK,Pakistan,mobile_browser
+Chrome,June 2024,87.75,PK,Pakistan,mobile_browser
+Chrome,July 2024,86.83,PK,Pakistan,mobile_browser
+Chrome,Aug 2024,85.79,PK,Pakistan,mobile_browser
+Chrome,Sept 2024,86.81,PK,Pakistan,mobile_browser
+Chrome,Oct 2024,87.96,PK,Pakistan,mobile_browser
+Chrome,Nov 2024,87.18,PK,Pakistan,mobile_browser
+Chrome,Dec 2024,88.11,PK,Pakistan,mobile_browser
+Chrome,Jan 2025,87.63,PK,Pakistan,mobile_browser
+UC Browser,Jan 2023,3.91,PK,Pakistan,mobile_browser
+UC Browser,Feb 2023,3.44,PK,Pakistan,mobile_browser
+UC Browser,Mar 2023,3.89,PK,Pakistan,mobile_browser
+UC Browser,Apr 2023,4.06,PK,Pakistan,mobile_browser
+UC Browser,May 2023,4.16,PK,Pakistan,mobile_browser
+UC Browser,June 2023,4.65,PK,Pakistan,mobile_browser
+UC Browser,July 2023,5.42,PK,Pakistan,mobile_browser
+UC Browser,Aug 2023,4.81,PK,Pakistan,mobile_browser
+UC Browser,Sept 2023,5.07,PK,Pakistan,mobile_browser
+UC Browser,Oct 2023,4.7,PK,Pakistan,mobile_browser
+UC Browser,Nov 2023,4.73,PK,Pakistan,mobile_browser
+UC Browser,Dec 2023,7.64,PK,Pakistan,mobile_browser
+UC Browser,Jan 2024,6.56,PK,Pakistan,mobile_browser
+UC Browser,Feb 2024,6.17,PK,Pakistan,mobile_browser
+UC Browser,Mar 2024,6.02,PK,Pakistan,mobile_browser
+UC Browser,Apr 2024,5.55,PK,Pakistan,mobile_browser
+UC Browser,May 2024,4.26,PK,Pakistan,mobile_browser
+UC Browser,June 2024,4.39,PK,Pakistan,mobile_browser
+UC Browser,July 2024,4.79,PK,Pakistan,mobile_browser
+UC Browser,Aug 2024,5.61,PK,Pakistan,mobile_browser
+UC Browser,Sept 2024,5.65,PK,Pakistan,mobile_browser
+UC Browser,Oct 2024,4.6,PK,Pakistan,mobile_browser
+UC Browser,Nov 2024,5.49,PK,Pakistan,mobile_browser
+UC Browser,Dec 2024,4.67,PK,Pakistan,mobile_browser
+UC Browser,Jan 2025,4.93,PK,Pakistan,mobile_browser
+Safari,Jan 2023,4.21,PK,Pakistan,mobile_browser
+Safari,Feb 2023,4.66,PK,Pakistan,mobile_browser
+Safari,Mar 2023,4.78,PK,Pakistan,mobile_browser
+Safari,Apr 2023,5.3,PK,Pakistan,mobile_browser
+Safari,May 2023,5.77,PK,Pakistan,mobile_browser
+Safari,June 2023,5.03,PK,Pakistan,mobile_browser
+Safari,July 2023,4.47,PK,Pakistan,mobile_browser
+Safari,Aug 2023,3.96,PK,Pakistan,mobile_browser
+Safari,Sept 2023,4.6,PK,Pakistan,mobile_browser
+Safari,Oct 2023,4.96,PK,Pakistan,mobile_browser
+Safari,Nov 2023,4.67,PK,Pakistan,mobile_browser
+Safari,Dec 2023,3.63,PK,Pakistan,mobile_browser
+Safari,Jan 2024,3.57,PK,Pakistan,mobile_browser
+Safari,Feb 2024,3.83,PK,Pakistan,mobile_browser
+Safari,Mar 2024,4.01,PK,Pakistan,mobile_browser
+Safari,Apr 2024,3.35,PK,Pakistan,mobile_browser
+Safari,May 2024,3.54,PK,Pakistan,mobile_browser
+Safari,June 2024,3.4,PK,Pakistan,mobile_browser
+Safari,July 2024,3.81,PK,Pakistan,mobile_browser
+Safari,Aug 2024,3.54,PK,Pakistan,mobile_browser
+Safari,Sept 2024,3.4,PK,Pakistan,mobile_browser
+Safari,Oct 2024,3.53,PK,Pakistan,mobile_browser
+Safari,Nov 2024,3.5,PK,Pakistan,mobile_browser
+Safari,Dec 2024,3.87,PK,Pakistan,mobile_browser
+Safari,Jan 2025,3.85,PK,Pakistan,mobile_browser
+Opera,Jan 2023,1.84,PK,Pakistan,mobile_browser
+Opera,Feb 2023,1.39,PK,Pakistan,mobile_browser
+Opera,Mar 2023,1.83,PK,Pakistan,mobile_browser
+Opera,Apr 2023,1.83,PK,Pakistan,mobile_browser
+Opera,May 2023,1.81,PK,Pakistan,mobile_browser
+Opera,June 2023,2.03,PK,Pakistan,mobile_browser
+Opera,July 2023,2.0,PK,Pakistan,mobile_browser
+Opera,Aug 2023,1.78,PK,Pakistan,mobile_browser
+Opera,Sept 2023,1.95,PK,Pakistan,mobile_browser
+Opera,Oct 2023,2.18,PK,Pakistan,mobile_browser
+Opera,Nov 2023,2.04,PK,Pakistan,mobile_browser
+Opera,Dec 2023,3.15,PK,Pakistan,mobile_browser
+Opera,Jan 2024,3.22,PK,Pakistan,mobile_browser
+Opera,Feb 2024,3.36,PK,Pakistan,mobile_browser
+Opera,Mar 2024,3.69,PK,Pakistan,mobile_browser
+Opera,Apr 2024,4.02,PK,Pakistan,mobile_browser
+Opera,May 2024,3.07,PK,Pakistan,mobile_browser
+Opera,June 2024,2.83,PK,Pakistan,mobile_browser
+Opera,July 2024,2.85,PK,Pakistan,mobile_browser
+Opera,Aug 2024,3.33,PK,Pakistan,mobile_browser
+Opera,Sept 2024,2.39,PK,Pakistan,mobile_browser
+Opera,Oct 2024,2.25,PK,Pakistan,mobile_browser
+Opera,Nov 2024,2.2,PK,Pakistan,mobile_browser
+Opera,Dec 2024,1.74,PK,Pakistan,mobile_browser
+Opera,Jan 2025,1.96,PK,Pakistan,mobile_browser
+Samsung Internet,Jan 2023,1.57,PK,Pakistan,mobile_browser
+Samsung Internet,Feb 2023,1.54,PK,Pakistan,mobile_browser
+Samsung Internet,Mar 2023,1.86,PK,Pakistan,mobile_browser
+Samsung Internet,Apr 2023,1.87,PK,Pakistan,mobile_browser
+Samsung Internet,May 2023,2.13,PK,Pakistan,mobile_browser
+Samsung Internet,June 2023,1.82,PK,Pakistan,mobile_browser
+Samsung Internet,July 2023,1.66,PK,Pakistan,mobile_browser
+Samsung Internet,Aug 2023,1.58,PK,Pakistan,mobile_browser
+Samsung Internet,Sept 2023,1.6,PK,Pakistan,mobile_browser
+Samsung Internet,Oct 2023,1.64,PK,Pakistan,mobile_browser
+Samsung Internet,Nov 2023,1.6,PK,Pakistan,mobile_browser
+Samsung Internet,Dec 2023,1.34,PK,Pakistan,mobile_browser
+Samsung Internet,Jan 2024,1.32,PK,Pakistan,mobile_browser
+Samsung Internet,Feb 2024,1.35,PK,Pakistan,mobile_browser
+Samsung Internet,Mar 2024,1.49,PK,Pakistan,mobile_browser
+Samsung Internet,Apr 2024,1.28,PK,Pakistan,mobile_browser
+Samsung Internet,May 2024,1.26,PK,Pakistan,mobile_browser
+Samsung Internet,June 2024,1.22,PK,Pakistan,mobile_browser
+Samsung Internet,July 2024,1.34,PK,Pakistan,mobile_browser
+Samsung Internet,Aug 2024,1.32,PK,Pakistan,mobile_browser
+Samsung Internet,Sept 2024,1.28,PK,Pakistan,mobile_browser
+Samsung Internet,Oct 2024,1.22,PK,Pakistan,mobile_browser
+Samsung Internet,Nov 2024,1.19,PK,Pakistan,mobile_browser
+Samsung Internet,Dec 2024,1.23,PK,Pakistan,mobile_browser
+Samsung Internet,Jan 2025,1.17,PK,Pakistan,mobile_browser
+KaiOS,Jan 2023,0.1,PK,Pakistan,mobile_browser
+KaiOS,Feb 2023,0.1,PK,Pakistan,mobile_browser
+KaiOS,Mar 2023,0.11,PK,Pakistan,mobile_browser
+KaiOS,Apr 2023,0.12,PK,Pakistan,mobile_browser
+KaiOS,May 2023,0.21,PK,Pakistan,mobile_browser
+KaiOS,June 2023,0.16,PK,Pakistan,mobile_browser
+KaiOS,July 2023,0.12,PK,Pakistan,mobile_browser
+KaiOS,Aug 2023,0.1,PK,Pakistan,mobile_browser
+KaiOS,Sept 2023,0.1,PK,Pakistan,mobile_browser
+KaiOS,Oct 2023,0.1,PK,Pakistan,mobile_browser
+KaiOS,Nov 2023,0.09,PK,Pakistan,mobile_browser
+KaiOS,Dec 2023,0.16,PK,Pakistan,mobile_browser
+KaiOS,Jan 2024,0.14,PK,Pakistan,mobile_browser
+KaiOS,Feb 2024,0.16,PK,Pakistan,mobile_browser
+KaiOS,Mar 2024,0.13,PK,Pakistan,mobile_browser
+KaiOS,Apr 2024,0.11,PK,Pakistan,mobile_browser
+KaiOS,May 2024,0.1,PK,Pakistan,mobile_browser
+KaiOS,June 2024,0.11,PK,Pakistan,mobile_browser
+KaiOS,July 2024,0.11,PK,Pakistan,mobile_browser
+KaiOS,Aug 2024,0.13,PK,Pakistan,mobile_browser
+KaiOS,Sept 2024,0.14,PK,Pakistan,mobile_browser
+KaiOS,Oct 2024,0.1,PK,Pakistan,mobile_browser
+KaiOS,Nov 2024,0.12,PK,Pakistan,mobile_browser
+KaiOS,Dec 2024,0.12,PK,Pakistan,mobile_browser
+KaiOS,Jan 2025,0.19,PK,Pakistan,mobile_browser
+Android,Jan 2023,0.1,PK,Pakistan,mobile_browser
+Android,Feb 2023,0.09,PK,Pakistan,mobile_browser
+Android,Mar 2023,0.08,PK,Pakistan,mobile_browser
+Android,Apr 2023,0.08,PK,Pakistan,mobile_browser
+Android,May 2023,0.09,PK,Pakistan,mobile_browser
+Android,June 2023,0.09,PK,Pakistan,mobile_browser
+Android,July 2023,0.09,PK,Pakistan,mobile_browser
+Android,Aug 2023,0.1,PK,Pakistan,mobile_browser
+Android,Sept 2023,0.12,PK,Pakistan,mobile_browser
+Android,Oct 2023,0.1,PK,Pakistan,mobile_browser
+Android,Nov 2023,0.09,PK,Pakistan,mobile_browser
+Android,Dec 2023,0.11,PK,Pakistan,mobile_browser
+Android,Jan 2024,0.09,PK,Pakistan,mobile_browser
+Android,Feb 2024,0.07,PK,Pakistan,mobile_browser
+Android,Mar 2024,0.07,PK,Pakistan,mobile_browser
+Android,Apr 2024,0.07,PK,Pakistan,mobile_browser
+Android,May 2024,0.08,PK,Pakistan,mobile_browser
+Android,June 2024,0.13,PK,Pakistan,mobile_browser
+Android,July 2024,0.12,PK,Pakistan,mobile_browser
+Android,Aug 2024,0.11,PK,Pakistan,mobile_browser
+Android,Sept 2024,0.14,PK,Pakistan,mobile_browser
+Android,Oct 2024,0.13,PK,Pakistan,mobile_browser
+Android,Nov 2024,0.12,PK,Pakistan,mobile_browser
+Android,Dec 2024,0.08,PK,Pakistan,mobile_browser
+Android,Jan 2025,0.12,PK,Pakistan,mobile_browser
+Firefox,Jan 2023,0.07,PK,Pakistan,mobile_browser
+Firefox,Feb 2023,0.06,PK,Pakistan,mobile_browser
+Firefox,Mar 2023,0.08,PK,Pakistan,mobile_browser
+Firefox,Apr 2023,0.08,PK,Pakistan,mobile_browser
+Firefox,May 2023,0.08,PK,Pakistan,mobile_browser
+Firefox,June 2023,0.09,PK,Pakistan,mobile_browser
+Firefox,July 2023,0.09,PK,Pakistan,mobile_browser
+Firefox,Aug 2023,0.08,PK,Pakistan,mobile_browser
+Firefox,Sept 2023,0.08,PK,Pakistan,mobile_browser
+Firefox,Oct 2023,0.06,PK,Pakistan,mobile_browser
+Firefox,Nov 2023,0.07,PK,Pakistan,mobile_browser
+Firefox,Dec 2023,0.1,PK,Pakistan,mobile_browser
+Firefox,Jan 2024,0.1,PK,Pakistan,mobile_browser
+Firefox,Feb 2024,0.1,PK,Pakistan,mobile_browser
+Firefox,Mar 2024,0.14,PK,Pakistan,mobile_browser
+Firefox,Apr 2024,0.1,PK,Pakistan,mobile_browser
+Firefox,May 2024,0.08,PK,Pakistan,mobile_browser
+Firefox,June 2024,0.07,PK,Pakistan,mobile_browser
+Firefox,July 2024,0.08,PK,Pakistan,mobile_browser
+Firefox,Aug 2024,0.07,PK,Pakistan,mobile_browser
+Firefox,Sept 2024,0.09,PK,Pakistan,mobile_browser
+Firefox,Oct 2024,0.11,PK,Pakistan,mobile_browser
+Firefox,Nov 2024,0.09,PK,Pakistan,mobile_browser
+Firefox,Dec 2024,0.09,PK,Pakistan,mobile_browser
+Firefox,Jan 2025,0.07,PK,Pakistan,mobile_browser
+Edge,Jan 2023,0.02,PK,Pakistan,mobile_browser
+Edge,Feb 2023,0.02,PK,Pakistan,mobile_browser
+Edge,Mar 2023,0.04,PK,Pakistan,mobile_browser
+Edge,Apr 2023,0.05,PK,Pakistan,mobile_browser
+Edge,May 2023,0.04,PK,Pakistan,mobile_browser
+Edge,June 2023,0.05,PK,Pakistan,mobile_browser
+Edge,July 2023,0.04,PK,Pakistan,mobile_browser
+Edge,Aug 2023,0.03,PK,Pakistan,mobile_browser
+Edge,Sept 2023,0.04,PK,Pakistan,mobile_browser
+Edge,Oct 2023,0.03,PK,Pakistan,mobile_browser
+Edge,Nov 2023,0.04,PK,Pakistan,mobile_browser
+Edge,Dec 2023,0.05,PK,Pakistan,mobile_browser
+Edge,Jan 2024,0.04,PK,Pakistan,mobile_browser
+Edge,Feb 2024,0.06,PK,Pakistan,mobile_browser
+Edge,Mar 2024,0.06,PK,Pakistan,mobile_browser
+Edge,Apr 2024,0.05,PK,Pakistan,mobile_browser
+Edge,May 2024,0.04,PK,Pakistan,mobile_browser
+Edge,June 2024,0.04,PK,Pakistan,mobile_browser
+Edge,July 2024,0.03,PK,Pakistan,mobile_browser
+Edge,Aug 2024,0.04,PK,Pakistan,mobile_browser
+Edge,Sept 2024,0.04,PK,Pakistan,mobile_browser
+Edge,Oct 2024,0.05,PK,Pakistan,mobile_browser
+Edge,Nov 2024,0.04,PK,Pakistan,mobile_browser
+Edge,Dec 2024,0.05,PK,Pakistan,mobile_browser
+Edge,Jan 2025,0.03,PK,Pakistan,mobile_browser
+Other,Jan 2023,0.06,PK,Pakistan,mobile_browser
+Other,Feb 2023,0.06,PK,Pakistan,mobile_browser
+Other,Mar 2023,0.07,PK,Pakistan,mobile_browser
+Other,Apr 2023,0.08,PK,Pakistan,mobile_browser
+Other,May 2023,0.08,PK,Pakistan,mobile_browser
+Other,June 2023,0.06,PK,Pakistan,mobile_browser
+Other,July 2023,0.06,PK,Pakistan,mobile_browser
+Other,Aug 2023,0.05,PK,Pakistan,mobile_browser
+Other,Sept 2023,0.05,PK,Pakistan,mobile_browser
+Other,Oct 2023,0.04,PK,Pakistan,mobile_browser
+Other,Nov 2023,0.06,PK,Pakistan,mobile_browser
+Other,Dec 2023,0.07,PK,Pakistan,mobile_browser
+Other,Jan 2024,0.07,PK,Pakistan,mobile_browser
+Other,Feb 2024,0.12,PK,Pakistan,mobile_browser
+Other,Mar 2024,0.19,PK,Pakistan,mobile_browser
+Other,Apr 2024,0.09,PK,Pakistan,mobile_browser
+Other,May 2024,0.18,PK,Pakistan,mobile_browser
+Other,June 2024,0.06,PK,Pakistan,mobile_browser
+Other,July 2024,0.04,PK,Pakistan,mobile_browser
+Other,Aug 2024,0.04,PK,Pakistan,mobile_browser
+Other,Sept 2024,0.05,PK,Pakistan,mobile_browser
+Other,Oct 2024,0.06,PK,Pakistan,mobile_browser
+Other,Nov 2024,0.06,PK,Pakistan,mobile_browser
+Other,Dec 2024,0.05,PK,Pakistan,mobile_browser
+Other,Jan 2025,0.05,PK,Pakistan,mobile_browser
+Chrome,Jan 2023,89.32,BD,Bangladesh,mobile_browser
+Chrome,Feb 2023,89.45,BD,Bangladesh,mobile_browser
+Chrome,Mar 2023,88.66,BD,Bangladesh,mobile_browser
+Chrome,Apr 2023,87.78,BD,Bangladesh,mobile_browser
+Chrome,May 2023,87.24,BD,Bangladesh,mobile_browser
+Chrome,June 2023,87.83,BD,Bangladesh,mobile_browser
+Chrome,July 2023,87.33,BD,Bangladesh,mobile_browser
+Chrome,Aug 2023,88.01,BD,Bangladesh,mobile_browser
+Chrome,Sept 2023,86.99,BD,Bangladesh,mobile_browser
+Chrome,Oct 2023,87.18,BD,Bangladesh,mobile_browser
+Chrome,Nov 2023,86.19,BD,Bangladesh,mobile_browser
+Chrome,Dec 2023,85.23,BD,Bangladesh,mobile_browser
+Chrome,Jan 2024,83.36,BD,Bangladesh,mobile_browser
+Chrome,Feb 2024,85.12,BD,Bangladesh,mobile_browser
+Chrome,Mar 2024,85.21,BD,Bangladesh,mobile_browser
+Chrome,Apr 2024,86.03,BD,Bangladesh,mobile_browser
+Chrome,May 2024,86.43,BD,Bangladesh,mobile_browser
+Chrome,June 2024,87.03,BD,Bangladesh,mobile_browser
+Chrome,July 2024,86.68,BD,Bangladesh,mobile_browser
+Chrome,Aug 2024,87.5,BD,Bangladesh,mobile_browser
+Chrome,Sept 2024,88.04,BD,Bangladesh,mobile_browser
+Chrome,Oct 2024,89.39,BD,Bangladesh,mobile_browser
+Chrome,Nov 2024,90.8,BD,Bangladesh,mobile_browser
+Chrome,Dec 2024,91.68,BD,Bangladesh,mobile_browser
+Chrome,Jan 2025,89.94,BD,Bangladesh,mobile_browser
+UC Browser,Jan 2023,2.94,BD,Bangladesh,mobile_browser
+UC Browser,Feb 2023,3.03,BD,Bangladesh,mobile_browser
+UC Browser,Mar 2023,3.21,BD,Bangladesh,mobile_browser
+UC Browser,Apr 2023,3.34,BD,Bangladesh,mobile_browser
+UC Browser,May 2023,3.71,BD,Bangladesh,mobile_browser
+UC Browser,June 2023,3.79,BD,Bangladesh,mobile_browser
+UC Browser,July 2023,4.31,BD,Bangladesh,mobile_browser
+UC Browser,Aug 2023,4.14,BD,Bangladesh,mobile_browser
+UC Browser,Sept 2023,4.67,BD,Bangladesh,mobile_browser
+UC Browser,Oct 2023,5.01,BD,Bangladesh,mobile_browser
+UC Browser,Nov 2023,5.02,BD,Bangladesh,mobile_browser
+UC Browser,Dec 2023,5.73,BD,Bangladesh,mobile_browser
+UC Browser,Jan 2024,6.71,BD,Bangladesh,mobile_browser
+UC Browser,Feb 2024,5.03,BD,Bangladesh,mobile_browser
+UC Browser,Mar 2024,4.03,BD,Bangladesh,mobile_browser
+UC Browser,Apr 2024,2.97,BD,Bangladesh,mobile_browser
+UC Browser,May 2024,2.74,BD,Bangladesh,mobile_browser
+UC Browser,June 2024,2.63,BD,Bangladesh,mobile_browser
+UC Browser,July 2024,2.8,BD,Bangladesh,mobile_browser
+UC Browser,Aug 2024,3.17,BD,Bangladesh,mobile_browser
+UC Browser,Sept 2024,3.29,BD,Bangladesh,mobile_browser
+UC Browser,Oct 2024,2.74,BD,Bangladesh,mobile_browser
+UC Browser,Nov 2024,2.71,BD,Bangladesh,mobile_browser
+UC Browser,Dec 2024,2.47,BD,Bangladesh,mobile_browser
+UC Browser,Jan 2025,2.93,BD,Bangladesh,mobile_browser
+Opera,Jan 2023,2.83,BD,Bangladesh,mobile_browser
+Opera,Feb 2023,2.85,BD,Bangladesh,mobile_browser
+Opera,Mar 2023,3.07,BD,Bangladesh,mobile_browser
+Opera,Apr 2023,3.28,BD,Bangladesh,mobile_browser
+Opera,May 2023,3.28,BD,Bangladesh,mobile_browser
+Opera,June 2023,3.36,BD,Bangladesh,mobile_browser
+Opera,July 2023,3.37,BD,Bangladesh,mobile_browser
+Opera,Aug 2023,3.06,BD,Bangladesh,mobile_browser
+Opera,Sept 2023,3.23,BD,Bangladesh,mobile_browser
+Opera,Oct 2023,3.0,BD,Bangladesh,mobile_browser
+Opera,Nov 2023,3.14,BD,Bangladesh,mobile_browser
+Opera,Dec 2023,3.56,BD,Bangladesh,mobile_browser
+Opera,Jan 2024,4.56,BD,Bangladesh,mobile_browser
+Opera,Feb 2024,4.19,BD,Bangladesh,mobile_browser
+Opera,Mar 2024,4.36,BD,Bangladesh,mobile_browser
+Opera,Apr 2024,4.69,BD,Bangladesh,mobile_browser
+Opera,May 2024,4.43,BD,Bangladesh,mobile_browser
+Opera,June 2024,4.46,BD,Bangladesh,mobile_browser
+Opera,July 2024,4.86,BD,Bangladesh,mobile_browser
+Opera,Aug 2024,4.49,BD,Bangladesh,mobile_browser
+Opera,Sept 2024,3.3,BD,Bangladesh,mobile_browser
+Opera,Oct 2024,2.9,BD,Bangladesh,mobile_browser
+Opera,Nov 2024,2.41,BD,Bangladesh,mobile_browser
+Opera,Dec 2024,2.03,BD,Bangladesh,mobile_browser
+Opera,Jan 2025,2.66,BD,Bangladesh,mobile_browser
+Safari,Jan 2023,2.68,BD,Bangladesh,mobile_browser
+Safari,Feb 2023,2.61,BD,Bangladesh,mobile_browser
+Safari,Mar 2023,2.87,BD,Bangladesh,mobile_browser
+Safari,Apr 2023,3.08,BD,Bangladesh,mobile_browser
+Safari,May 2023,3.06,BD,Bangladesh,mobile_browser
+Safari,June 2023,2.75,BD,Bangladesh,mobile_browser
+Safari,July 2023,2.93,BD,Bangladesh,mobile_browser
+Safari,Aug 2023,2.9,BD,Bangladesh,mobile_browser
+Safari,Sept 2023,3.35,BD,Bangladesh,mobile_browser
+Safari,Oct 2023,3.08,BD,Bangladesh,mobile_browser
+Safari,Nov 2023,3.93,BD,Bangladesh,mobile_browser
+Safari,Dec 2023,3.72,BD,Bangladesh,mobile_browser
+Safari,Jan 2024,3.49,BD,Bangladesh,mobile_browser
+Safari,Feb 2024,3.58,BD,Bangladesh,mobile_browser
+Safari,Mar 2024,4.27,BD,Bangladesh,mobile_browser
+Safari,Apr 2024,3.77,BD,Bangladesh,mobile_browser
+Safari,May 2024,4.07,BD,Bangladesh,mobile_browser
+Safari,June 2024,3.72,BD,Bangladesh,mobile_browser
+Safari,July 2024,3.73,BD,Bangladesh,mobile_browser
+Safari,Aug 2024,3.2,BD,Bangladesh,mobile_browser
+Safari,Sept 2024,3.72,BD,Bangladesh,mobile_browser
+Safari,Oct 2024,3.47,BD,Bangladesh,mobile_browser
+Safari,Nov 2024,2.65,BD,Bangladesh,mobile_browser
+Safari,Dec 2024,2.41,BD,Bangladesh,mobile_browser
+Safari,Jan 2025,2.93,BD,Bangladesh,mobile_browser
+Samsung Internet,Jan 2023,1.69,BD,Bangladesh,mobile_browser
+Samsung Internet,Feb 2023,1.54,BD,Bangladesh,mobile_browser
+Samsung Internet,Mar 2023,1.72,BD,Bangladesh,mobile_browser
+Samsung Internet,Apr 2023,1.8,BD,Bangladesh,mobile_browser
+Samsung Internet,May 2023,1.89,BD,Bangladesh,mobile_browser
+Samsung Internet,June 2023,1.69,BD,Bangladesh,mobile_browser
+Samsung Internet,July 2023,1.51,BD,Bangladesh,mobile_browser
+Samsung Internet,Aug 2023,1.44,BD,Bangladesh,mobile_browser
+Samsung Internet,Sept 2023,1.34,BD,Bangladesh,mobile_browser
+Samsung Internet,Oct 2023,1.35,BD,Bangladesh,mobile_browser
+Samsung Internet,Nov 2023,1.35,BD,Bangladesh,mobile_browser
+Samsung Internet,Dec 2023,1.38,BD,Bangladesh,mobile_browser
+Samsung Internet,Jan 2024,1.46,BD,Bangladesh,mobile_browser
+Samsung Internet,Feb 2024,1.55,BD,Bangladesh,mobile_browser
+Samsung Internet,Mar 2024,1.6,BD,Bangladesh,mobile_browser
+Samsung Internet,Apr 2024,1.57,BD,Bangladesh,mobile_browser
+Samsung Internet,May 2024,1.55,BD,Bangladesh,mobile_browser
+Samsung Internet,June 2024,1.16,BD,Bangladesh,mobile_browser
+Samsung Internet,July 2024,1.11,BD,Bangladesh,mobile_browser
+Samsung Internet,Aug 2024,1.16,BD,Bangladesh,mobile_browser
+Samsung Internet,Sept 2024,1.18,BD,Bangladesh,mobile_browser
+Samsung Internet,Oct 2024,1.03,BD,Bangladesh,mobile_browser
+Samsung Internet,Nov 2024,0.98,BD,Bangladesh,mobile_browser
+Samsung Internet,Dec 2024,0.96,BD,Bangladesh,mobile_browser
+Samsung Internet,Jan 2025,1.08,BD,Bangladesh,mobile_browser
+Firefox,Jan 2023,0.18,BD,Bangladesh,mobile_browser
+Firefox,Feb 2023,0.15,BD,Bangladesh,mobile_browser
+Firefox,Mar 2023,0.17,BD,Bangladesh,mobile_browser
+Firefox,Apr 2023,0.16,BD,Bangladesh,mobile_browser
+Firefox,May 2023,0.18,BD,Bangladesh,mobile_browser
+Firefox,June 2023,0.2,BD,Bangladesh,mobile_browser
+Firefox,July 2023,0.16,BD,Bangladesh,mobile_browser
+Firefox,Aug 2023,0.14,BD,Bangladesh,mobile_browser
+Firefox,Sept 2023,0.13,BD,Bangladesh,mobile_browser
+Firefox,Oct 2023,0.13,BD,Bangladesh,mobile_browser
+Firefox,Nov 2023,0.14,BD,Bangladesh,mobile_browser
+Firefox,Dec 2023,0.14,BD,Bangladesh,mobile_browser
+Firefox,Jan 2024,0.13,BD,Bangladesh,mobile_browser
+Firefox,Feb 2024,0.15,BD,Bangladesh,mobile_browser
+Firefox,Mar 2024,0.16,BD,Bangladesh,mobile_browser
+Firefox,Apr 2024,0.13,BD,Bangladesh,mobile_browser
+Firefox,May 2024,0.12,BD,Bangladesh,mobile_browser
+Firefox,June 2024,0.14,BD,Bangladesh,mobile_browser
+Firefox,July 2024,0.19,BD,Bangladesh,mobile_browser
+Firefox,Aug 2024,0.2,BD,Bangladesh,mobile_browser
+Firefox,Sept 2024,0.19,BD,Bangladesh,mobile_browser
+Firefox,Oct 2024,0.19,BD,Bangladesh,mobile_browser
+Firefox,Nov 2024,0.18,BD,Bangladesh,mobile_browser
+Firefox,Dec 2024,0.19,BD,Bangladesh,mobile_browser
+Firefox,Jan 2025,0.2,BD,Bangladesh,mobile_browser
+Android,Jan 2023,0.17,BD,Bangladesh,mobile_browser
+Android,Feb 2023,0.15,BD,Bangladesh,mobile_browser
+Android,Mar 2023,0.12,BD,Bangladesh,mobile_browser
+Android,Apr 2023,0.12,BD,Bangladesh,mobile_browser
+Android,May 2023,0.11,BD,Bangladesh,mobile_browser
+Android,June 2023,0.1,BD,Bangladesh,mobile_browser
+Android,July 2023,0.11,BD,Bangladesh,mobile_browser
+Android,Aug 2023,0.12,BD,Bangladesh,mobile_browser
+Android,Sept 2023,0.13,BD,Bangladesh,mobile_browser
+Android,Oct 2023,0.11,BD,Bangladesh,mobile_browser
+Android,Nov 2023,0.11,BD,Bangladesh,mobile_browser
+Android,Dec 2023,0.1,BD,Bangladesh,mobile_browser
+Android,Jan 2024,0.14,BD,Bangladesh,mobile_browser
+Android,Feb 2024,0.17,BD,Bangladesh,mobile_browser
+Android,Mar 2024,0.18,BD,Bangladesh,mobile_browser
+Android,Apr 2024,0.22,BD,Bangladesh,mobile_browser
+Android,May 2024,0.19,BD,Bangladesh,mobile_browser
+Android,June 2024,0.19,BD,Bangladesh,mobile_browser
+Android,July 2024,0.13,BD,Bangladesh,mobile_browser
+Android,Aug 2024,0.08,BD,Bangladesh,mobile_browser
+Android,Sept 2024,0.1,BD,Bangladesh,mobile_browser
+Android,Oct 2024,0.09,BD,Bangladesh,mobile_browser
+Android,Nov 2024,0.1,BD,Bangladesh,mobile_browser
+Android,Dec 2024,0.08,BD,Bangladesh,mobile_browser
+Android,Jan 2025,0.08,BD,Bangladesh,mobile_browser
+Instabridge,Jan 2023,0.03,BD,Bangladesh,mobile_browser
+Instabridge,Feb 2023,0.07,BD,Bangladesh,mobile_browser
+Instabridge,Mar 2023,0.03,BD,Bangladesh,mobile_browser
+Instabridge,Apr 2023,0.26,BD,Bangladesh,mobile_browser
+Instabridge,May 2023,0.36,BD,Bangladesh,mobile_browser
+Instabridge,June 2023,0.15,BD,Bangladesh,mobile_browser
+Instabridge,July 2023,0.14,BD,Bangladesh,mobile_browser
+Instabridge,Aug 2023,0.08,BD,Bangladesh,mobile_browser
+Instabridge,Sept 2023,0.02,BD,Bangladesh,mobile_browser
+Instabridge,Oct 2023,0.02,BD,Bangladesh,mobile_browser
+Instabridge,Nov 2023,0.01,BD,Bangladesh,mobile_browser
+Instabridge,Dec 2023,0.01,BD,Bangladesh,mobile_browser
+Instabridge,Jan 2024,0.01,BD,Bangladesh,mobile_browser
+Instabridge,Feb 2024,0.05,BD,Bangladesh,mobile_browser
+Instabridge,Mar 2024,0.04,BD,Bangladesh,mobile_browser
+Instabridge,Apr 2024,0.44,BD,Bangladesh,mobile_browser
+Instabridge,May 2024,0.25,BD,Bangladesh,mobile_browser
+Instabridge,June 2024,0.52,BD,Bangladesh,mobile_browser
+Instabridge,July 2024,0.34,BD,Bangladesh,mobile_browser
+Instabridge,Aug 2024,0.01,BD,Bangladesh,mobile_browser
+Instabridge,Sept 2024,0.01,BD,Bangladesh,mobile_browser
+Instabridge,Oct 2024,0.01,BD,Bangladesh,mobile_browser
+Instabridge,Nov 2024,0.01,BD,Bangladesh,mobile_browser
+Instabridge,Dec 2024,0.01,BD,Bangladesh,mobile_browser
+Instabridge,Jan 2025,0.01,BD,Bangladesh,mobile_browser
+Edge,Jan 2023,0.04,BD,Bangladesh,mobile_browser
+Edge,Feb 2023,0.05,BD,Bangladesh,mobile_browser
+Edge,Mar 2023,0.05,BD,Bangladesh,mobile_browser
+Edge,Apr 2023,0.08,BD,Bangladesh,mobile_browser
+Edge,May 2023,0.06,BD,Bangladesh,mobile_browser
+Edge,June 2023,0.05,BD,Bangladesh,mobile_browser
+Edge,July 2023,0.05,BD,Bangladesh,mobile_browser
+Edge,Aug 2023,0.05,BD,Bangladesh,mobile_browser
+Edge,Sept 2023,0.05,BD,Bangladesh,mobile_browser
+Edge,Oct 2023,0.05,BD,Bangladesh,mobile_browser
+Edge,Nov 2023,0.05,BD,Bangladesh,mobile_browser
+Edge,Dec 2023,0.05,BD,Bangladesh,mobile_browser
+Edge,Jan 2024,0.06,BD,Bangladesh,mobile_browser
+Edge,Feb 2024,0.07,BD,Bangladesh,mobile_browser
+Edge,Mar 2024,0.07,BD,Bangladesh,mobile_browser
+Edge,Apr 2024,0.06,BD,Bangladesh,mobile_browser
+Edge,May 2024,0.06,BD,Bangladesh,mobile_browser
+Edge,June 2024,0.06,BD,Bangladesh,mobile_browser
+Edge,July 2024,0.06,BD,Bangladesh,mobile_browser
+Edge,Aug 2024,0.08,BD,Bangladesh,mobile_browser
+Edge,Sept 2024,0.06,BD,Bangladesh,mobile_browser
+Edge,Oct 2024,0.06,BD,Bangladesh,mobile_browser
+Edge,Nov 2024,0.07,BD,Bangladesh,mobile_browser
+Edge,Dec 2024,0.07,BD,Bangladesh,mobile_browser
+Edge,Jan 2025,0.07,BD,Bangladesh,mobile_browser
+Other,Jan 2023,0.11,BD,Bangladesh,mobile_browser
+Other,Feb 2023,0.1,BD,Bangladesh,mobile_browser
+Other,Mar 2023,0.1,BD,Bangladesh,mobile_browser
+Other,Apr 2023,0.1,BD,Bangladesh,mobile_browser
+Other,May 2023,0.1,BD,Bangladesh,mobile_browser
+Other,June 2023,0.08,BD,Bangladesh,mobile_browser
+Other,July 2023,0.07,BD,Bangladesh,mobile_browser
+Other,Aug 2023,0.07,BD,Bangladesh,mobile_browser
+Other,Sept 2023,0.09,BD,Bangladesh,mobile_browser
+Other,Oct 2023,0.07,BD,Bangladesh,mobile_browser
+Other,Nov 2023,0.07,BD,Bangladesh,mobile_browser
+Other,Dec 2023,0.08,BD,Bangladesh,mobile_browser
+Other,Jan 2024,0.08,BD,Bangladesh,mobile_browser
+Other,Feb 2024,0.08,BD,Bangladesh,mobile_browser
+Other,Mar 2024,0.09,BD,Bangladesh,mobile_browser
+Other,Apr 2024,0.12,BD,Bangladesh,mobile_browser
+Other,May 2024,0.17,BD,Bangladesh,mobile_browser
+Other,June 2024,0.08,BD,Bangladesh,mobile_browser
+Other,July 2024,0.1,BD,Bangladesh,mobile_browser
+Other,Aug 2024,0.1,BD,Bangladesh,mobile_browser
+Other,Sept 2024,0.1,BD,Bangladesh,mobile_browser
+Other,Oct 2024,0.12,BD,Bangladesh,mobile_browser
+Other,Nov 2024,0.08,BD,Bangladesh,mobile_browser
+Other,Dec 2024,0.1,BD,Bangladesh,mobile_browser
+Other,Jan 2025,0.1,BD,Bangladesh,mobile_browser
+Chrome,Jan 2023,48.36,NZ,New Zealand,mobile_browser
+Chrome,Feb 2023,47.74,NZ,New Zealand,mobile_browser
+Chrome,Mar 2023,47.14,NZ,New Zealand,mobile_browser
+Chrome,Apr 2023,48.59,NZ,New Zealand,mobile_browser
+Chrome,May 2023,49.56,NZ,New Zealand,mobile_browser
+Chrome,June 2023,57.44,NZ,New Zealand,mobile_browser
+Chrome,July 2023,58.55,NZ,New Zealand,mobile_browser
+Chrome,Aug 2023,56.13,NZ,New Zealand,mobile_browser
+Chrome,Sept 2023,55.42,NZ,New Zealand,mobile_browser
+Chrome,Oct 2023,54.59,NZ,New Zealand,mobile_browser
+Chrome,Nov 2023,52.69,NZ,New Zealand,mobile_browser
+Chrome,Dec 2023,52.67,NZ,New Zealand,mobile_browser
+Chrome,Jan 2024,51.93,NZ,New Zealand,mobile_browser
+Chrome,Feb 2024,56.0,NZ,New Zealand,mobile_browser
+Chrome,Mar 2024,61.29,NZ,New Zealand,mobile_browser
+Chrome,Apr 2024,62.28,NZ,New Zealand,mobile_browser
+Chrome,May 2024,69.8,NZ,New Zealand,mobile_browser
+Chrome,June 2024,74.07,NZ,New Zealand,mobile_browser
+Chrome,July 2024,76.34,NZ,New Zealand,mobile_browser
+Chrome,Aug 2024,71.03,NZ,New Zealand,mobile_browser
+Chrome,Sept 2024,69.62,NZ,New Zealand,mobile_browser
+Chrome,Oct 2024,69.81,NZ,New Zealand,mobile_browser
+Chrome,Nov 2024,70.29,NZ,New Zealand,mobile_browser
+Chrome,Dec 2024,67.94,NZ,New Zealand,mobile_browser
+Chrome,Jan 2025,69.11,NZ,New Zealand,mobile_browser
+Safari,Jan 2023,41.6,NZ,New Zealand,mobile_browser
+Safari,Feb 2023,42.47,NZ,New Zealand,mobile_browser
+Safari,Mar 2023,42.84,NZ,New Zealand,mobile_browser
+Safari,Apr 2023,41.87,NZ,New Zealand,mobile_browser
+Safari,May 2023,40.9,NZ,New Zealand,mobile_browser
+Safari,June 2023,34.34,NZ,New Zealand,mobile_browser
+Safari,July 2023,33.44,NZ,New Zealand,mobile_browser
+Safari,Aug 2023,35.19,NZ,New Zealand,mobile_browser
+Safari,Sept 2023,35.71,NZ,New Zealand,mobile_browser
+Safari,Oct 2023,36.74,NZ,New Zealand,mobile_browser
+Safari,Nov 2023,38.28,NZ,New Zealand,mobile_browser
+Safari,Dec 2023,37.85,NZ,New Zealand,mobile_browser
+Safari,Jan 2024,38.63,NZ,New Zealand,mobile_browser
+Safari,Feb 2024,35.04,NZ,New Zealand,mobile_browser
+Safari,Mar 2024,30.6,NZ,New Zealand,mobile_browser
+Safari,Apr 2024,29.76,NZ,New Zealand,mobile_browser
+Safari,May 2024,23.71,NZ,New Zealand,mobile_browser
+Safari,June 2024,20.33,NZ,New Zealand,mobile_browser
+Safari,July 2024,18.32,NZ,New Zealand,mobile_browser
+Safari,Aug 2024,22.5,NZ,New Zealand,mobile_browser
+Safari,Sept 2024,24.04,NZ,New Zealand,mobile_browser
+Safari,Oct 2024,23.86,NZ,New Zealand,mobile_browser
+Safari,Nov 2024,23.39,NZ,New Zealand,mobile_browser
+Safari,Dec 2024,24.87,NZ,New Zealand,mobile_browser
+Safari,Jan 2025,24.15,NZ,New Zealand,mobile_browser
+Samsung Internet,Jan 2023,7.91,NZ,New Zealand,mobile_browser
+Samsung Internet,Feb 2023,7.67,NZ,New Zealand,mobile_browser
+Samsung Internet,Mar 2023,7.89,NZ,New Zealand,mobile_browser
+Samsung Internet,Apr 2023,7.4,NZ,New Zealand,mobile_browser
+Samsung Internet,May 2023,7.24,NZ,New Zealand,mobile_browser
+Samsung Internet,June 2023,6.18,NZ,New Zealand,mobile_browser
+Samsung Internet,July 2023,6.01,NZ,New Zealand,mobile_browser
+Samsung Internet,Aug 2023,6.68,NZ,New Zealand,mobile_browser
+Samsung Internet,Sept 2023,6.43,NZ,New Zealand,mobile_browser
+Samsung Internet,Oct 2023,6.48,NZ,New Zealand,mobile_browser
+Samsung Internet,Nov 2023,6.65,NZ,New Zealand,mobile_browser
+Samsung Internet,Dec 2023,6.94,NZ,New Zealand,mobile_browser
+Samsung Internet,Jan 2024,7.03,NZ,New Zealand,mobile_browser
+Samsung Internet,Feb 2024,6.73,NZ,New Zealand,mobile_browser
+Samsung Internet,Mar 2024,6.07,NZ,New Zealand,mobile_browser
+Samsung Internet,Apr 2024,5.87,NZ,New Zealand,mobile_browser
+Samsung Internet,May 2024,4.77,NZ,New Zealand,mobile_browser
+Samsung Internet,June 2024,3.99,NZ,New Zealand,mobile_browser
+Samsung Internet,July 2024,3.84,NZ,New Zealand,mobile_browser
+Samsung Internet,Aug 2024,4.72,NZ,New Zealand,mobile_browser
+Samsung Internet,Sept 2024,4.54,NZ,New Zealand,mobile_browser
+Samsung Internet,Oct 2024,4.62,NZ,New Zealand,mobile_browser
+Samsung Internet,Nov 2024,4.58,NZ,New Zealand,mobile_browser
+Samsung Internet,Dec 2024,5.02,NZ,New Zealand,mobile_browser
+Samsung Internet,Jan 2025,4.85,NZ,New Zealand,mobile_browser
+Firefox,Jan 2023,1.08,NZ,New Zealand,mobile_browser
+Firefox,Feb 2023,1.06,NZ,New Zealand,mobile_browser
+Firefox,Mar 2023,1.02,NZ,New Zealand,mobile_browser
+Firefox,Apr 2023,0.95,NZ,New Zealand,mobile_browser
+Firefox,May 2023,1.06,NZ,New Zealand,mobile_browser
+Firefox,June 2023,0.9,NZ,New Zealand,mobile_browser
+Firefox,July 2023,0.83,NZ,New Zealand,mobile_browser
+Firefox,Aug 2023,0.79,NZ,New Zealand,mobile_browser
+Firefox,Sept 2023,0.87,NZ,New Zealand,mobile_browser
+Firefox,Oct 2023,0.92,NZ,New Zealand,mobile_browser
+Firefox,Nov 2023,1.05,NZ,New Zealand,mobile_browser
+Firefox,Dec 2023,1.06,NZ,New Zealand,mobile_browser
+Firefox,Jan 2024,1.01,NZ,New Zealand,mobile_browser
+Firefox,Feb 2024,0.92,NZ,New Zealand,mobile_browser
+Firefox,Mar 2024,0.86,NZ,New Zealand,mobile_browser
+Firefox,Apr 2024,0.86,NZ,New Zealand,mobile_browser
+Firefox,May 2024,0.73,NZ,New Zealand,mobile_browser
+Firefox,June 2024,0.81,NZ,New Zealand,mobile_browser
+Firefox,July 2024,0.77,NZ,New Zealand,mobile_browser
+Firefox,Aug 2024,0.85,NZ,New Zealand,mobile_browser
+Firefox,Sept 2024,0.83,NZ,New Zealand,mobile_browser
+Firefox,Oct 2024,0.82,NZ,New Zealand,mobile_browser
+Firefox,Nov 2024,0.82,NZ,New Zealand,mobile_browser
+Firefox,Dec 2024,1.06,NZ,New Zealand,mobile_browser
+Firefox,Jan 2025,0.92,NZ,New Zealand,mobile_browser
+Opera,Jan 2023,0.41,NZ,New Zealand,mobile_browser
+Opera,Feb 2023,0.44,NZ,New Zealand,mobile_browser
+Opera,Mar 2023,0.43,NZ,New Zealand,mobile_browser
+Opera,Apr 2023,0.51,NZ,New Zealand,mobile_browser
+Opera,May 2023,0.51,NZ,New Zealand,mobile_browser
+Opera,June 2023,0.42,NZ,New Zealand,mobile_browser
+Opera,July 2023,0.46,NZ,New Zealand,mobile_browser
+Opera,Aug 2023,0.5,NZ,New Zealand,mobile_browser
+Opera,Sept 2023,0.54,NZ,New Zealand,mobile_browser
+Opera,Oct 2023,0.55,NZ,New Zealand,mobile_browser
+Opera,Nov 2023,0.53,NZ,New Zealand,mobile_browser
+Opera,Dec 2023,0.49,NZ,New Zealand,mobile_browser
+Opera,Jan 2024,0.46,NZ,New Zealand,mobile_browser
+Opera,Feb 2024,0.42,NZ,New Zealand,mobile_browser
+Opera,Mar 2024,0.34,NZ,New Zealand,mobile_browser
+Opera,Apr 2024,0.32,NZ,New Zealand,mobile_browser
+Opera,May 2024,0.31,NZ,New Zealand,mobile_browser
+Opera,June 2024,0.26,NZ,New Zealand,mobile_browser
+Opera,July 2024,0.24,NZ,New Zealand,mobile_browser
+Opera,Aug 2024,0.27,NZ,New Zealand,mobile_browser
+Opera,Sept 2024,0.3,NZ,New Zealand,mobile_browser
+Opera,Oct 2024,0.26,NZ,New Zealand,mobile_browser
+Opera,Nov 2024,0.27,NZ,New Zealand,mobile_browser
+Opera,Dec 2024,0.28,NZ,New Zealand,mobile_browser
+Opera,Jan 2025,0.29,NZ,New Zealand,mobile_browser
+Edge,Jan 2023,0.35,NZ,New Zealand,mobile_browser
+Edge,Feb 2023,0.35,NZ,New Zealand,mobile_browser
+Edge,Mar 2023,0.4,NZ,New Zealand,mobile_browser
+Edge,Apr 2023,0.36,NZ,New Zealand,mobile_browser
+Edge,May 2023,0.37,NZ,New Zealand,mobile_browser
+Edge,June 2023,0.35,NZ,New Zealand,mobile_browser
+Edge,July 2023,0.33,NZ,New Zealand,mobile_browser
+Edge,Aug 2023,0.36,NZ,New Zealand,mobile_browser
+Edge,Sept 2023,0.37,NZ,New Zealand,mobile_browser
+Edge,Oct 2023,0.38,NZ,New Zealand,mobile_browser
+Edge,Nov 2023,0.43,NZ,New Zealand,mobile_browser
+Edge,Dec 2023,0.51,NZ,New Zealand,mobile_browser
+Edge,Jan 2024,0.51,NZ,New Zealand,mobile_browser
+Edge,Feb 2024,0.46,NZ,New Zealand,mobile_browser
+Edge,Mar 2024,0.42,NZ,New Zealand,mobile_browser
+Edge,Apr 2024,0.42,NZ,New Zealand,mobile_browser
+Edge,May 2024,0.33,NZ,New Zealand,mobile_browser
+Edge,June 2024,0.28,NZ,New Zealand,mobile_browser
+Edge,July 2024,0.26,NZ,New Zealand,mobile_browser
+Edge,Aug 2024,0.34,NZ,New Zealand,mobile_browser
+Edge,Sept 2024,0.39,NZ,New Zealand,mobile_browser
+Edge,Oct 2024,0.37,NZ,New Zealand,mobile_browser
+Edge,Nov 2024,0.43,NZ,New Zealand,mobile_browser
+Edge,Dec 2024,0.52,NZ,New Zealand,mobile_browser
+Edge,Jan 2025,0.42,NZ,New Zealand,mobile_browser
+UC Browser,Jan 2023,0.1,NZ,New Zealand,mobile_browser
+UC Browser,Feb 2023,0.1,NZ,New Zealand,mobile_browser
+UC Browser,Mar 2023,0.1,NZ,New Zealand,mobile_browser
+UC Browser,Apr 2023,0.11,NZ,New Zealand,mobile_browser
+UC Browser,May 2023,0.15,NZ,New Zealand,mobile_browser
+UC Browser,June 2023,0.14,NZ,New Zealand,mobile_browser
+UC Browser,July 2023,0.17,NZ,New Zealand,mobile_browser
+UC Browser,Aug 2023,0.14,NZ,New Zealand,mobile_browser
+UC Browser,Sept 2023,0.15,NZ,New Zealand,mobile_browser
+UC Browser,Oct 2023,0.11,NZ,New Zealand,mobile_browser
+UC Browser,Nov 2023,0.11,NZ,New Zealand,mobile_browser
+UC Browser,Dec 2023,0.12,NZ,New Zealand,mobile_browser
+UC Browser,Jan 2024,0.14,NZ,New Zealand,mobile_browser
+UC Browser,Feb 2024,0.11,NZ,New Zealand,mobile_browser
+UC Browser,Mar 2024,0.13,NZ,New Zealand,mobile_browser
+UC Browser,Apr 2024,0.11,NZ,New Zealand,mobile_browser
+UC Browser,May 2024,0.09,NZ,New Zealand,mobile_browser
+UC Browser,June 2024,0.08,NZ,New Zealand,mobile_browser
+UC Browser,July 2024,0.08,NZ,New Zealand,mobile_browser
+UC Browser,Aug 2024,0.13,NZ,New Zealand,mobile_browser
+UC Browser,Sept 2024,0.12,NZ,New Zealand,mobile_browser
+UC Browser,Oct 2024,0.11,NZ,New Zealand,mobile_browser
+UC Browser,Nov 2024,0.08,NZ,New Zealand,mobile_browser
+UC Browser,Dec 2024,0.09,NZ,New Zealand,mobile_browser
+UC Browser,Jan 2025,0.1,NZ,New Zealand,mobile_browser
+Android,Jan 2023,0.06,NZ,New Zealand,mobile_browser
+Android,Feb 2023,0.05,NZ,New Zealand,mobile_browser
+Android,Mar 2023,0.06,NZ,New Zealand,mobile_browser
+Android,Apr 2023,0.06,NZ,New Zealand,mobile_browser
+Android,May 2023,0.07,NZ,New Zealand,mobile_browser
+Android,June 2023,0.07,NZ,New Zealand,mobile_browser
+Android,July 2023,0.07,NZ,New Zealand,mobile_browser
+Android,Aug 2023,0.07,NZ,New Zealand,mobile_browser
+Android,Sept 2023,0.06,NZ,New Zealand,mobile_browser
+Android,Oct 2023,0.07,NZ,New Zealand,mobile_browser
+Android,Nov 2023,0.08,NZ,New Zealand,mobile_browser
+Android,Dec 2023,0.08,NZ,New Zealand,mobile_browser
+Android,Jan 2024,0.09,NZ,New Zealand,mobile_browser
+Android,Feb 2024,0.07,NZ,New Zealand,mobile_browser
+Android,Mar 2024,0.06,NZ,New Zealand,mobile_browser
+Android,Apr 2024,0.07,NZ,New Zealand,mobile_browser
+Android,May 2024,0.07,NZ,New Zealand,mobile_browser
+Android,June 2024,0.05,NZ,New Zealand,mobile_browser
+Android,July 2024,0.04,NZ,New Zealand,mobile_browser
+Android,Aug 2024,0.04,NZ,New Zealand,mobile_browser
+Android,Sept 2024,0.04,NZ,New Zealand,mobile_browser
+Android,Oct 2024,0.03,NZ,New Zealand,mobile_browser
+Android,Nov 2024,0.03,NZ,New Zealand,mobile_browser
+Android,Dec 2024,0.04,NZ,New Zealand,mobile_browser
+Android,Jan 2025,0.04,NZ,New Zealand,mobile_browser
+Yandex Browser,Jan 2023,0.02,NZ,New Zealand,mobile_browser
+Yandex Browser,Feb 2023,0.03,NZ,New Zealand,mobile_browser
+Yandex Browser,Mar 2023,0.03,NZ,New Zealand,mobile_browser
+Yandex Browser,Apr 2023,0.04,NZ,New Zealand,mobile_browser
+Yandex Browser,May 2023,0.04,NZ,New Zealand,mobile_browser
+Yandex Browser,June 2023,0.04,NZ,New Zealand,mobile_browser
+Yandex Browser,July 2023,0.04,NZ,New Zealand,mobile_browser
+Yandex Browser,Aug 2023,0.04,NZ,New Zealand,mobile_browser
+Yandex Browser,Sept 2023,0.04,NZ,New Zealand,mobile_browser
+Yandex Browser,Oct 2023,0.05,NZ,New Zealand,mobile_browser
+Yandex Browser,Nov 2023,0.05,NZ,New Zealand,mobile_browser
+Yandex Browser,Dec 2023,0.04,NZ,New Zealand,mobile_browser
+Yandex Browser,Jan 2024,0.03,NZ,New Zealand,mobile_browser
+Yandex Browser,Feb 2024,0.03,NZ,New Zealand,mobile_browser
+Yandex Browser,Mar 2024,0.04,NZ,New Zealand,mobile_browser
+Yandex Browser,Apr 2024,0.05,NZ,New Zealand,mobile_browser
+Yandex Browser,May 2024,0.03,NZ,New Zealand,mobile_browser
+Yandex Browser,June 2024,0.02,NZ,New Zealand,mobile_browser
+Yandex Browser,July 2024,0.02,NZ,New Zealand,mobile_browser
+Yandex Browser,Aug 2024,0.02,NZ,New Zealand,mobile_browser
+Yandex Browser,Sept 2024,0.04,NZ,New Zealand,mobile_browser
+Yandex Browser,Oct 2024,0.02,NZ,New Zealand,mobile_browser
+Yandex Browser,Nov 2024,0.02,NZ,New Zealand,mobile_browser
+Yandex Browser,Dec 2024,0.04,NZ,New Zealand,mobile_browser
+Yandex Browser,Jan 2025,0.02,NZ,New Zealand,mobile_browser
+Other,Jan 2023,0.11,NZ,New Zealand,mobile_browser
+Other,Feb 2023,0.09,NZ,New Zealand,mobile_browser
+Other,Mar 2023,0.1,NZ,New Zealand,mobile_browser
+Other,Apr 2023,0.1,NZ,New Zealand,mobile_browser
+Other,May 2023,0.1,NZ,New Zealand,mobile_browser
+Other,June 2023,0.11,NZ,New Zealand,mobile_browser
+Other,July 2023,0.1,NZ,New Zealand,mobile_browser
+Other,Aug 2023,0.1,NZ,New Zealand,mobile_browser
+Other,Sept 2023,0.4,NZ,New Zealand,mobile_browser
+Other,Oct 2023,0.12,NZ,New Zealand,mobile_browser
+Other,Nov 2023,0.15,NZ,New Zealand,mobile_browser
+Other,Dec 2023,0.24,NZ,New Zealand,mobile_browser
+Other,Jan 2024,0.17,NZ,New Zealand,mobile_browser
+Other,Feb 2024,0.22,NZ,New Zealand,mobile_browser
+Other,Mar 2024,0.2,NZ,New Zealand,mobile_browser
+Other,Apr 2024,0.27,NZ,New Zealand,mobile_browser
+Other,May 2024,0.16,NZ,New Zealand,mobile_browser
+Other,June 2024,0.11,NZ,New Zealand,mobile_browser
+Other,July 2024,0.09,NZ,New Zealand,mobile_browser
+Other,Aug 2024,0.1,NZ,New Zealand,mobile_browser
+Other,Sept 2024,0.09,NZ,New Zealand,mobile_browser
+Other,Oct 2024,0.11,NZ,New Zealand,mobile_browser
+Other,Nov 2024,0.1,NZ,New Zealand,mobile_browser
+Other,Dec 2024,0.14,NZ,New Zealand,mobile_browser
+Other,Jan 2025,0.09,NZ,New Zealand,mobile_browser

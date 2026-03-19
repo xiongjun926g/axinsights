@@ -1,0 +1,851 @@
+series,date,value_pct,country,country_name,stat_type
+Unknown,Jan 2023,99.93,IN,India,device
+Unknown,Feb 2023,99.94,IN,India,device
+Unknown,Mar 2023,99.95,IN,India,device
+Unknown,Apr 2023,99.95,IN,India,device
+Unknown,May 2023,99.96,IN,India,device
+Unknown,June 2023,99.94,IN,India,device
+Unknown,July 2023,99.92,IN,India,device
+Unknown,Aug 2023,99.93,IN,India,device
+Unknown,Sept 2023,99.94,IN,India,device
+Unknown,Oct 2023,99.94,IN,India,device
+Unknown,Nov 2023,99.94,IN,India,device
+Unknown,Dec 2023,99.94,IN,India,device
+Unknown,Jan 2024,99.94,IN,India,device
+Unknown,Feb 2024,99.93,IN,India,device
+Unknown,Mar 2024,99.94,IN,India,device
+Unknown,Apr 2024,99.91,IN,India,device
+Unknown,May 2024,99.92,IN,India,device
+Unknown,June 2024,99.92,IN,India,device
+Unknown,July 2024,99.91,IN,India,device
+Unknown,Aug 2024,99.91,IN,India,device
+Unknown,Sept 2024,99.98,IN,India,device
+Unknown,Oct 2024,99.97,IN,India,device
+Unknown,Nov 2024,99.97,IN,India,device
+Unknown,Dec 2024,99.97,IN,India,device
+Unknown,Jan 2025,99.97,IN,India,device
+Acer Unknown,Jan 2023,0.06,IN,India,device
+Acer Unknown,Feb 2023,0.06,IN,India,device
+Acer Unknown,Mar 2023,0.05,IN,India,device
+Acer Unknown,Apr 2023,0.05,IN,India,device
+Acer Unknown,May 2023,0.04,IN,India,device
+Acer Unknown,June 2023,0.06,IN,India,device
+Acer Unknown,July 2023,0.07,IN,India,device
+Acer Unknown,Aug 2023,0.06,IN,India,device
+Acer Unknown,Sept 2023,0.05,IN,India,device
+Acer Unknown,Oct 2023,0.06,IN,India,device
+Acer Unknown,Nov 2023,0.06,IN,India,device
+Acer Unknown,Dec 2023,0.06,IN,India,device
+Acer Unknown,Jan 2024,0.05,IN,India,device
+Acer Unknown,Feb 2024,0.07,IN,India,device
+Acer Unknown,Mar 2024,0.06,IN,India,device
+Acer Unknown,Apr 2024,0.08,IN,India,device
+Acer Unknown,May 2024,0.07,IN,India,device
+Acer Unknown,June 2024,0.07,IN,India,device
+Acer Unknown,July 2024,0.09,IN,India,device
+Acer Unknown,Aug 2024,0.08,IN,India,device
+Acer Unknown,Sept 2024,0.02,IN,India,device
+Acer Unknown,Oct 2024,0.03,IN,India,device
+Acer Unknown,Nov 2024,0.03,IN,India,device
+Acer Unknown,Dec 2024,0.03,IN,India,device
+Acer Unknown,Jan 2025,0.03,IN,India,device
+Other,Jan 2023,0.0,IN,India,device
+Other,Feb 2023,0.0,IN,India,device
+Other,Mar 2023,0.0,IN,India,device
+Other,Apr 2023,0.0,IN,India,device
+Other,May 2023,0.0,IN,India,device
+Other,June 2023,0.0,IN,India,device
+Other,July 2023,0.0,IN,India,device
+Other,Aug 2023,0.0,IN,India,device
+Other,Sept 2023,0.0,IN,India,device
+Other,Oct 2023,0.0,IN,India,device
+Other,Nov 2023,0.0,IN,India,device
+Other,Dec 2023,0.0,IN,India,device
+Other,Jan 2024,0.0,IN,India,device
+Other,Feb 2024,0.0,IN,India,device
+Other,Mar 2024,0.0,IN,India,device
+Other,Apr 2024,0.0,IN,India,device
+Other,May 2024,0.0,IN,India,device
+Other,June 2024,0.0,IN,India,device
+Other,July 2024,0.0,IN,India,device
+Other,Aug 2024,0.0,IN,India,device
+Other,Sept 2024,0.0,IN,India,device
+Other,Oct 2024,0.0,IN,India,device
+Other,Nov 2024,0.0,IN,India,device
+Other,Dec 2024,0.0,IN,India,device
+Other,Jan 2025,0.0,IN,India,device
+Unknown,Jan 2023,99.99,ID,Indonesia,device
+Unknown,Feb 2023,99.99,ID,Indonesia,device
+Unknown,Mar 2023,99.99,ID,Indonesia,device
+Unknown,Apr 2023,99.99,ID,Indonesia,device
+Unknown,May 2023,100.0,ID,Indonesia,device
+Unknown,June 2023,99.99,ID,Indonesia,device
+Unknown,July 2023,99.99,ID,Indonesia,device
+Unknown,Aug 2023,99.99,ID,Indonesia,device
+Unknown,Sept 2023,99.99,ID,Indonesia,device
+Unknown,Oct 2023,100.0,ID,Indonesia,device
+Unknown,Nov 2023,99.99,ID,Indonesia,device
+Unknown,Dec 2023,99.99,ID,Indonesia,device
+Unknown,Jan 2024,99.98,ID,Indonesia,device
+Unknown,Feb 2024,99.97,ID,Indonesia,device
+Unknown,Mar 2024,99.97,ID,Indonesia,device
+Unknown,Apr 2024,99.96,ID,Indonesia,device
+Unknown,May 2024,99.98,ID,Indonesia,device
+Unknown,June 2024,99.98,ID,Indonesia,device
+Unknown,July 2024,99.98,ID,Indonesia,device
+Unknown,Aug 2024,99.98,ID,Indonesia,device
+Unknown,Sept 2024,99.99,ID,Indonesia,device
+Unknown,Oct 2024,99.99,ID,Indonesia,device
+Unknown,Nov 2024,99.99,ID,Indonesia,device
+Unknown,Dec 2024,99.99,ID,Indonesia,device
+Unknown,Jan 2025,99.99,ID,Indonesia,device
+ZTE Unknown,Jan 2023,0.01,ID,Indonesia,device
+ZTE Unknown,Feb 2023,0.0,ID,Indonesia,device
+ZTE Unknown,Mar 2023,0.0,ID,Indonesia,device
+ZTE Unknown,Apr 2023,0.0,ID,Indonesia,device
+ZTE Unknown,May 2023,0.0,ID,Indonesia,device
+ZTE Unknown,June 2023,0.0,ID,Indonesia,device
+ZTE Unknown,July 2023,0.0,ID,Indonesia,device
+ZTE Unknown,Aug 2023,0.0,ID,Indonesia,device
+ZTE Unknown,Sept 2023,0.0,ID,Indonesia,device
+ZTE Unknown,Oct 2023,0.0,ID,Indonesia,device
+ZTE Unknown,Nov 2023,0.0,ID,Indonesia,device
+ZTE Unknown,Dec 2023,0.01,ID,Indonesia,device
+ZTE Unknown,Jan 2024,0.02,ID,Indonesia,device
+ZTE Unknown,Feb 2024,0.03,ID,Indonesia,device
+ZTE Unknown,Mar 2024,0.03,ID,Indonesia,device
+ZTE Unknown,Apr 2024,0.03,ID,Indonesia,device
+ZTE Unknown,May 2024,0.02,ID,Indonesia,device
+ZTE Unknown,June 2024,0.02,ID,Indonesia,device
+ZTE Unknown,July 2024,0.02,ID,Indonesia,device
+ZTE Unknown,Aug 2024,0.02,ID,Indonesia,device
+ZTE Unknown,Sept 2024,0.01,ID,Indonesia,device
+ZTE Unknown,Oct 2024,0.01,ID,Indonesia,device
+ZTE Unknown,Nov 2024,0.01,ID,Indonesia,device
+ZTE Unknown,Dec 2024,0.01,ID,Indonesia,device
+ZTE Unknown,Jan 2025,0.01,ID,Indonesia,device
+Other,Jan 2023,0.0,ID,Indonesia,device
+Other,Feb 2023,0.0,ID,Indonesia,device
+Other,Mar 2023,0.0,ID,Indonesia,device
+Other,Apr 2023,0.0,ID,Indonesia,device
+Other,May 2023,0.0,ID,Indonesia,device
+Other,June 2023,0.01,ID,Indonesia,device
+Other,July 2023,0.01,ID,Indonesia,device
+Other,Aug 2023,0.0,ID,Indonesia,device
+Other,Sept 2023,0.0,ID,Indonesia,device
+Other,Oct 2023,0.0,ID,Indonesia,device
+Other,Nov 2023,0.0,ID,Indonesia,device
+Other,Dec 2023,0.0,ID,Indonesia,device
+Other,Jan 2024,0.0,ID,Indonesia,device
+Other,Feb 2024,0.0,ID,Indonesia,device
+Other,Mar 2024,0.0,ID,Indonesia,device
+Other,Apr 2024,0.0,ID,Indonesia,device
+Other,May 2024,0.0,ID,Indonesia,device
+Other,June 2024,0.0,ID,Indonesia,device
+Other,July 2024,0.0,ID,Indonesia,device
+Other,Aug 2024,0.0,ID,Indonesia,device
+Other,Sept 2024,0.0,ID,Indonesia,device
+Other,Oct 2024,0.0,ID,Indonesia,device
+Other,Nov 2024,0.0,ID,Indonesia,device
+Other,Dec 2024,0.0,ID,Indonesia,device
+Other,Jan 2025,0.0,ID,Indonesia,device
+Unknown,Jan 2023,100.0,JP,Japan,device
+Unknown,Feb 2023,100.0,JP,Japan,device
+Unknown,Mar 2023,100.0,JP,Japan,device
+Unknown,Apr 2023,100.0,JP,Japan,device
+Unknown,May 2023,100.0,JP,Japan,device
+Unknown,June 2023,100.0,JP,Japan,device
+Unknown,July 2023,100.0,JP,Japan,device
+Unknown,Aug 2023,100.0,JP,Japan,device
+Unknown,Sept 2023,100.0,JP,Japan,device
+Unknown,Oct 2023,100.0,JP,Japan,device
+Unknown,Nov 2023,100.0,JP,Japan,device
+Unknown,Dec 2023,100.0,JP,Japan,device
+Unknown,Jan 2024,100.0,JP,Japan,device
+Unknown,Feb 2024,100.0,JP,Japan,device
+Unknown,Mar 2024,100.0,JP,Japan,device
+Unknown,Apr 2024,99.99,JP,Japan,device
+Unknown,May 2024,99.99,JP,Japan,device
+Unknown,June 2024,99.99,JP,Japan,device
+Unknown,July 2024,99.99,JP,Japan,device
+Unknown,Aug 2024,99.99,JP,Japan,device
+Unknown,Sept 2024,99.99,JP,Japan,device
+Unknown,Oct 2024,99.99,JP,Japan,device
+Unknown,Nov 2024,99.98,JP,Japan,device
+Unknown,Dec 2024,99.99,JP,Japan,device
+Unknown,Jan 2025,99.98,JP,Japan,device
+Other,Jan 2023,0.0,JP,Japan,device
+Other,Feb 2023,0.0,JP,Japan,device
+Other,Mar 2023,0.0,JP,Japan,device
+Other,Apr 2023,0.0,JP,Japan,device
+Other,May 2023,0.0,JP,Japan,device
+Other,June 2023,0.0,JP,Japan,device
+Other,July 2023,0.0,JP,Japan,device
+Other,Aug 2023,0.0,JP,Japan,device
+Other,Sept 2023,0.0,JP,Japan,device
+Other,Oct 2023,0.0,JP,Japan,device
+Other,Nov 2023,0.0,JP,Japan,device
+Other,Dec 2023,0.0,JP,Japan,device
+Other,Jan 2024,0.0,JP,Japan,device
+Other,Feb 2024,0.0,JP,Japan,device
+Other,Mar 2024,0.0,JP,Japan,device
+Other,Apr 2024,0.01,JP,Japan,device
+Other,May 2024,0.01,JP,Japan,device
+Other,June 2024,0.01,JP,Japan,device
+Other,July 2024,0.01,JP,Japan,device
+Other,Aug 2024,0.01,JP,Japan,device
+Other,Sept 2024,0.01,JP,Japan,device
+Other,Oct 2024,0.01,JP,Japan,device
+Other,Nov 2024,0.02,JP,Japan,device
+Other,Dec 2024,0.01,JP,Japan,device
+Other,Jan 2025,0.02,JP,Japan,device
+Unknown,Jan 2023,100.0,KR,South Korea,device
+Unknown,Feb 2023,100.0,KR,South Korea,device
+Unknown,Mar 2023,100.0,KR,South Korea,device
+Unknown,Apr 2023,100.0,KR,South Korea,device
+Unknown,May 2023,100.0,KR,South Korea,device
+Unknown,June 2023,100.0,KR,South Korea,device
+Unknown,July 2023,100.0,KR,South Korea,device
+Unknown,Aug 2023,100.0,KR,South Korea,device
+Unknown,Sept 2023,100.0,KR,South Korea,device
+Unknown,Oct 2023,100.0,KR,South Korea,device
+Unknown,Nov 2023,100.0,KR,South Korea,device
+Unknown,Dec 2023,100.0,KR,South Korea,device
+Unknown,Jan 2024,100.0,KR,South Korea,device
+Unknown,Feb 2024,100.0,KR,South Korea,device
+Unknown,Mar 2024,100.0,KR,South Korea,device
+Unknown,Apr 2024,100.0,KR,South Korea,device
+Unknown,May 2024,100.0,KR,South Korea,device
+Unknown,June 2024,100.0,KR,South Korea,device
+Unknown,July 2024,100.0,KR,South Korea,device
+Unknown,Aug 2024,100.0,KR,South Korea,device
+Unknown,Sept 2024,100.0,KR,South Korea,device
+Unknown,Oct 2024,100.0,KR,South Korea,device
+Unknown,Nov 2024,100.0,KR,South Korea,device
+Unknown,Dec 2024,100.0,KR,South Korea,device
+Unknown,Jan 2025,100.0,KR,South Korea,device
+Other,Jan 2023,0.0,KR,South Korea,device
+Other,Feb 2023,0.0,KR,South Korea,device
+Other,Mar 2023,0.0,KR,South Korea,device
+Other,Apr 2023,0.0,KR,South Korea,device
+Other,May 2023,0.0,KR,South Korea,device
+Other,June 2023,0.0,KR,South Korea,device
+Other,July 2023,0.0,KR,South Korea,device
+Other,Aug 2023,0.0,KR,South Korea,device
+Other,Sept 2023,0.0,KR,South Korea,device
+Other,Oct 2023,0.0,KR,South Korea,device
+Other,Nov 2023,0.0,KR,South Korea,device
+Other,Dec 2023,0.0,KR,South Korea,device
+Other,Jan 2024,0.0,KR,South Korea,device
+Other,Feb 2024,0.0,KR,South Korea,device
+Other,Mar 2024,0.0,KR,South Korea,device
+Other,Apr 2024,0.0,KR,South Korea,device
+Other,May 2024,0.0,KR,South Korea,device
+Other,June 2024,0.0,KR,South Korea,device
+Other,July 2024,0.0,KR,South Korea,device
+Other,Aug 2024,0.0,KR,South Korea,device
+Other,Sept 2024,0.0,KR,South Korea,device
+Other,Oct 2024,0.0,KR,South Korea,device
+Other,Nov 2024,0.0,KR,South Korea,device
+Other,Dec 2024,0.0,KR,South Korea,device
+Other,Jan 2025,0.0,KR,South Korea,device
+Unknown,Jan 2023,100.0,PH,Philippines,device
+Unknown,Feb 2023,100.0,PH,Philippines,device
+Unknown,Mar 2023,100.0,PH,Philippines,device
+Unknown,Apr 2023,100.0,PH,Philippines,device
+Unknown,May 2023,100.0,PH,Philippines,device
+Unknown,June 2023,100.0,PH,Philippines,device
+Unknown,July 2023,99.99,PH,Philippines,device
+Unknown,Aug 2023,99.99,PH,Philippines,device
+Unknown,Sept 2023,99.99,PH,Philippines,device
+Unknown,Oct 2023,99.99,PH,Philippines,device
+Unknown,Nov 2023,99.99,PH,Philippines,device
+Unknown,Dec 2023,99.99,PH,Philippines,device
+Unknown,Jan 2024,99.99,PH,Philippines,device
+Unknown,Feb 2024,99.99,PH,Philippines,device
+Unknown,Mar 2024,99.99,PH,Philippines,device
+Unknown,Apr 2024,99.98,PH,Philippines,device
+Unknown,May 2024,99.99,PH,Philippines,device
+Unknown,June 2024,99.99,PH,Philippines,device
+Unknown,July 2024,99.99,PH,Philippines,device
+Unknown,Aug 2024,99.99,PH,Philippines,device
+Unknown,Sept 2024,99.99,PH,Philippines,device
+Unknown,Oct 2024,99.99,PH,Philippines,device
+Unknown,Nov 2024,99.99,PH,Philippines,device
+Unknown,Dec 2024,99.99,PH,Philippines,device
+Unknown,Jan 2025,99.98,PH,Philippines,device
+Other,Jan 2023,0.0,PH,Philippines,device
+Other,Feb 2023,0.0,PH,Philippines,device
+Other,Mar 2023,0.0,PH,Philippines,device
+Other,Apr 2023,0.0,PH,Philippines,device
+Other,May 2023,0.0,PH,Philippines,device
+Other,June 2023,0.0,PH,Philippines,device
+Other,July 2023,0.01,PH,Philippines,device
+Other,Aug 2023,0.01,PH,Philippines,device
+Other,Sept 2023,0.01,PH,Philippines,device
+Other,Oct 2023,0.01,PH,Philippines,device
+Other,Nov 2023,0.01,PH,Philippines,device
+Other,Dec 2023,0.01,PH,Philippines,device
+Other,Jan 2024,0.01,PH,Philippines,device
+Other,Feb 2024,0.01,PH,Philippines,device
+Other,Mar 2024,0.01,PH,Philippines,device
+Other,Apr 2024,0.02,PH,Philippines,device
+Other,May 2024,0.01,PH,Philippines,device
+Other,June 2024,0.01,PH,Philippines,device
+Other,July 2024,0.01,PH,Philippines,device
+Other,Aug 2024,0.01,PH,Philippines,device
+Other,Sept 2024,0.01,PH,Philippines,device
+Other,Oct 2024,0.01,PH,Philippines,device
+Other,Nov 2024,0.01,PH,Philippines,device
+Other,Dec 2024,0.01,PH,Philippines,device
+Other,Jan 2025,0.02,PH,Philippines,device
+Unknown,Jan 2023,99.99,TH,Thailand,device
+Unknown,Feb 2023,99.99,TH,Thailand,device
+Unknown,Mar 2023,99.99,TH,Thailand,device
+Unknown,Apr 2023,99.99,TH,Thailand,device
+Unknown,May 2023,99.98,TH,Thailand,device
+Unknown,June 2023,99.97,TH,Thailand,device
+Unknown,July 2023,99.98,TH,Thailand,device
+Unknown,Aug 2023,99.98,TH,Thailand,device
+Unknown,Sept 2023,99.98,TH,Thailand,device
+Unknown,Oct 2023,99.97,TH,Thailand,device
+Unknown,Nov 2023,99.97,TH,Thailand,device
+Unknown,Dec 2023,99.96,TH,Thailand,device
+Unknown,Jan 2024,99.97,TH,Thailand,device
+Unknown,Feb 2024,99.96,TH,Thailand,device
+Unknown,Mar 2024,99.96,TH,Thailand,device
+Unknown,Apr 2024,99.97,TH,Thailand,device
+Unknown,May 2024,99.96,TH,Thailand,device
+Unknown,June 2024,99.96,TH,Thailand,device
+Unknown,July 2024,99.96,TH,Thailand,device
+Unknown,Aug 2024,99.96,TH,Thailand,device
+Unknown,Sept 2024,99.96,TH,Thailand,device
+Unknown,Oct 2024,99.97,TH,Thailand,device
+Unknown,Nov 2024,99.97,TH,Thailand,device
+Unknown,Dec 2024,99.97,TH,Thailand,device
+Unknown,Jan 2025,99.97,TH,Thailand,device
+ZTE Unknown,Jan 2023,0.01,TH,Thailand,device
+ZTE Unknown,Feb 2023,0.01,TH,Thailand,device
+ZTE Unknown,Mar 2023,0.01,TH,Thailand,device
+ZTE Unknown,Apr 2023,0.01,TH,Thailand,device
+ZTE Unknown,May 2023,0.02,TH,Thailand,device
+ZTE Unknown,June 2023,0.03,TH,Thailand,device
+ZTE Unknown,July 2023,0.02,TH,Thailand,device
+ZTE Unknown,Aug 2023,0.02,TH,Thailand,device
+ZTE Unknown,Sept 2023,0.02,TH,Thailand,device
+ZTE Unknown,Oct 2023,0.03,TH,Thailand,device
+ZTE Unknown,Nov 2023,0.03,TH,Thailand,device
+ZTE Unknown,Dec 2023,0.04,TH,Thailand,device
+ZTE Unknown,Jan 2024,0.03,TH,Thailand,device
+ZTE Unknown,Feb 2024,0.04,TH,Thailand,device
+ZTE Unknown,Mar 2024,0.04,TH,Thailand,device
+ZTE Unknown,Apr 2024,0.03,TH,Thailand,device
+ZTE Unknown,May 2024,0.03,TH,Thailand,device
+ZTE Unknown,June 2024,0.04,TH,Thailand,device
+ZTE Unknown,July 2024,0.04,TH,Thailand,device
+ZTE Unknown,Aug 2024,0.04,TH,Thailand,device
+ZTE Unknown,Sept 2024,0.04,TH,Thailand,device
+ZTE Unknown,Oct 2024,0.03,TH,Thailand,device
+ZTE Unknown,Nov 2024,0.03,TH,Thailand,device
+ZTE Unknown,Dec 2024,0.03,TH,Thailand,device
+ZTE Unknown,Jan 2025,0.03,TH,Thailand,device
+Other,Jan 2023,0.0,TH,Thailand,device
+Other,Feb 2023,0.0,TH,Thailand,device
+Other,Mar 2023,0.0,TH,Thailand,device
+Other,Apr 2023,0.0,TH,Thailand,device
+Other,May 2023,0.0,TH,Thailand,device
+Other,June 2023,0.0,TH,Thailand,device
+Other,July 2023,0.0,TH,Thailand,device
+Other,Aug 2023,0.0,TH,Thailand,device
+Other,Sept 2023,0.0,TH,Thailand,device
+Other,Oct 2023,0.0,TH,Thailand,device
+Other,Nov 2023,0.0,TH,Thailand,device
+Other,Dec 2023,0.0,TH,Thailand,device
+Other,Jan 2024,0.0,TH,Thailand,device
+Other,Feb 2024,0.0,TH,Thailand,device
+Other,Mar 2024,0.0,TH,Thailand,device
+Other,Apr 2024,0.0,TH,Thailand,device
+Other,May 2024,0.0,TH,Thailand,device
+Other,June 2024,0.0,TH,Thailand,device
+Other,July 2024,0.0,TH,Thailand,device
+Other,Aug 2024,0.0,TH,Thailand,device
+Other,Sept 2024,0.0,TH,Thailand,device
+Other,Oct 2024,0.0,TH,Thailand,device
+Other,Nov 2024,0.0,TH,Thailand,device
+Other,Dec 2024,0.0,TH,Thailand,device
+Other,Jan 2025,0.0,TH,Thailand,device
+Unknown,Jan 2023,99.99,VN,Vietnam,device
+Unknown,Feb 2023,99.99,VN,Vietnam,device
+Unknown,Mar 2023,99.99,VN,Vietnam,device
+Unknown,Apr 2023,99.99,VN,Vietnam,device
+Unknown,May 2023,99.99,VN,Vietnam,device
+Unknown,June 2023,99.99,VN,Vietnam,device
+Unknown,July 2023,99.99,VN,Vietnam,device
+Unknown,Aug 2023,99.99,VN,Vietnam,device
+Unknown,Sept 2023,100.0,VN,Vietnam,device
+Unknown,Oct 2023,99.99,VN,Vietnam,device
+Unknown,Nov 2023,99.99,VN,Vietnam,device
+Unknown,Dec 2023,99.98,VN,Vietnam,device
+Unknown,Jan 2024,99.97,VN,Vietnam,device
+Unknown,Feb 2024,99.94,VN,Vietnam,device
+Unknown,Mar 2024,99.91,VN,Vietnam,device
+Unknown,Apr 2024,99.94,VN,Vietnam,device
+Unknown,May 2024,99.96,VN,Vietnam,device
+Unknown,June 2024,99.95,VN,Vietnam,device
+Unknown,July 2024,99.94,VN,Vietnam,device
+Unknown,Aug 2024,99.94,VN,Vietnam,device
+Unknown,Sept 2024,99.93,VN,Vietnam,device
+Unknown,Oct 2024,99.95,VN,Vietnam,device
+Unknown,Nov 2024,99.94,VN,Vietnam,device
+Unknown,Dec 2024,99.94,VN,Vietnam,device
+Unknown,Jan 2025,99.94,VN,Vietnam,device
+ZTE Unknown,Jan 2023,0.0,VN,Vietnam,device
+ZTE Unknown,Feb 2023,0.0,VN,Vietnam,device
+ZTE Unknown,Mar 2023,0.0,VN,Vietnam,device
+ZTE Unknown,Apr 2023,0.0,VN,Vietnam,device
+ZTE Unknown,May 2023,0.01,VN,Vietnam,device
+ZTE Unknown,June 2023,0.0,VN,Vietnam,device
+ZTE Unknown,July 2023,0.0,VN,Vietnam,device
+ZTE Unknown,Aug 2023,0.0,VN,Vietnam,device
+ZTE Unknown,Sept 2023,0.0,VN,Vietnam,device
+ZTE Unknown,Oct 2023,0.0,VN,Vietnam,device
+ZTE Unknown,Nov 2023,0.0,VN,Vietnam,device
+ZTE Unknown,Dec 2023,0.01,VN,Vietnam,device
+ZTE Unknown,Jan 2024,0.03,VN,Vietnam,device
+ZTE Unknown,Feb 2024,0.06,VN,Vietnam,device
+ZTE Unknown,Mar 2024,0.08,VN,Vietnam,device
+ZTE Unknown,Apr 2024,0.06,VN,Vietnam,device
+ZTE Unknown,May 2024,0.04,VN,Vietnam,device
+ZTE Unknown,June 2024,0.04,VN,Vietnam,device
+ZTE Unknown,July 2024,0.06,VN,Vietnam,device
+ZTE Unknown,Aug 2024,0.06,VN,Vietnam,device
+ZTE Unknown,Sept 2024,0.06,VN,Vietnam,device
+ZTE Unknown,Oct 2024,0.05,VN,Vietnam,device
+ZTE Unknown,Nov 2024,0.06,VN,Vietnam,device
+ZTE Unknown,Dec 2024,0.06,VN,Vietnam,device
+ZTE Unknown,Jan 2025,0.06,VN,Vietnam,device
+Other,Jan 2023,0.0,VN,Vietnam,device
+Other,Feb 2023,0.01,VN,Vietnam,device
+Other,Mar 2023,0.01,VN,Vietnam,device
+Other,Apr 2023,0.01,VN,Vietnam,device
+Other,May 2023,0.0,VN,Vietnam,device
+Other,June 2023,0.01,VN,Vietnam,device
+Other,July 2023,0.0,VN,Vietnam,device
+Other,Aug 2023,0.0,VN,Vietnam,device
+Other,Sept 2023,0.0,VN,Vietnam,device
+Other,Oct 2023,0.0,VN,Vietnam,device
+Other,Nov 2023,0.0,VN,Vietnam,device
+Other,Dec 2023,0.0,VN,Vietnam,device
+Other,Jan 2024,0.0,VN,Vietnam,device
+Other,Feb 2024,0.0,VN,Vietnam,device
+Other,Mar 2024,0.0,VN,Vietnam,device
+Other,Apr 2024,0.0,VN,Vietnam,device
+Other,May 2024,0.0,VN,Vietnam,device
+Other,June 2024,0.0,VN,Vietnam,device
+Other,July 2024,0.0,VN,Vietnam,device
+Other,Aug 2024,0.0,VN,Vietnam,device
+Other,Sept 2024,0.0,VN,Vietnam,device
+Other,Oct 2024,0.0,VN,Vietnam,device
+Other,Nov 2024,0.0,VN,Vietnam,device
+Other,Dec 2024,0.0,VN,Vietnam,device
+Other,Jan 2025,0.0,VN,Vietnam,device
+Unknown,Jan 2023,99.99,MY,Malaysia,device
+Unknown,Feb 2023,100.0,MY,Malaysia,device
+Unknown,Mar 2023,100.0,MY,Malaysia,device
+Unknown,Apr 2023,100.0,MY,Malaysia,device
+Unknown,May 2023,99.99,MY,Malaysia,device
+Unknown,June 2023,99.99,MY,Malaysia,device
+Unknown,July 2023,99.99,MY,Malaysia,device
+Unknown,Aug 2023,99.99,MY,Malaysia,device
+Unknown,Sept 2023,99.99,MY,Malaysia,device
+Unknown,Oct 2023,99.98,MY,Malaysia,device
+Unknown,Nov 2023,99.98,MY,Malaysia,device
+Unknown,Dec 2023,99.97,MY,Malaysia,device
+Unknown,Jan 2024,99.98,MY,Malaysia,device
+Unknown,Feb 2024,99.97,MY,Malaysia,device
+Unknown,Mar 2024,99.97,MY,Malaysia,device
+Unknown,Apr 2024,99.96,MY,Malaysia,device
+Unknown,May 2024,99.97,MY,Malaysia,device
+Unknown,June 2024,99.97,MY,Malaysia,device
+Unknown,July 2024,99.96,MY,Malaysia,device
+Unknown,Aug 2024,99.96,MY,Malaysia,device
+Unknown,Sept 2024,99.97,MY,Malaysia,device
+Unknown,Oct 2024,99.97,MY,Malaysia,device
+Unknown,Nov 2024,99.97,MY,Malaysia,device
+Unknown,Dec 2024,99.97,MY,Malaysia,device
+Unknown,Jan 2025,99.97,MY,Malaysia,device
+ZTE Unknown,Jan 2023,0.01,MY,Malaysia,device
+ZTE Unknown,Feb 2023,0.0,MY,Malaysia,device
+ZTE Unknown,Mar 2023,0.0,MY,Malaysia,device
+ZTE Unknown,Apr 2023,0.0,MY,Malaysia,device
+ZTE Unknown,May 2023,0.01,MY,Malaysia,device
+ZTE Unknown,June 2023,0.01,MY,Malaysia,device
+ZTE Unknown,July 2023,0.01,MY,Malaysia,device
+ZTE Unknown,Aug 2023,0.01,MY,Malaysia,device
+ZTE Unknown,Sept 2023,0.01,MY,Malaysia,device
+ZTE Unknown,Oct 2023,0.01,MY,Malaysia,device
+ZTE Unknown,Nov 2023,0.02,MY,Malaysia,device
+ZTE Unknown,Dec 2023,0.03,MY,Malaysia,device
+ZTE Unknown,Jan 2024,0.02,MY,Malaysia,device
+ZTE Unknown,Feb 2024,0.03,MY,Malaysia,device
+ZTE Unknown,Mar 2024,0.03,MY,Malaysia,device
+ZTE Unknown,Apr 2024,0.04,MY,Malaysia,device
+ZTE Unknown,May 2024,0.03,MY,Malaysia,device
+ZTE Unknown,June 2024,0.03,MY,Malaysia,device
+ZTE Unknown,July 2024,0.04,MY,Malaysia,device
+ZTE Unknown,Aug 2024,0.04,MY,Malaysia,device
+ZTE Unknown,Sept 2024,0.03,MY,Malaysia,device
+ZTE Unknown,Oct 2024,0.03,MY,Malaysia,device
+ZTE Unknown,Nov 2024,0.03,MY,Malaysia,device
+ZTE Unknown,Dec 2024,0.03,MY,Malaysia,device
+ZTE Unknown,Jan 2025,0.03,MY,Malaysia,device
+Other,Jan 2023,0.0,MY,Malaysia,device
+Other,Feb 2023,0.0,MY,Malaysia,device
+Other,Mar 2023,0.0,MY,Malaysia,device
+Other,Apr 2023,0.0,MY,Malaysia,device
+Other,May 2023,0.0,MY,Malaysia,device
+Other,June 2023,0.0,MY,Malaysia,device
+Other,July 2023,0.0,MY,Malaysia,device
+Other,Aug 2023,0.0,MY,Malaysia,device
+Other,Sept 2023,0.0,MY,Malaysia,device
+Other,Oct 2023,0.0,MY,Malaysia,device
+Other,Nov 2023,0.0,MY,Malaysia,device
+Other,Dec 2023,0.0,MY,Malaysia,device
+Other,Jan 2024,0.0,MY,Malaysia,device
+Other,Feb 2024,0.0,MY,Malaysia,device
+Other,Mar 2024,0.0,MY,Malaysia,device
+Other,Apr 2024,0.0,MY,Malaysia,device
+Other,May 2024,0.0,MY,Malaysia,device
+Other,June 2024,0.0,MY,Malaysia,device
+Other,July 2024,0.0,MY,Malaysia,device
+Other,Aug 2024,0.0,MY,Malaysia,device
+Other,Sept 2024,0.0,MY,Malaysia,device
+Other,Oct 2024,0.0,MY,Malaysia,device
+Other,Nov 2024,0.0,MY,Malaysia,device
+Other,Dec 2024,0.0,MY,Malaysia,device
+Other,Jan 2025,0.0,MY,Malaysia,device
+Unknown,Jan 2023,100.0,SG,Singapore,device
+Unknown,Feb 2023,100.0,SG,Singapore,device
+Unknown,Mar 2023,99.99,SG,Singapore,device
+Unknown,Apr 2023,99.99,SG,Singapore,device
+Unknown,May 2023,100.0,SG,Singapore,device
+Unknown,June 2023,100.0,SG,Singapore,device
+Unknown,July 2023,100.0,SG,Singapore,device
+Unknown,Aug 2023,100.0,SG,Singapore,device
+Unknown,Sept 2023,100.0,SG,Singapore,device
+Unknown,Oct 2023,100.0,SG,Singapore,device
+Unknown,Nov 2023,99.99,SG,Singapore,device
+Unknown,Dec 2023,99.99,SG,Singapore,device
+Unknown,Jan 2024,99.98,SG,Singapore,device
+Unknown,Feb 2024,99.98,SG,Singapore,device
+Unknown,Mar 2024,99.98,SG,Singapore,device
+Unknown,Apr 2024,99.99,SG,Singapore,device
+Unknown,May 2024,99.98,SG,Singapore,device
+Unknown,June 2024,99.99,SG,Singapore,device
+Unknown,July 2024,99.99,SG,Singapore,device
+Unknown,Aug 2024,99.99,SG,Singapore,device
+Unknown,Sept 2024,99.98,SG,Singapore,device
+Unknown,Oct 2024,99.98,SG,Singapore,device
+Unknown,Nov 2024,99.97,SG,Singapore,device
+Unknown,Dec 2024,99.98,SG,Singapore,device
+Unknown,Jan 2025,99.98,SG,Singapore,device
+Other,Jan 2023,0.0,SG,Singapore,device
+Other,Feb 2023,0.0,SG,Singapore,device
+Other,Mar 2023,0.01,SG,Singapore,device
+Other,Apr 2023,0.01,SG,Singapore,device
+Other,May 2023,0.0,SG,Singapore,device
+Other,June 2023,0.0,SG,Singapore,device
+Other,July 2023,0.0,SG,Singapore,device
+Other,Aug 2023,0.0,SG,Singapore,device
+Other,Sept 2023,0.0,SG,Singapore,device
+Other,Oct 2023,0.0,SG,Singapore,device
+Other,Nov 2023,0.01,SG,Singapore,device
+Other,Dec 2023,0.01,SG,Singapore,device
+Other,Jan 2024,0.02,SG,Singapore,device
+Other,Feb 2024,0.02,SG,Singapore,device
+Other,Mar 2024,0.02,SG,Singapore,device
+Other,Apr 2024,0.01,SG,Singapore,device
+Other,May 2024,0.02,SG,Singapore,device
+Other,June 2024,0.01,SG,Singapore,device
+Other,July 2024,0.01,SG,Singapore,device
+Other,Aug 2024,0.01,SG,Singapore,device
+Other,Sept 2024,0.02,SG,Singapore,device
+Other,Oct 2024,0.02,SG,Singapore,device
+Other,Nov 2024,0.03,SG,Singapore,device
+Other,Dec 2024,0.02,SG,Singapore,device
+Other,Jan 2025,0.02,SG,Singapore,device
+Unknown,Jan 2023,99.94,AU,Australia,device
+Unknown,Feb 2023,99.95,AU,Australia,device
+Unknown,Mar 2023,99.94,AU,Australia,device
+Unknown,Apr 2023,99.95,AU,Australia,device
+Unknown,May 2023,99.96,AU,Australia,device
+Unknown,June 2023,99.95,AU,Australia,device
+Unknown,July 2023,99.95,AU,Australia,device
+Unknown,Aug 2023,99.95,AU,Australia,device
+Unknown,Sept 2023,99.95,AU,Australia,device
+Unknown,Oct 2023,99.95,AU,Australia,device
+Unknown,Nov 2023,99.95,AU,Australia,device
+Unknown,Dec 2023,99.95,AU,Australia,device
+Unknown,Jan 2024,99.95,AU,Australia,device
+Unknown,Feb 2024,99.95,AU,Australia,device
+Unknown,Mar 2024,99.95,AU,Australia,device
+Unknown,Apr 2024,99.96,AU,Australia,device
+Unknown,May 2024,99.96,AU,Australia,device
+Unknown,June 2024,99.96,AU,Australia,device
+Unknown,July 2024,99.95,AU,Australia,device
+Unknown,Aug 2024,99.96,AU,Australia,device
+Unknown,Sept 2024,99.96,AU,Australia,device
+Unknown,Oct 2024,99.96,AU,Australia,device
+Unknown,Nov 2024,99.97,AU,Australia,device
+Unknown,Dec 2024,99.96,AU,Australia,device
+Unknown,Jan 2025,99.96,AU,Australia,device
+ZTE Unknown,Jan 2023,0.04,AU,Australia,device
+ZTE Unknown,Feb 2023,0.03,AU,Australia,device
+ZTE Unknown,Mar 2023,0.03,AU,Australia,device
+ZTE Unknown,Apr 2023,0.02,AU,Australia,device
+ZTE Unknown,May 2023,0.02,AU,Australia,device
+ZTE Unknown,June 2023,0.03,AU,Australia,device
+ZTE Unknown,July 2023,0.03,AU,Australia,device
+ZTE Unknown,Aug 2023,0.02,AU,Australia,device
+ZTE Unknown,Sept 2023,0.03,AU,Australia,device
+ZTE Unknown,Oct 2023,0.03,AU,Australia,device
+ZTE Unknown,Nov 2023,0.03,AU,Australia,device
+ZTE Unknown,Dec 2023,0.03,AU,Australia,device
+ZTE Unknown,Jan 2024,0.03,AU,Australia,device
+ZTE Unknown,Feb 2024,0.03,AU,Australia,device
+ZTE Unknown,Mar 2024,0.02,AU,Australia,device
+ZTE Unknown,Apr 2024,0.01,AU,Australia,device
+ZTE Unknown,May 2024,0.02,AU,Australia,device
+ZTE Unknown,June 2024,0.02,AU,Australia,device
+ZTE Unknown,July 2024,0.02,AU,Australia,device
+ZTE Unknown,Aug 2024,0.03,AU,Australia,device
+ZTE Unknown,Sept 2024,0.02,AU,Australia,device
+ZTE Unknown,Oct 2024,0.03,AU,Australia,device
+ZTE Unknown,Nov 2024,0.02,AU,Australia,device
+ZTE Unknown,Dec 2024,0.03,AU,Australia,device
+ZTE Unknown,Jan 2025,0.03,AU,Australia,device
+Other,Jan 2023,0.02,AU,Australia,device
+Other,Feb 2023,0.02,AU,Australia,device
+Other,Mar 2023,0.03,AU,Australia,device
+Other,Apr 2023,0.03,AU,Australia,device
+Other,May 2023,0.02,AU,Australia,device
+Other,June 2023,0.02,AU,Australia,device
+Other,July 2023,0.02,AU,Australia,device
+Other,Aug 2023,0.02,AU,Australia,device
+Other,Sept 2023,0.02,AU,Australia,device
+Other,Oct 2023,0.02,AU,Australia,device
+Other,Nov 2023,0.02,AU,Australia,device
+Other,Dec 2023,0.02,AU,Australia,device
+Other,Jan 2024,0.02,AU,Australia,device
+Other,Feb 2024,0.02,AU,Australia,device
+Other,Mar 2024,0.03,AU,Australia,device
+Other,Apr 2024,0.02,AU,Australia,device
+Other,May 2024,0.02,AU,Australia,device
+Other,June 2024,0.02,AU,Australia,device
+Other,July 2024,0.02,AU,Australia,device
+Other,Aug 2024,0.02,AU,Australia,device
+Other,Sept 2024,0.02,AU,Australia,device
+Other,Oct 2024,0.01,AU,Australia,device
+Other,Nov 2024,0.01,AU,Australia,device
+Other,Dec 2024,0.01,AU,Australia,device
+Other,Jan 2025,0.01,AU,Australia,device
+Unknown,Jan 2023,99.97,PK,Pakistan,device
+Unknown,Feb 2023,99.97,PK,Pakistan,device
+Unknown,Mar 2023,99.97,PK,Pakistan,device
+Unknown,Apr 2023,99.97,PK,Pakistan,device
+Unknown,May 2023,99.98,PK,Pakistan,device
+Unknown,June 2023,99.97,PK,Pakistan,device
+Unknown,July 2023,99.96,PK,Pakistan,device
+Unknown,Aug 2023,99.96,PK,Pakistan,device
+Unknown,Sept 2023,99.96,PK,Pakistan,device
+Unknown,Oct 2023,99.96,PK,Pakistan,device
+Unknown,Nov 2023,99.97,PK,Pakistan,device
+Unknown,Dec 2023,99.97,PK,Pakistan,device
+Unknown,Jan 2024,99.97,PK,Pakistan,device
+Unknown,Feb 2024,99.96,PK,Pakistan,device
+Unknown,Mar 2024,99.97,PK,Pakistan,device
+Unknown,Apr 2024,99.97,PK,Pakistan,device
+Unknown,May 2024,99.96,PK,Pakistan,device
+Unknown,June 2024,99.95,PK,Pakistan,device
+Unknown,July 2024,99.95,PK,Pakistan,device
+Unknown,Aug 2024,99.95,PK,Pakistan,device
+Unknown,Sept 2024,99.94,PK,Pakistan,device
+Unknown,Oct 2024,99.94,PK,Pakistan,device
+Unknown,Nov 2024,99.94,PK,Pakistan,device
+Unknown,Dec 2024,99.94,PK,Pakistan,device
+Unknown,Jan 2025,99.94,PK,Pakistan,device
+ZTE Unknown,Jan 2023,0.03,PK,Pakistan,device
+ZTE Unknown,Feb 2023,0.03,PK,Pakistan,device
+ZTE Unknown,Mar 2023,0.03,PK,Pakistan,device
+ZTE Unknown,Apr 2023,0.03,PK,Pakistan,device
+ZTE Unknown,May 2023,0.02,PK,Pakistan,device
+ZTE Unknown,June 2023,0.03,PK,Pakistan,device
+ZTE Unknown,July 2023,0.04,PK,Pakistan,device
+ZTE Unknown,Aug 2023,0.04,PK,Pakistan,device
+ZTE Unknown,Sept 2023,0.04,PK,Pakistan,device
+ZTE Unknown,Oct 2023,0.04,PK,Pakistan,device
+ZTE Unknown,Nov 2023,0.03,PK,Pakistan,device
+ZTE Unknown,Dec 2023,0.02,PK,Pakistan,device
+ZTE Unknown,Jan 2024,0.03,PK,Pakistan,device
+ZTE Unknown,Feb 2024,0.03,PK,Pakistan,device
+ZTE Unknown,Mar 2024,0.03,PK,Pakistan,device
+ZTE Unknown,Apr 2024,0.03,PK,Pakistan,device
+ZTE Unknown,May 2024,0.04,PK,Pakistan,device
+ZTE Unknown,June 2024,0.05,PK,Pakistan,device
+ZTE Unknown,July 2024,0.05,PK,Pakistan,device
+ZTE Unknown,Aug 2024,0.05,PK,Pakistan,device
+ZTE Unknown,Sept 2024,0.06,PK,Pakistan,device
+ZTE Unknown,Oct 2024,0.06,PK,Pakistan,device
+ZTE Unknown,Nov 2024,0.06,PK,Pakistan,device
+ZTE Unknown,Dec 2024,0.06,PK,Pakistan,device
+ZTE Unknown,Jan 2025,0.06,PK,Pakistan,device
+Other,Jan 2023,0.0,PK,Pakistan,device
+Other,Feb 2023,0.0,PK,Pakistan,device
+Other,Mar 2023,0.0,PK,Pakistan,device
+Other,Apr 2023,0.0,PK,Pakistan,device
+Other,May 2023,0.0,PK,Pakistan,device
+Other,June 2023,0.0,PK,Pakistan,device
+Other,July 2023,0.0,PK,Pakistan,device
+Other,Aug 2023,0.0,PK,Pakistan,device
+Other,Sept 2023,0.0,PK,Pakistan,device
+Other,Oct 2023,0.0,PK,Pakistan,device
+Other,Nov 2023,0.0,PK,Pakistan,device
+Other,Dec 2023,0.0,PK,Pakistan,device
+Other,Jan 2024,0.0,PK,Pakistan,device
+Other,Feb 2024,0.0,PK,Pakistan,device
+Other,Mar 2024,0.0,PK,Pakistan,device
+Other,Apr 2024,0.0,PK,Pakistan,device
+Other,May 2024,0.0,PK,Pakistan,device
+Other,June 2024,0.0,PK,Pakistan,device
+Other,July 2024,0.0,PK,Pakistan,device
+Other,Aug 2024,0.0,PK,Pakistan,device
+Other,Sept 2024,0.0,PK,Pakistan,device
+Other,Oct 2024,0.0,PK,Pakistan,device
+Other,Nov 2024,0.0,PK,Pakistan,device
+Other,Dec 2024,0.0,PK,Pakistan,device
+Other,Jan 2025,0.0,PK,Pakistan,device
+Unknown,Jan 2023,99.99,BD,Bangladesh,device
+Unknown,Feb 2023,99.98,BD,Bangladesh,device
+Unknown,Mar 2023,99.99,BD,Bangladesh,device
+Unknown,Apr 2023,99.99,BD,Bangladesh,device
+Unknown,May 2023,99.99,BD,Bangladesh,device
+Unknown,June 2023,99.98,BD,Bangladesh,device
+Unknown,July 2023,99.99,BD,Bangladesh,device
+Unknown,Aug 2023,99.98,BD,Bangladesh,device
+Unknown,Sept 2023,99.99,BD,Bangladesh,device
+Unknown,Oct 2023,99.99,BD,Bangladesh,device
+Unknown,Nov 2023,99.98,BD,Bangladesh,device
+Unknown,Dec 2023,99.98,BD,Bangladesh,device
+Unknown,Jan 2024,99.97,BD,Bangladesh,device
+Unknown,Feb 2024,99.96,BD,Bangladesh,device
+Unknown,Mar 2024,99.96,BD,Bangladesh,device
+Unknown,Apr 2024,99.95,BD,Bangladesh,device
+Unknown,May 2024,99.95,BD,Bangladesh,device
+Unknown,June 2024,99.94,BD,Bangladesh,device
+Unknown,July 2024,99.95,BD,Bangladesh,device
+Unknown,Aug 2024,99.93,BD,Bangladesh,device
+Unknown,Sept 2024,99.91,BD,Bangladesh,device
+Unknown,Oct 2024,99.92,BD,Bangladesh,device
+Unknown,Nov 2024,99.95,BD,Bangladesh,device
+Unknown,Dec 2024,99.96,BD,Bangladesh,device
+Unknown,Jan 2025,99.95,BD,Bangladesh,device
+ZTE Unknown,Jan 2023,0.0,BD,Bangladesh,device
+ZTE Unknown,Feb 2023,0.0,BD,Bangladesh,device
+ZTE Unknown,Mar 2023,0.0,BD,Bangladesh,device
+ZTE Unknown,Apr 2023,0.0,BD,Bangladesh,device
+ZTE Unknown,May 2023,0.0,BD,Bangladesh,device
+ZTE Unknown,June 2023,0.01,BD,Bangladesh,device
+ZTE Unknown,July 2023,0.01,BD,Bangladesh,device
+ZTE Unknown,Aug 2023,0.01,BD,Bangladesh,device
+ZTE Unknown,Sept 2023,0.01,BD,Bangladesh,device
+ZTE Unknown,Oct 2023,0.01,BD,Bangladesh,device
+ZTE Unknown,Nov 2023,0.02,BD,Bangladesh,device
+ZTE Unknown,Dec 2023,0.01,BD,Bangladesh,device
+ZTE Unknown,Jan 2024,0.02,BD,Bangladesh,device
+ZTE Unknown,Feb 2024,0.03,BD,Bangladesh,device
+ZTE Unknown,Mar 2024,0.04,BD,Bangladesh,device
+ZTE Unknown,Apr 2024,0.05,BD,Bangladesh,device
+ZTE Unknown,May 2024,0.04,BD,Bangladesh,device
+ZTE Unknown,June 2024,0.06,BD,Bangladesh,device
+ZTE Unknown,July 2024,0.05,BD,Bangladesh,device
+ZTE Unknown,Aug 2024,0.07,BD,Bangladesh,device
+ZTE Unknown,Sept 2024,0.08,BD,Bangladesh,device
+ZTE Unknown,Oct 2024,0.07,BD,Bangladesh,device
+ZTE Unknown,Nov 2024,0.05,BD,Bangladesh,device
+ZTE Unknown,Dec 2024,0.04,BD,Bangladesh,device
+ZTE Unknown,Jan 2025,0.05,BD,Bangladesh,device
+Other,Jan 2023,0.01,BD,Bangladesh,device
+Other,Feb 2023,0.01,BD,Bangladesh,device
+Other,Mar 2023,0.01,BD,Bangladesh,device
+Other,Apr 2023,0.0,BD,Bangladesh,device
+Other,May 2023,0.0,BD,Bangladesh,device
+Other,June 2023,0.01,BD,Bangladesh,device
+Other,July 2023,0.01,BD,Bangladesh,device
+Other,Aug 2023,0.0,BD,Bangladesh,device
+Other,Sept 2023,0.0,BD,Bangladesh,device
+Other,Oct 2023,0.0,BD,Bangladesh,device
+Other,Nov 2023,0.01,BD,Bangladesh,device
+Other,Dec 2023,0.0,BD,Bangladesh,device
+Other,Jan 2024,0.01,BD,Bangladesh,device
+Other,Feb 2024,0.01,BD,Bangladesh,device
+Other,Mar 2024,0.0,BD,Bangladesh,device
+Other,Apr 2024,0.01,BD,Bangladesh,device
+Other,May 2024,0.01,BD,Bangladesh,device
+Other,June 2024,0.0,BD,Bangladesh,device
+Other,July 2024,0.0,BD,Bangladesh,device
+Other,Aug 2024,0.01,BD,Bangladesh,device
+Other,Sept 2024,0.01,BD,Bangladesh,device
+Other,Oct 2024,0.0,BD,Bangladesh,device
+Other,Nov 2024,0.0,BD,Bangladesh,device
+Other,Dec 2024,0.0,BD,Bangladesh,device
+Other,Jan 2025,0.0,BD,Bangladesh,device
+Unknown,Jan 2023,100.0,NZ,New Zealand,device
+Unknown,Feb 2023,100.0,NZ,New Zealand,device
+Unknown,Mar 2023,100.0,NZ,New Zealand,device
+Unknown,Apr 2023,100.0,NZ,New Zealand,device
+Unknown,May 2023,100.0,NZ,New Zealand,device
+Unknown,June 2023,100.0,NZ,New Zealand,device
+Unknown,July 2023,99.99,NZ,New Zealand,device
+Unknown,Aug 2023,100.0,NZ,New Zealand,device
+Unknown,Sept 2023,100.0,NZ,New Zealand,device
+Unknown,Oct 2023,100.0,NZ,New Zealand,device
+Unknown,Nov 2023,100.0,NZ,New Zealand,device
+Unknown,Dec 2023,100.0,NZ,New Zealand,device
+Unknown,Jan 2024,100.0,NZ,New Zealand,device
+Unknown,Feb 2024,100.0,NZ,New Zealand,device
+Unknown,Mar 2024,100.0,NZ,New Zealand,device
+Unknown,Apr 2024,100.0,NZ,New Zealand,device
+Unknown,May 2024,100.0,NZ,New Zealand,device
+Unknown,June 2024,100.0,NZ,New Zealand,device
+Unknown,July 2024,100.0,NZ,New Zealand,device
+Unknown,Aug 2024,100.0,NZ,New Zealand,device
+Unknown,Sept 2024,100.0,NZ,New Zealand,device
+Unknown,Oct 2024,100.0,NZ,New Zealand,device
+Unknown,Nov 2024,100.0,NZ,New Zealand,device
+Unknown,Dec 2024,100.0,NZ,New Zealand,device
+Unknown,Jan 2025,100.0,NZ,New Zealand,device
+Other,Jan 2023,0.0,NZ,New Zealand,device
+Other,Feb 2023,0.0,NZ,New Zealand,device
+Other,Mar 2023,0.0,NZ,New Zealand,device
+Other,Apr 2023,0.0,NZ,New Zealand,device
+Other,May 2023,0.0,NZ,New Zealand,device
+Other,June 2023,0.0,NZ,New Zealand,device
+Other,July 2023,0.01,NZ,New Zealand,device
+Other,Aug 2023,0.0,NZ,New Zealand,device
+Other,Sept 2023,0.0,NZ,New Zealand,device
+Other,Oct 2023,0.0,NZ,New Zealand,device
+Other,Nov 2023,0.0,NZ,New Zealand,device
+Other,Dec 2023,0.0,NZ,New Zealand,device
+Other,Jan 2024,0.0,NZ,New Zealand,device
+Other,Feb 2024,0.0,NZ,New Zealand,device
+Other,Mar 2024,0.0,NZ,New Zealand,device
+Other,Apr 2024,0.0,NZ,New Zealand,device
+Other,May 2024,0.0,NZ,New Zealand,device
+Other,June 2024,0.0,NZ,New Zealand,device
+Other,July 2024,0.0,NZ,New Zealand,device
+Other,Aug 2024,0.0,NZ,New Zealand,device
+Other,Sept 2024,0.0,NZ,New Zealand,device
+Other,Oct 2024,0.0,NZ,New Zealand,device
+Other,Nov 2024,0.0,NZ,New Zealand,device
+Other,Dec 2024,0.0,NZ,New Zealand,device
+Other,Jan 2025,0.0,NZ,New Zealand,device

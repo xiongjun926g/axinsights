@@ -1,0 +1,883 @@
+country_code,country_name,year,value,indicator_code,indicator_name
+AU,Australia,2023,97.0631,IT.NET.USER.ZS,internet_users_pct
+AU,Australia,2022,97.0424,IT.NET.USER.ZS,internet_users_pct
+AU,Australia,2021,96.9722,IT.NET.USER.ZS,internet_users_pct
+AU,Australia,2020,94.6935,IT.NET.USER.ZS,internet_users_pct
+AU,Australia,2019,93.6099,IT.NET.USER.ZS,internet_users_pct
+AU,Australia,2018,90.0,IT.NET.USER.ZS,internet_users_pct
+AU,Australia,2017,86.545,IT.NET.USER.ZS,internet_users_pct
+AU,Australia,2016,86.54,IT.NET.USER.ZS,internet_users_pct
+AU,Australia,2015,84.5605,IT.NET.USER.ZS,internet_users_pct
+BD,Bangladesh,2023,44.5027,IT.NET.USER.ZS,internet_users_pct
+BD,Bangladesh,2022,41.6165,IT.NET.USER.ZS,internet_users_pct
+BD,Bangladesh,2021,38.9174,IT.NET.USER.ZS,internet_users_pct
+BD,Bangladesh,2020,36.1091,IT.NET.USER.ZS,internet_users_pct
+BD,Bangladesh,2019,30.4,IT.NET.USER.ZS,internet_users_pct
+BD,Bangladesh,2018,25.6,IT.NET.USER.ZS,internet_users_pct
+BD,Bangladesh,2017,21.5,IT.NET.USER.ZS,internet_users_pct
+BD,Bangladesh,2016,18.1,IT.NET.USER.ZS,internet_users_pct
+BD,Bangladesh,2015,12.9,IT.NET.USER.ZS,internet_users_pct
+HK,"Hong Kong SAR, China",2023,95.9778,IT.NET.USER.ZS,internet_users_pct
+HK,"Hong Kong SAR, China",2022,95.6136,IT.NET.USER.ZS,internet_users_pct
+HK,"Hong Kong SAR, China",2021,93.0872,IT.NET.USER.ZS,internet_users_pct
+HK,"Hong Kong SAR, China",2020,92.4131,IT.NET.USER.ZS,internet_users_pct
+HK,"Hong Kong SAR, China",2019,91.7434,IT.NET.USER.ZS,internet_users_pct
+HK,"Hong Kong SAR, China",2018,90.5074,IT.NET.USER.ZS,internet_users_pct
+HK,"Hong Kong SAR, China",2017,89.4159,IT.NET.USER.ZS,internet_users_pct
+HK,"Hong Kong SAR, China",2016,87.4794,IT.NET.USER.ZS,internet_users_pct
+HK,"Hong Kong SAR, China",2015,84.9484,IT.NET.USER.ZS,internet_users_pct
+ID,Indonesia,2023,69.2084,IT.NET.USER.ZS,internet_users_pct
+ID,Indonesia,2022,66.4846,IT.NET.USER.ZS,internet_users_pct
+ID,Indonesia,2021,62.1045,IT.NET.USER.ZS,internet_users_pct
+ID,Indonesia,2020,53.7265,IT.NET.USER.ZS,internet_users_pct
+ID,Indonesia,2019,47.6906,IT.NET.USER.ZS,internet_users_pct
+ID,Indonesia,2018,39.9046,IT.NET.USER.ZS,internet_users_pct
+ID,Indonesia,2017,32.3358,IT.NET.USER.ZS,internet_users_pct
+ID,Indonesia,2016,25.4474,IT.NET.USER.ZS,internet_users_pct
+ID,Indonesia,2015,22.0627,IT.NET.USER.ZS,internet_users_pct
+IN,India,2023,,IT.NET.USER.ZS,internet_users_pct
+IN,India,2022,55.9,IT.NET.USER.ZS,internet_users_pct
+IN,India,2021,,IT.NET.USER.ZS,internet_users_pct
+IN,India,2020,43.4054,IT.NET.USER.ZS,internet_users_pct
+IN,India,2019,29.5235,IT.NET.USER.ZS,internet_users_pct
+IN,India,2018,20.0813,IT.NET.USER.ZS,internet_users_pct
+IN,India,2017,18.2,IT.NET.USER.ZS,internet_users_pct
+IN,India,2016,16.5,IT.NET.USER.ZS,internet_users_pct
+IN,India,2015,14.9,IT.NET.USER.ZS,internet_users_pct
+JP,Japan,2023,86.9815,IT.NET.USER.ZS,internet_users_pct
+JP,Japan,2022,84.9234,IT.NET.USER.ZS,internet_users_pct
+JP,Japan,2021,82.9141,IT.NET.USER.ZS,internet_users_pct
+JP,Japan,2020,90.2195,IT.NET.USER.ZS,internet_users_pct
+JP,Japan,2019,92.7304,IT.NET.USER.ZS,internet_users_pct
+JP,Japan,2018,88.7464,IT.NET.USER.ZS,internet_users_pct
+JP,Japan,2017,91.7265,IT.NET.USER.ZS,internet_users_pct
+JP,Japan,2016,93.1827,IT.NET.USER.ZS,internet_users_pct
+JP,Japan,2015,91.058,IT.NET.USER.ZS,internet_users_pct
+KR,"Korea, Rep.",2023,97.416,IT.NET.USER.ZS,internet_users_pct
+KR,"Korea, Rep.",2022,97.1686,IT.NET.USER.ZS,internet_users_pct
+KR,"Korea, Rep.",2021,97.5713,IT.NET.USER.ZS,internet_users_pct
+KR,"Korea, Rep.",2020,96.5051,IT.NET.USER.ZS,internet_users_pct
+KR,"Korea, Rep.",2019,96.1576,IT.NET.USER.ZS,internet_users_pct
+KR,"Korea, Rep.",2018,96.0229,IT.NET.USER.ZS,internet_users_pct
+KR,"Korea, Rep.",2017,95.0694,IT.NET.USER.ZS,internet_users_pct
+KR,"Korea, Rep.",2016,92.843,IT.NET.USER.ZS,internet_users_pct
+KR,"Korea, Rep.",2015,89.8963,IT.NET.USER.ZS,internet_users_pct
+MY,Malaysia,2023,97.6927,IT.NET.USER.ZS,internet_users_pct
+MY,Malaysia,2022,97.3986,IT.NET.USER.ZS,internet_users_pct
+MY,Malaysia,2021,96.7514,IT.NET.USER.ZS,internet_users_pct
+MY,Malaysia,2020,89.555,IT.NET.USER.ZS,internet_users_pct
+MY,Malaysia,2019,84.1871,IT.NET.USER.ZS,internet_users_pct
+MY,Malaysia,2018,81.201,IT.NET.USER.ZS,internet_users_pct
+MY,Malaysia,2017,80.1405,IT.NET.USER.ZS,internet_users_pct
+MY,Malaysia,2016,78.7883,IT.NET.USER.ZS,internet_users_pct
+MY,Malaysia,2015,71.0641,IT.NET.USER.ZS,internet_users_pct
+NZ,New Zealand,2023,96.1638,IT.NET.USER.ZS,internet_users_pct
+NZ,New Zealand,2022,96.1942,IT.NET.USER.ZS,internet_users_pct
+NZ,New Zealand,2021,96.1151,IT.NET.USER.ZS,internet_users_pct
+NZ,New Zealand,2020,95.2342,IT.NET.USER.ZS,internet_users_pct
+NZ,New Zealand,2019,89.8637,IT.NET.USER.ZS,internet_users_pct
+NZ,New Zealand,2018,89.0,IT.NET.USER.ZS,internet_users_pct
+NZ,New Zealand,2017,87.7,IT.NET.USER.ZS,internet_users_pct
+NZ,New Zealand,2016,86.5,IT.NET.USER.ZS,internet_users_pct
+NZ,New Zealand,2015,85.2,IT.NET.USER.ZS,internet_users_pct
+PK,Pakistan,2023,27.3759,IT.NET.USER.ZS,internet_users_pct
+PK,Pakistan,2022,24.2103,IT.NET.USER.ZS,internet_users_pct
+PK,Pakistan,2021,21.4107,IT.NET.USER.ZS,internet_users_pct
+PK,Pakistan,2020,18.9348,IT.NET.USER.ZS,internet_users_pct
+PK,Pakistan,2019,17.0709,IT.NET.USER.ZS,internet_users_pct
+PK,Pakistan,2018,15.34,IT.NET.USER.ZS,internet_users_pct
+PK,Pakistan,2017,13.78,IT.NET.USER.ZS,internet_users_pct
+PK,Pakistan,2016,12.3854,IT.NET.USER.ZS,internet_users_pct
+PK,Pakistan,2015,11.0,IT.NET.USER.ZS,internet_users_pct
+PH,Philippines,2023,83.7661,IT.NET.USER.ZS,internet_users_pct
+PH,Philippines,2022,75.2111,IT.NET.USER.ZS,internet_users_pct
+PH,Philippines,2021,66.9078,IT.NET.USER.ZS,internet_users_pct
+PH,Philippines,2020,53.7649,IT.NET.USER.ZS,internet_users_pct
+PH,Philippines,2019,43.0266,IT.NET.USER.ZS,internet_users_pct
+PH,Philippines,2018,44.1,IT.NET.USER.ZS,internet_users_pct
+PH,Philippines,2017,41.6,IT.NET.USER.ZS,internet_users_pct
+PH,Philippines,2016,39.2,IT.NET.USER.ZS,internet_users_pct
+PH,Philippines,2015,36.9,IT.NET.USER.ZS,internet_users_pct
+SG,Singapore,2023,94.2852,IT.NET.USER.ZS,internet_users_pct
+SG,Singapore,2022,95.9539,IT.NET.USER.ZS,internet_users_pct
+SG,Singapore,2021,96.9247,IT.NET.USER.ZS,internet_users_pct
+SG,Singapore,2020,92.0043,IT.NET.USER.ZS,internet_users_pct
+SG,Singapore,2019,88.9493,IT.NET.USER.ZS,internet_users_pct
+SG,Singapore,2018,88.1656,IT.NET.USER.ZS,internet_users_pct
+SG,Singapore,2017,84.4523,IT.NET.USER.ZS,internet_users_pct
+SG,Singapore,2016,84.4523,IT.NET.USER.ZS,internet_users_pct
+SG,Singapore,2015,79.013,IT.NET.USER.ZS,internet_users_pct
+TH,Thailand,2023,89.5353,IT.NET.USER.ZS,internet_users_pct
+TH,Thailand,2022,87.9772,IT.NET.USER.ZS,internet_users_pct
+TH,Thailand,2021,85.2696,IT.NET.USER.ZS,internet_users_pct
+TH,Thailand,2020,77.8437,IT.NET.USER.ZS,internet_users_pct
+TH,Thailand,2019,66.6524,IT.NET.USER.ZS,internet_users_pct
+TH,Thailand,2018,56.8175,IT.NET.USER.ZS,internet_users_pct
+TH,Thailand,2017,52.8919,IT.NET.USER.ZS,internet_users_pct
+TH,Thailand,2016,47.505,IT.NET.USER.ZS,internet_users_pct
+TH,Thailand,2015,39.3161,IT.NET.USER.ZS,internet_users_pct
+VN,Viet Nam,2023,78.08,IT.NET.USER.ZS,internet_users_pct
+VN,Viet Nam,2022,78.59,IT.NET.USER.ZS,internet_users_pct
+VN,Viet Nam,2021,74.21,IT.NET.USER.ZS,internet_users_pct
+VN,Viet Nam,2020,70.3,IT.NET.USER.ZS,internet_users_pct
+VN,Viet Nam,2019,68.6616,IT.NET.USER.ZS,internet_users_pct
+VN,Viet Nam,2018,69.8479,IT.NET.USER.ZS,internet_users_pct
+VN,Viet Nam,2017,58.14,IT.NET.USER.ZS,internet_users_pct
+VN,Viet Nam,2016,53.0,IT.NET.USER.ZS,internet_users_pct
+VN,Viet Nam,2015,45.0,IT.NET.USER.ZS,internet_users_pct
+AU,Australia,2023,112.513,IT.CEL.SETS.P2,mobile_subscriptions_per100
+AU,Australia,2022,109.469,IT.CEL.SETS.P2,mobile_subscriptions_per100
+AU,Australia,2021,105.119,IT.CEL.SETS.P2,mobile_subscriptions_per100
+AU,Australia,2020,104.93,IT.CEL.SETS.P2,mobile_subscriptions_per100
+AU,Australia,2019,109.753,IT.CEL.SETS.P2,mobile_subscriptions_per100
+AU,Australia,2018,110.033,IT.CEL.SETS.P2,mobile_subscriptions_per100
+AU,Australia,2017,107.8,IT.CEL.SETS.P2,mobile_subscriptions_per100
+AU,Australia,2016,109.129,IT.CEL.SETS.P2,mobile_subscriptions_per100
+AU,Australia,2015,107.608,IT.CEL.SETS.P2,mobile_subscriptions_per100
+BD,Bangladesh,2023,114.355,IT.CEL.SETS.P2,mobile_subscriptions_per100
+BD,Bangladesh,2022,109.867,IT.CEL.SETS.P2,mobile_subscriptions_per100
+BD,Bangladesh,2021,110.012,IT.CEL.SETS.P2,mobile_subscriptions_per100
+BD,Bangladesh,2020,106.002,IT.CEL.SETS.P2,mobile_subscriptions_per100
+BD,Bangladesh,2019,100.4,IT.CEL.SETS.P2,mobile_subscriptions_per100
+BD,Bangladesh,2018,98.9289,IT.CEL.SETS.P2,mobile_subscriptions_per100
+BD,Bangladesh,2017,93.069,IT.CEL.SETS.P2,mobile_subscriptions_per100
+BD,Bangladesh,2016,84.5595,IT.CEL.SETS.P2,mobile_subscriptions_per100
+BD,Bangladesh,2015,82.4276,IT.CEL.SETS.P2,mobile_subscriptions_per100
+HK,"Hong Kong SAR, China",2023,319.494,IT.CEL.SETS.P2,mobile_subscriptions_per100
+HK,"Hong Kong SAR, China",2022,292.808,IT.CEL.SETS.P2,mobile_subscriptions_per100
+HK,"Hong Kong SAR, China",2021,319.852,IT.CEL.SETS.P2,mobile_subscriptions_per100
+HK,"Hong Kong SAR, China",2020,291.916,IT.CEL.SETS.P2,mobile_subscriptions_per100
+HK,"Hong Kong SAR, China",2019,286.619,IT.CEL.SETS.P2,mobile_subscriptions_per100
+HK,"Hong Kong SAR, China",2018,266.34,IT.CEL.SETS.P2,mobile_subscriptions_per100
+HK,"Hong Kong SAR, China",2017,247.079,IT.CEL.SETS.P2,mobile_subscriptions_per100
+HK,"Hong Kong SAR, China",2016,237.378,IT.CEL.SETS.P2,mobile_subscriptions_per100
+HK,"Hong Kong SAR, China",2015,227.037,IT.CEL.SETS.P2,mobile_subscriptions_per100
+ID,Indonesia,2023,125.238,IT.CEL.SETS.P2,mobile_subscriptions_per100
+ID,Indonesia,2022,122.873,IT.CEL.SETS.P2,mobile_subscriptions_per100
+ID,Indonesia,2021,132.199,IT.CEL.SETS.P2,mobile_subscriptions_per100
+ID,Indonesia,2020,129.404,IT.CEL.SETS.P2,mobile_subscriptions_per100
+ID,Indonesia,2019,125.244,IT.CEL.SETS.P2,mobile_subscriptions_per100
+ID,Indonesia,2018,118.33,IT.CEL.SETS.P2,mobile_subscriptions_per100
+ID,Indonesia,2017,162.783,IT.CEL.SETS.P2,mobile_subscriptions_per100
+ID,Indonesia,2016,145.704,IT.CEL.SETS.P2,mobile_subscriptions_per100
+ID,Indonesia,2015,129.469,IT.CEL.SETS.P2,mobile_subscriptions_per100
+IN,India,2023,80.5632,IT.CEL.SETS.P2,mobile_subscriptions_per100
+IN,India,2022,80.1818,IT.CEL.SETS.P2,mobile_subscriptions_per100
+IN,India,2021,81.604,IT.CEL.SETS.P2,mobile_subscriptions_per100
+IN,India,2020,82.254,IT.CEL.SETS.P2,mobile_subscriptions_per100
+IN,India,2019,82.8981,IT.CEL.SETS.P2,mobile_subscriptions_per100
+IN,India,2018,85.5501,IT.CEL.SETS.P2,mobile_subscriptions_per100
+IN,India,2017,85.9704,IT.CEL.SETS.P2,mobile_subscriptions_per100
+IN,India,2016,83.9178,IT.CEL.SETS.P2,mobile_subscriptions_per100
+IN,India,2015,75.3793,IT.CEL.SETS.P2,mobile_subscriptions_per100
+JP,Japan,2023,178.432,IT.CEL.SETS.P2,mobile_subscriptions_per100
+JP,Japan,2022,168.603,IT.CEL.SETS.P2,mobile_subscriptions_per100
+JP,Japan,2021,159.516,IT.CEL.SETS.P2,mobile_subscriptions_per100
+JP,Japan,2020,154.432,IT.CEL.SETS.P2,mobile_subscriptions_per100
+JP,Japan,2019,147.21,IT.CEL.SETS.P2,mobile_subscriptions_per100
+JP,Japan,2018,141.729,IT.CEL.SETS.P2,mobile_subscriptions_per100
+JP,Japan,2017,135.986,IT.CEL.SETS.P2,mobile_subscriptions_per100
+JP,Japan,2016,131.215,IT.CEL.SETS.P2,mobile_subscriptions_per100
+JP,Japan,2015,126.151,IT.CEL.SETS.P2,mobile_subscriptions_per100
+KR,"Korea, Rep.",2023,162.114,IT.CEL.SETS.P2,mobile_subscriptions_per100
+KR,"Korea, Rep.",2022,148.684,IT.CEL.SETS.P2,mobile_subscriptions_per100
+KR,"Korea, Rep.",2021,140.516,IT.CEL.SETS.P2,mobile_subscriptions_per100
+KR,"Korea, Rep.",2020,135.973,IT.CEL.SETS.P2,mobile_subscriptions_per100
+KR,"Korea, Rep.",2019,133.08,IT.CEL.SETS.P2,mobile_subscriptions_per100
+KR,"Korea, Rep.",2018,128.495,IT.CEL.SETS.P2,mobile_subscriptions_per100
+KR,"Korea, Rep.",2017,123.642,IT.CEL.SETS.P2,mobile_subscriptions_per100
+KR,"Korea, Rep.",2016,119.49,IT.CEL.SETS.P2,mobile_subscriptions_per100
+KR,"Korea, Rep.",2015,115.595,IT.CEL.SETS.P2,mobile_subscriptions_per100
+MY,Malaysia,2023,142.732,IT.CEL.SETS.P2,mobile_subscriptions_per100
+MY,Malaysia,2022,138.208,IT.CEL.SETS.P2,mobile_subscriptions_per100
+MY,Malaysia,2021,137.685,IT.CEL.SETS.P2,mobile_subscriptions_per100
+MY,Malaysia,2020,129.018,IT.CEL.SETS.P2,mobile_subscriptions_per100
+MY,Malaysia,2019,133.373,IT.CEL.SETS.P2,mobile_subscriptions_per100
+MY,Malaysia,2018,128.873,IT.CEL.SETS.P2,mobile_subscriptions_per100
+MY,Malaysia,2017,130.854,IT.CEL.SETS.P2,mobile_subscriptions_per100
+MY,Malaysia,2016,136.725,IT.CEL.SETS.P2,mobile_subscriptions_per100
+MY,Malaysia,2015,141.211,IT.CEL.SETS.P2,mobile_subscriptions_per100
+NZ,New Zealand,2023,126.855,IT.CEL.SETS.P2,mobile_subscriptions_per100
+NZ,New Zealand,2022,115.984,IT.CEL.SETS.P2,mobile_subscriptions_per100
+NZ,New Zealand,2021,114.455,IT.CEL.SETS.P2,mobile_subscriptions_per100
+NZ,New Zealand,2020,123.001,IT.CEL.SETS.P2,mobile_subscriptions_per100
+NZ,New Zealand,2019,120.475,IT.CEL.SETS.P2,mobile_subscriptions_per100
+NZ,New Zealand,2018,128.937,IT.CEL.SETS.P2,mobile_subscriptions_per100
+NZ,New Zealand,2017,132.98,IT.CEL.SETS.P2,mobile_subscriptions_per100
+NZ,New Zealand,2016,129.381,IT.CEL.SETS.P2,mobile_subscriptions_per100
+NZ,New Zealand,2015,121.369,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PK,Pakistan,2023,76.5398,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PK,Pakistan,2022,79.1051,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PK,Pakistan,2021,78.8012,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PK,Pakistan,2020,74.7332,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PK,Pakistan,2019,71.666,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PK,Pakistan,2018,67.8568,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PK,Pakistan,2017,64.7302,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PK,Pakistan,2016,62.0013,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PK,Pakistan,2015,57.9406,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PH,Philippines,2023,117.276,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PH,Philippines,2022,147.429,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PH,Philippines,2021,144.424,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PH,Philippines,2020,133.456,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PH,Philippines,2019,151.007,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PH,Philippines,2018,122.96,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PH,Philippines,2017,110.962,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PH,Philippines,2016,112.518,IT.CEL.SETS.P2,mobile_subscriptions_per100
+PH,Philippines,2015,111.893,IT.CEL.SETS.P2,mobile_subscriptions_per100
+SG,Singapore,2023,173.2,IT.CEL.SETS.P2,mobile_subscriptions_per100
+SG,Singapore,2022,173.005,IT.CEL.SETS.P2,mobile_subscriptions_per100
+SG,Singapore,2021,157.978,IT.CEL.SETS.P2,mobile_subscriptions_per100
+SG,Singapore,2020,150.259,IT.CEL.SETS.P2,mobile_subscriptions_per100
+SG,Singapore,2019,159.347,IT.CEL.SETS.P2,mobile_subscriptions_per100
+SG,Singapore,2018,152.074,IT.CEL.SETS.P2,mobile_subscriptions_per100
+SG,Singapore,2017,149.568,IT.CEL.SETS.P2,mobile_subscriptions_per100
+SG,Singapore,2016,151.682,IT.CEL.SETS.P2,mobile_subscriptions_per100
+SG,Singapore,2015,149.006,IT.CEL.SETS.P2,mobile_subscriptions_per100
+TH,Thailand,2023,168.643,IT.CEL.SETS.P2,mobile_subscriptions_per100
+TH,Thailand,2022,176.223,IT.CEL.SETS.P2,mobile_subscriptions_per100
+TH,Thailand,2021,168.485,IT.CEL.SETS.P2,mobile_subscriptions_per100
+TH,Thailand,2020,162.328,IT.CEL.SETS.P2,mobile_subscriptions_per100
+TH,Thailand,2019,181.222,IT.CEL.SETS.P2,mobile_subscriptions_per100
+TH,Thailand,2018,175.266,IT.CEL.SETS.P2,mobile_subscriptions_per100
+TH,Thailand,2017,170.784,IT.CEL.SETS.P2,mobile_subscriptions_per100
+TH,Thailand,2016,168.881,IT.CEL.SETS.P2,mobile_subscriptions_per100
+TH,Thailand,2015,145.933,IT.CEL.SETS.P2,mobile_subscriptions_per100
+VN,Viet Nam,2023,130.991,IT.CEL.SETS.P2,mobile_subscriptions_per100
+VN,Viet Nam,2022,137.852,IT.CEL.SETS.P2,mobile_subscriptions_per100
+VN,Viet Nam,2021,136.806,IT.CEL.SETS.P2,mobile_subscriptions_per100
+VN,Viet Nam,2020,141.656,IT.CEL.SETS.P2,mobile_subscriptions_per100
+VN,Viet Nam,2019,140.193,IT.CEL.SETS.P2,mobile_subscriptions_per100
+VN,Viet Nam,2018,146.138,IT.CEL.SETS.P2,mobile_subscriptions_per100
+VN,Viet Nam,2017,126.098,IT.CEL.SETS.P2,mobile_subscriptions_per100
+VN,Viet Nam,2016,128.298,IT.CEL.SETS.P2,mobile_subscriptions_per100
+VN,Viet Nam,2015,129.627,IT.CEL.SETS.P2,mobile_subscriptions_per100
+AU,Australia,2023,65058.3773146674,NY.GDP.PCAP.CD,gdp_per_capita_usd
+AU,Australia,2022,65169.5191118657,NY.GDP.PCAP.CD,gdp_per_capita_usd
+AU,Australia,2021,60758.9044397144,NY.GDP.PCAP.CD,gdp_per_capita_usd
+AU,Australia,2020,51983.4523666382,NY.GDP.PCAP.CD,gdp_per_capita_usd
+AU,Australia,2019,55194.7585097428,NY.GDP.PCAP.CD,gdp_per_capita_usd
+AU,Australia,2018,57410.1737346009,NY.GDP.PCAP.CD,gdp_per_capita_usd
+AU,Australia,2017,54117.547718609,NY.GDP.PCAP.CD,gdp_per_capita_usd
+AU,Australia,2016,50084.4440606385,NY.GDP.PCAP.CD,gdp_per_capita_usd
+AU,Australia,2015,56970.3613028094,NY.GDP.PCAP.CD,gdp_per_capita_usd
+BD,Bangladesh,2023,2551.01773827307,NY.GDP.PCAP.CD,gdp_per_capita_usd
+BD,Bangladesh,2022,2716.48592780431,NY.GDP.PCAP.CD,gdp_per_capita_usd
+BD,Bangladesh,2021,2482.84917843357,NY.GDP.PCAP.CD,gdp_per_capita_usd
+BD,Bangladesh,2020,2248.85078828233,NY.GDP.PCAP.CD,gdp_per_capita_usd
+BD,Bangladesh,2019,2129.79896954606,NY.GDP.PCAP.CD,gdp_per_capita_usd
+BD,Bangladesh,2018,1965.24372731467,NY.GDP.PCAP.CD,gdp_per_capita_usd
+BD,Bangladesh,2017,1811.08221668646,NY.GDP.PCAP.CD,gdp_per_capita_usd
+BD,Bangladesh,2016,1649.28380858601,NY.GDP.PCAP.CD,gdp_per_capita_usd
+BD,Bangladesh,2015,1224.38647668165,NY.GDP.PCAP.CD,gdp_per_capita_usd
+HK,"Hong Kong SAR, China",2023,50562.3633144379,NY.GDP.PCAP.CD,gdp_per_capita_usd
+HK,"Hong Kong SAR, China",2022,48825.8441873536,NY.GDP.PCAP.CD,gdp_per_capita_usd
+HK,"Hong Kong SAR, China",2021,49770.5642374739,NY.GDP.PCAP.CD,gdp_per_capita_usd
+HK,"Hong Kong SAR, China",2020,46109.2299946609,NY.GDP.PCAP.CD,gdp_per_capita_usd
+HK,"Hong Kong SAR, China",2019,48359.0011950597,NY.GDP.PCAP.CD,gdp_per_capita_usd
+HK,"Hong Kong SAR, China",2018,48537.5668888343,NY.GDP.PCAP.CD,gdp_per_capita_usd
+HK,"Hong Kong SAR, China",2017,46160.429791493,NY.GDP.PCAP.CD,gdp_per_capita_usd
+HK,"Hong Kong SAR, China",2016,43734.1980702999,NY.GDP.PCAP.CD,gdp_per_capita_usd
+HK,"Hong Kong SAR, China",2015,42432.1619740441,NY.GDP.PCAP.CD,gdp_per_capita_usd
+ID,Indonesia,2023,4876.30774512252,NY.GDP.PCAP.CD,gdp_per_capita_usd
+ID,Indonesia,2022,4730.83484836107,NY.GDP.PCAP.CD,gdp_per_capita_usd
+ID,Indonesia,2021,4287.17313995098,NY.GDP.PCAP.CD,gdp_per_capita_usd
+ID,Indonesia,2020,3853.70288774146,NY.GDP.PCAP.CD,gdp_per_capita_usd
+ID,Indonesia,2019,4106.94856160358,NY.GDP.PCAP.CD,gdp_per_capita_usd
+ID,Indonesia,2018,3860.95353090726,NY.GDP.PCAP.CD,gdp_per_capita_usd
+ID,Indonesia,2017,3798.88326174526,NY.GDP.PCAP.CD,gdp_per_capita_usd
+ID,Indonesia,2016,3521.46943457574,NY.GDP.PCAP.CD,gdp_per_capita_usd
+ID,Indonesia,2015,3288.22269725538,NY.GDP.PCAP.CD,gdp_per_capita_usd
+IN,India,2023,2530.12031278204,NY.GDP.PCAP.CD,gdp_per_capita_usd
+IN,India,2022,2347.44829434623,NY.GDP.PCAP.CD,gdp_per_capita_usd
+IN,India,2021,2239.61384367482,NY.GDP.PCAP.CD,gdp_per_capita_usd
+IN,India,2020,1907.04251637669,NY.GDP.PCAP.CD,gdp_per_capita_usd
+IN,India,2019,2041.42863698585,NY.GDP.PCAP.CD,gdp_per_capita_usd
+IN,India,2018,1966.25455171679,NY.GDP.PCAP.CD,gdp_per_capita_usd
+IN,India,2017,1950.10468280866,NY.GDP.PCAP.CD,gdp_per_capita_usd
+IN,India,2016,1707.50892912243,NY.GDP.PCAP.CD,gdp_per_capita_usd
+IN,India,2015,1583.99815907985,NY.GDP.PCAP.CD,gdp_per_capita_usd
+JP,Japan,2023,33836.1756271617,NY.GDP.PCAP.CD,gdp_per_capita_usd
+JP,Japan,2022,34065.6438962526,NY.GDP.PCAP.CD,gdp_per_capita_usd
+JP,Japan,2021,40094.5599795288,NY.GDP.PCAP.CD,gdp_per_capita_usd
+JP,Japan,2020,40028.7341726762,NY.GDP.PCAP.CD,gdp_per_capita_usd
+JP,Japan,2019,40415.9567649547,NY.GDP.PCAP.CD,gdp_per_capita_usd
+JP,Japan,2018,39751.1330982711,NY.GDP.PCAP.CD,gdp_per_capita_usd
+JP,Japan,2017,38834.0529341227,NY.GDP.PCAP.CD,gdp_per_capita_usd
+JP,Japan,2016,39375.4731620781,NY.GDP.PCAP.CD,gdp_per_capita_usd
+JP,Japan,2015,34960.6393843385,NY.GDP.PCAP.CD,gdp_per_capita_usd
+KR,"Korea, Rep.",2023,35674.095995632,NY.GDP.PCAP.CD,gdp_per_capita_usd
+KR,"Korea, Rep.",2022,34822.4048404971,NY.GDP.PCAP.CD,gdp_per_capita_usd
+KR,"Korea, Rep.",2021,37518.4635305697,NY.GDP.PCAP.CD,gdp_per_capita_usd
+KR,"Korea, Rep.",2020,33645.7719545073,NY.GDP.PCAP.CD,gdp_per_capita_usd
+KR,"Korea, Rep.",2019,33826.9443301597,NY.GDP.PCAP.CD,gdp_per_capita_usd
+KR,"Korea, Rep.",2018,35363.9508228687,NY.GDP.PCAP.CD,gdp_per_capita_usd
+KR,"Korea, Rep.",2017,33296.9845439195,NY.GDP.PCAP.CD,gdp_per_capita_usd
+KR,"Korea, Rep.",2016,30832.0628072516,NY.GDP.PCAP.CD,gdp_per_capita_usd
+KR,"Korea, Rep.",2015,30171.7906545222,NY.GDP.PCAP.CD,gdp_per_capita_usd
+MY,Malaysia,2023,11386.0395636528,NY.GDP.PCAP.CD,gdp_per_capita_usd
+MY,Malaysia,2022,11754.5678336248,NY.GDP.PCAP.CD,gdp_per_capita_usd
+MY,Malaysia,2021,10903.1037480772,NY.GDP.PCAP.CD,gdp_per_capita_usd
+MY,Malaysia,2020,9957.52626697613,NY.GDP.PCAP.CD,gdp_per_capita_usd
+MY,Malaysia,2019,10920.191763972,NY.GDP.PCAP.CD,gdp_per_capita_usd
+MY,Malaysia,2018,10901.8019954421,NY.GDP.PCAP.CD,gdp_per_capita_usd
+MY,Malaysia,2017,9862.54806612235,NY.GDP.PCAP.CD,gdp_per_capita_usd
+MY,Malaysia,2016,9476.53409809923,NY.GDP.PCAP.CD,gdp_per_capita_usd
+MY,Malaysia,2015,9648.6797937523,NY.GDP.PCAP.CD,gdp_per_capita_usd
+NZ,New Zealand,2023,49075.9562832927,NY.GDP.PCAP.CD,gdp_per_capita_usd
+NZ,New Zealand,2022,49099.7090423358,NY.GDP.PCAP.CD,gdp_per_capita_usd
+NZ,New Zealand,2021,49950.4251691316,NY.GDP.PCAP.CD,gdp_per_capita_usd
+NZ,New Zealand,2020,41997.7830324279,NY.GDP.PCAP.CD,gdp_per_capita_usd
+NZ,New Zealand,2019,42855.831861632,NY.GDP.PCAP.CD,gdp_per_capita_usd
+NZ,New Zealand,2018,43257.0769238879,NY.GDP.PCAP.CD,gdp_per_capita_usd
+NZ,New Zealand,2017,42950.3841711138,NY.GDP.PCAP.CD,gdp_per_capita_usd
+NZ,New Zealand,2016,40113.7195382428,NY.GDP.PCAP.CD,gdp_per_capita_usd
+NZ,New Zealand,2015,38665.3723018158,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PK,Pakistan,2023,1360.32417758419,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PK,Pakistan,2022,1538.3228133171,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PK,Pakistan,2021,1455.31922370186,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PK,Pakistan,2020,1278.39735206896,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PK,Pakistan,2019,1390.41690981745,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PK,Pakistan,2018,1569.33814626355,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PK,Pakistan,2017,1519.23459514248,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PK,Pakistan,2016,1424.69161195897,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PK,Pakistan,2015,1380.47020838317,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PH,Philippines,2023,3804.08274131097,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PH,Philippines,2022,3548.06930572116,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PH,Philippines,2021,3484.38593882819,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PH,Philippines,2020,3227.57910235199,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PH,Philippines,2019,3400.78949767074,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PH,Philippines,2018,3168.51036609727,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PH,Philippines,2017,3038.12124959289,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PH,Philippines,2016,2985.19564024046,NY.GDP.PCAP.CD,gdp_per_capita_usd
+PH,Philippines,2015,2909.85818010301,NY.GDP.PCAP.CD,gdp_per_capita_usd
+SG,Singapore,2023,85412.230345235,NY.GDP.PCAP.CD,gdp_per_capita_usd
+SG,Singapore,2022,90299.0694637269,NY.GDP.PCAP.CD,gdp_per_capita_usd
+SG,Singapore,2021,80056.1288247844,NY.GDP.PCAP.CD,gdp_per_capita_usd
+SG,Singapore,2020,61410.0792630788,NY.GDP.PCAP.CD,gdp_per_capita_usd
+SG,Singapore,2019,65952.0378959293,NY.GDP.PCAP.CD,gdp_per_capita_usd
+SG,Singapore,2018,66881.6067035265,NY.GDP.PCAP.CD,gdp_per_capita_usd
+SG,Singapore,2017,61236.251270627,NY.GDP.PCAP.CD,gdp_per_capita_usd
+SG,Singapore,2016,57005.5887176547,NY.GDP.PCAP.CD,gdp_per_capita_usd
+SG,Singapore,2015,55645.6068614606,NY.GDP.PCAP.CD,gdp_per_capita_usd
+TH,Thailand,2023,7195.10130919449,NY.GDP.PCAP.CD,gdp_per_capita_usd
+TH,Thailand,2022,6909.35281815827,NY.GDP.PCAP.CD,gdp_per_capita_usd
+TH,Thailand,2021,7057.20754802279,NY.GDP.PCAP.CD,gdp_per_capita_usd
+TH,Thailand,2020,6985.64393892574,NY.GDP.PCAP.CD,gdp_per_capita_usd
+TH,Thailand,2019,7605.69657797759,NY.GDP.PCAP.CD,gdp_per_capita_usd
+TH,Thailand,2018,7099.77650081458,NY.GDP.PCAP.CD,gdp_per_capita_usd
+TH,Thailand,2017,6413.09182530343,NY.GDP.PCAP.CD,gdp_per_capita_usd
+TH,Thailand,2016,5833.57715617098,NY.GDP.PCAP.CD,gdp_per_capita_usd
+TH,Thailand,2015,5688.85335397884,NY.GDP.PCAP.CD,gdp_per_capita_usd
+VN,Viet Nam,2023,4323.35031982451,NY.GDP.PCAP.CD,gdp_per_capita_usd
+VN,Viet Nam,2022,4147.69777213621,NY.GDP.PCAP.CD,gdp_per_capita_usd
+VN,Viet Nam,2021,3704.1935590038,NY.GDP.PCAP.CD,gdp_per_capita_usd
+VN,Viet Nam,2020,3534.03953482647,NY.GDP.PCAP.CD,gdp_per_capita_usd
+VN,Viet Nam,2019,3440.90025375434,NY.GDP.PCAP.CD,gdp_per_capita_usd
+VN,Viet Nam,2018,3222.31003125366,NY.GDP.PCAP.CD,gdp_per_capita_usd
+VN,Viet Nam,2017,2956.10992127753,NY.GDP.PCAP.CD,gdp_per_capita_usd
+VN,Viet Nam,2016,2735.0604380416,NY.GDP.PCAP.CD,gdp_per_capita_usd
+VN,Viet Nam,2015,2577.56885340113,NY.GDP.PCAP.CD,gdp_per_capita_usd
+AU,Australia,2023,26659922.0,SP.POP.TOTL,population_total
+AU,Australia,2022,26018721.0,SP.POP.TOTL,population_total
+AU,Australia,2021,25685412.0,SP.POP.TOTL,population_total
+AU,Australia,2020,25649248.0,SP.POP.TOTL,population_total
+AU,Australia,2019,25334826.0,SP.POP.TOTL,population_total
+AU,Australia,2018,24963258.0,SP.POP.TOTL,population_total
+AU,Australia,2017,24592588.0,SP.POP.TOTL,population_total
+AU,Australia,2016,24190907.0,SP.POP.TOTL,population_total
+AU,Australia,2015,23815995.0,SP.POP.TOTL,population_total
+BD,Bangladesh,2023,171466990.0,SP.POP.TOTL,population_total
+BD,Bangladesh,2022,169384897.0,SP.POP.TOTL,population_total
+BD,Bangladesh,2021,167658854.0,SP.POP.TOTL,population_total
+BD,Bangladesh,2020,166298024.0,SP.POP.TOTL,population_total
+BD,Bangladesh,2019,164913055.0,SP.POP.TOTL,population_total
+BD,Bangladesh,2018,163523103.0,SP.POP.TOTL,population_total
+BD,Bangladesh,2017,162186147.0,SP.POP.TOTL,population_total
+BD,Bangladesh,2016,160811932.0,SP.POP.TOTL,population_total
+BD,Bangladesh,2015,159383179.0,SP.POP.TOTL,population_total
+HK,"Hong Kong SAR, China",2023,7536100.0,SP.POP.TOTL,population_total
+HK,"Hong Kong SAR, China",2022,7346100.0,SP.POP.TOTL,population_total
+HK,"Hong Kong SAR, China",2021,7413100.0,SP.POP.TOTL,population_total
+HK,"Hong Kong SAR, China",2020,7481000.0,SP.POP.TOTL,population_total
+HK,"Hong Kong SAR, China",2019,7507900.0,SP.POP.TOTL,population_total
+HK,"Hong Kong SAR, China",2018,7452600.0,SP.POP.TOTL,population_total
+HK,"Hong Kong SAR, China",2017,7393200.0,SP.POP.TOTL,population_total
+HK,"Hong Kong SAR, China",2016,7336600.0,SP.POP.TOTL,population_total
+HK,"Hong Kong SAR, China",2015,7291300.0,SP.POP.TOTL,population_total
+ID,Indonesia,2023,281190067.0,SP.POP.TOTL,population_total
+ID,Indonesia,2022,278830529.0,SP.POP.TOTL,population_total
+ID,Indonesia,2021,276758053.0,SP.POP.TOTL,population_total
+ID,Indonesia,2020,274814866.0,SP.POP.TOTL,population_total
+ID,Indonesia,2019,272489381.0,SP.POP.TOTL,population_total
+ID,Indonesia,2018,269951846.0,SP.POP.TOTL,population_total
+ID,Indonesia,2017,267346658.0,SP.POP.TOTL,population_total
+ID,Indonesia,2016,264627418.0,SP.POP.TOTL,population_total
+ID,Indonesia,2015,261799249.0,SP.POP.TOTL,population_total
+IN,India,2023,1438069596.0,SP.POP.TOTL,population_total
+IN,India,2022,1425423212.0,SP.POP.TOTL,population_total
+IN,India,2021,1414203896.0,SP.POP.TOTL,population_total
+IN,India,2020,1402617695.0,SP.POP.TOTL,population_total
+IN,India,2019,1389030312.0,SP.POP.TOTL,population_total
+IN,India,2018,1374659064.0,SP.POP.TOTL,population_total
+IN,India,2017,1359657400.0,SP.POP.TOTL,population_total
+IN,India,2016,1343944296.0,SP.POP.TOTL,population_total
+IN,India,2015,1328024498.0,SP.POP.TOTL,population_total
+JP,Japan,2023,124516650.0,SP.POP.TOTL,population_total
+JP,Japan,2022,125124989.0,SP.POP.TOTL,population_total
+JP,Japan,2021,125681593.0,SP.POP.TOTL,population_total
+JP,Japan,2020,126261000.0,SP.POP.TOTL,population_total
+JP,Japan,2019,126633000.0,SP.POP.TOTL,population_total
+JP,Japan,2018,126811000.0,SP.POP.TOTL,population_total
+JP,Japan,2017,126972000.0,SP.POP.TOTL,population_total
+JP,Japan,2016,127076000.0,SP.POP.TOTL,population_total
+JP,Japan,2015,127141000.0,SP.POP.TOTL,population_total
+KR,"Korea, Rep.",2023,51712619.0,SP.POP.TOTL,population_total
+KR,"Korea, Rep.",2022,51672569.0,SP.POP.TOTL,population_total
+KR,"Korea, Rep.",2021,51769539.0,SP.POP.TOTL,population_total
+KR,"Korea, Rep.",2020,51836239.0,SP.POP.TOTL,population_total
+KR,"Korea, Rep.",2019,51764822.0,SP.POP.TOTL,population_total
+KR,"Korea, Rep.",2018,51585058.0,SP.POP.TOTL,population_total
+KR,"Korea, Rep.",2017,51361911.0,SP.POP.TOTL,population_total
+KR,"Korea, Rep.",2016,51217803.0,SP.POP.TOTL,population_total
+KR,"Korea, Rep.",2015,51014947.0,SP.POP.TOTL,population_total
+MY,Malaysia,2023,35126298.0,SP.POP.TOTL,population_total
+MY,Malaysia,2022,34695493.0,SP.POP.TOTL,population_total
+MY,Malaysia,2021,34282399.0,SP.POP.TOTL,population_total
+MY,Malaysia,2020,33889558.0,SP.POP.TOTL,population_total
+MY,Malaysia,2019,33440596.0,SP.POP.TOTL,population_total
+MY,Malaysia,2018,32910967.0,SP.POP.TOTL,population_total
+MY,Malaysia,2017,32355644.0,SP.POP.TOTL,population_total
+MY,Malaysia,2016,31789685.0,SP.POP.TOTL,population_total
+MY,Malaysia,2015,31232798.0,SP.POP.TOTL,population_total
+NZ,New Zealand,2023,5200000.0,SP.POP.TOTL,population_total
+NZ,New Zealand,2022,5081700.0,SP.POP.TOTL,population_total
+NZ,New Zealand,2021,5084600.0,SP.POP.TOTL,population_total
+NZ,New Zealand,2020,5072400.0,SP.POP.TOTL,population_total
+NZ,New Zealand,2019,4970300.0,SP.POP.TOTL,population_total
+NZ,New Zealand,2018,4900600.0,SP.POP.TOTL,population_total
+NZ,New Zealand,2017,4813600.0,SP.POP.TOTL,population_total
+NZ,New Zealand,2016,4714100.0,SP.POP.TOTL,population_total
+NZ,New Zealand,2015,4609400.0,SP.POP.TOTL,population_total
+PK,Pakistan,2023,247504495.0,SP.POP.TOTL,population_total
+PK,Pakistan,2022,243700667.0,SP.POP.TOTL,population_total
+PK,Pakistan,2021,239477801.0,SP.POP.TOTL,population_total
+PK,Pakistan,2020,235001746.0,SP.POP.TOTL,population_total
+PK,Pakistan,2019,230800899.0,SP.POP.TOTL,population_total
+PK,Pakistan,2018,226928892.0,SP.POP.TOTL,population_total
+PK,Pakistan,2017,223273967.0,SP.POP.TOTL,population_total
+PK,Pakistan,2016,220138869.0,SP.POP.TOTL,population_total
+PK,Pakistan,2015,217290883.0,SP.POP.TOTL,population_total
+PH,Philippines,2023,114891199.0,SP.POP.TOTL,population_total
+PH,Philippines,2022,113964338.0,SP.POP.TOTL,population_total
+PH,Philippines,2021,113100950.0,SP.POP.TOTL,population_total
+PH,Philippines,2020,112081264.0,SP.POP.TOTL,population_total
+PH,Philippines,2019,110804683.0,SP.POP.TOTL,population_total
+PH,Philippines,2018,109465287.0,SP.POP.TOTL,population_total
+PH,Philippines,2017,108119693.0,SP.POP.TOTL,population_total
+PH,Philippines,2016,106735719.0,SP.POP.TOTL,population_total
+PH,Philippines,2015,105312992.0,SP.POP.TOTL,population_total
+SG,Singapore,2023,5917648.0,SP.POP.TOTL,population_total
+SG,Singapore,2022,5637022.0,SP.POP.TOTL,population_total
+SG,Singapore,2021,5453566.0,SP.POP.TOTL,population_total
+SG,Singapore,2020,5685807.0,SP.POP.TOTL,population_total
+SG,Singapore,2019,5703569.0,SP.POP.TOTL,population_total
+SG,Singapore,2018,5638676.0,SP.POP.TOTL,population_total
+SG,Singapore,2017,5612253.0,SP.POP.TOTL,population_total
+SG,Singapore,2016,5607283.0,SP.POP.TOTL,population_total
+SG,Singapore,2015,5535002.0,SP.POP.TOTL,population_total
+TH,Thailand,2023,71702435.0,SP.POP.TOTL,population_total
+TH,Thailand,2022,71735329.0,SP.POP.TOTL,population_total
+TH,Thailand,2021,71727332.0,SP.POP.TOTL,population_total
+TH,Thailand,2020,71641484.0,SP.POP.TOTL,population_total
+TH,Thailand,2019,71522271.0,SP.POP.TOTL,population_total
+TH,Thailand,2018,71376079.0,SP.POP.TOTL,population_total
+TH,Thailand,2017,71160187.0,SP.POP.TOTL,population_total
+TH,Thailand,2016,70859841.0,SP.POP.TOTL,population_total
+TH,Thailand,2015,70540795.0,SP.POP.TOTL,population_total
+VN,Viet Nam,2023,100352192.0,SP.POP.TOTL,population_total
+VN,Viet Nam,2022,99680655.0,SP.POP.TOTL,population_total
+VN,Viet Nam,2021,98935098.0,SP.POP.TOTL,population_total
+VN,Viet Nam,2020,98079191.0,SP.POP.TOTL,population_total
+VN,Viet Nam,2019,97173776.0,SP.POP.TOTL,population_total
+VN,Viet Nam,2018,96237319.0,SP.POP.TOTL,population_total
+VN,Viet Nam,2017,95176977.0,SP.POP.TOTL,population_total
+VN,Viet Nam,2016,94000117.0,SP.POP.TOTL,population_total
+VN,Viet Nam,2015,92823254.0,SP.POP.TOTL,population_total
+AU,Australia,2023,1734451264655.6,NY.GDP.MKTP.CD,gdp_total_usd
+AU,Australia,2022,1695627535475.8,NY.GDP.MKTP.CD,gdp_total_usd
+AU,Australia,2021,1560617493202.69,NY.GDP.MKTP.CD,gdp_total_usd
+AU,Australia,2020,1333336461648.09,NY.GDP.MKTP.CD,gdp_total_usd
+AU,Australia,2019,1398349602956.35,NY.GDP.MKTP.CD,gdp_total_usd
+AU,Australia,2018,1433144978761.67,NY.GDP.MKTP.CD,gdp_total_usd
+AU,Australia,2017,1330890554614.09,NY.GDP.MKTP.CD,gdp_total_usd
+AU,Australia,2016,1211588128417.61,NY.GDP.MKTP.CD,gdp_total_usd
+AU,Australia,2015,1356805839935.9,NY.GDP.MKTP.CD,gdp_total_usd
+BD,Bangladesh,2023,437415333018.291,NY.GDP.MKTP.CD,gdp_total_usd
+BD,Bangladesh,2022,460131689083.083,NY.GDP.MKTP.CD,gdp_total_usd
+BD,Bangladesh,2021,416271647911.014,NY.GDP.MKTP.CD,gdp_total_usd
+BD,Bangladesh,2020,373979442362.193,NY.GDP.MKTP.CD,gdp_total_usd
+BD,Bangladesh,2019,351231654603.692,NY.GDP.MKTP.CD,gdp_total_usd
+BD,Bangladesh,2018,321362752441.78,NY.GDP.MKTP.CD,gdp_total_usd
+BD,Bangladesh,2017,293732446624.596,NY.GDP.MKTP.CD,gdp_total_usd
+BD,Bangladesh,2016,265224515675.034,NY.GDP.MKTP.CD,gdp_total_usd
+BD,Bangladesh,2015,195146608978.131,NY.GDP.MKTP.CD,gdp_total_usd
+HK,"Hong Kong SAR, China",2023,381043026173.935,NY.GDP.MKTP.CD,gdp_total_usd
+HK,"Hong Kong SAR, China",2022,358679533984.718,NY.GDP.MKTP.CD,gdp_total_usd
+HK,"Hong Kong SAR, China",2021,368954169748.818,NY.GDP.MKTP.CD,gdp_total_usd
+HK,"Hong Kong SAR, China",2020,344943149590.058,NY.GDP.MKTP.CD,gdp_total_usd
+HK,"Hong Kong SAR, China",2019,363074545072.389,NY.GDP.MKTP.CD,gdp_total_usd
+HK,"Hong Kong SAR, China",2018,361731070995.726,NY.GDP.MKTP.CD,gdp_total_usd
+HK,"Hong Kong SAR, China",2017,341273289534.466,NY.GDP.MKTP.CD,gdp_total_usd
+HK,"Hong Kong SAR, China",2016,320860317562.562,NY.GDP.MKTP.CD,gdp_total_usd
+HK,"Hong Kong SAR, China",2015,309385622601.348,NY.GDP.MKTP.CD,gdp_total_usd
+ID,Indonesia,2023,1371169301563.62,NY.GDP.MKTP.CD,gdp_total_usd
+ID,Indonesia,2022,1319101183380.15,NY.GDP.MKTP.CD,gdp_total_usd
+ID,Indonesia,2021,1186509691086.73,NY.GDP.MKTP.CD,gdp_total_usd
+ID,Indonesia,2020,1059054842698.48,NY.GDP.MKTP.CD,gdp_total_usd
+ID,Indonesia,2019,1119099871350.2,NY.GDP.MKTP.CD,gdp_total_usd
+ID,Indonesia,2018,1042271532988.63,NY.GDP.MKTP.CD,gdp_total_usd
+ID,Indonesia,2017,1015618744159.73,NY.GDP.MKTP.CD,gdp_total_usd
+ID,Indonesia,2016,931877364037.698,NY.GDP.MKTP.CD,gdp_total_usd
+ID,Indonesia,2015,860854232686.214,NY.GDP.MKTP.CD,gdp_total_usd
+IN,India,2023,3638489096033.86,NY.GDP.MKTP.CD,gdp_total_usd
+IN,India,2022,3346107287730.93,NY.GDP.MKTP.CD,gdp_total_usd
+IN,India,2021,3167270623260.47,NY.GDP.MKTP.CD,gdp_total_usd
+IN,India,2020,2674851578587.27,NY.GDP.MKTP.CD,gdp_total_usd
+IN,India,2019,2835606256558.19,NY.GDP.MKTP.CD,gdp_total_usd
+IN,India,2018,2702929641648.74,NY.GDP.MKTP.CD,gdp_total_usd
+IN,India,2017,2651474262755.45,NY.GDP.MKTP.CD,gdp_total_usd
+IN,India,2016,2294796885663.16,NY.GDP.MKTP.CD,gdp_total_usd
+IN,India,2015,2103588360044.94,NY.GDP.MKTP.CD,gdp_total_usd
+JP,Japan,2023,4213167237905.83,NY.GDP.MKTP.CD,gdp_total_usd
+JP,Japan,2022,4262463317796.53,NY.GDP.MKTP.CD,gdp_total_usd
+JP,Japan,2021,5039148168861.22,NY.GDP.MKTP.CD,gdp_total_usd
+JP,Japan,2020,5054068005376.28,NY.GDP.MKTP.CD,gdp_total_usd
+JP,Japan,2019,5117993853016.51,NY.GDP.MKTP.CD,gdp_total_usd
+JP,Japan,2018,5040880939324.86,NY.GDP.MKTP.CD,gdp_total_usd
+JP,Japan,2017,4930837369151.42,NY.GDP.MKTP.CD,gdp_total_usd
+JP,Japan,2016,5003677627544.24,NY.GDP.MKTP.CD,gdp_total_usd
+JP,Japan,2015,4444930651964.18,NY.GDP.MKTP.CD,gdp_total_usd
+KR,"Korea, Rep.",2023,1844800934391.54,NY.GDP.MKTP.CD,gdp_total_usd
+KR,"Korea, Rep.",2022,1799363116866.52,NY.GDP.MKTP.CD,gdp_total_usd
+KR,"Korea, Rep.",2021,1942313560965.9,NY.GDP.MKTP.CD,gdp_total_usd
+KR,"Korea, Rep.",2020,1744070276373.34,NY.GDP.MKTP.CD,gdp_total_usd
+KR,"Korea, Rep.",2019,1751045752054.63,NY.GDP.MKTP.CD,gdp_total_usd
+KR,"Korea, Rep.",2018,1824251454306.83,NY.GDP.MKTP.CD,gdp_total_usd
+KR,"Korea, Rep.",2017,1710196756713.17,NY.GDP.MKTP.CD,gdp_total_usd
+KR,"Korea, Rep.",2016,1579150518945.44,NY.GDP.MKTP.CD,gdp_total_usd
+KR,"Korea, Rep.",2015,1539212301135.55,NY.GDP.MKTP.CD,gdp_total_usd
+MY,Malaysia,2023,399949418752.657,NY.GDP.MKTP.CD,gdp_total_usd
+MY,Malaysia,2022,407830525989.553,NY.GDP.MKTP.CD,gdp_total_usd
+MY,Malaysia,2021,373784553029.978,NY.GDP.MKTP.CD,gdp_total_usd
+MY,Malaysia,2020,337456163961.211,NY.GDP.MKTP.CD,gdp_total_usd
+MY,Malaysia,2019,365177721021.516,NY.GDP.MKTP.CD,gdp_total_usd
+MY,Malaysia,2018,358788845712.53,NY.GDP.MKTP.CD,gdp_total_usd
+MY,Malaysia,2017,319109094160.343,NY.GDP.MKTP.CD,gdp_total_usd
+MY,Malaysia,2016,301256033870.334,NY.GDP.MKTP.CD,gdp_total_usd
+MY,Malaysia,2015,301355266964.947,NY.GDP.MKTP.CD,gdp_total_usd
+NZ,New Zealand,2023,255194972673.122,NY.GDP.MKTP.CD,gdp_total_usd
+NZ,New Zealand,2022,249509991440.438,NY.GDP.MKTP.CD,gdp_total_usd
+NZ,New Zealand,2021,253977931814.967,NY.GDP.MKTP.CD,gdp_total_usd
+NZ,New Zealand,2020,213029554653.687,NY.GDP.MKTP.CD,gdp_total_usd
+NZ,New Zealand,2019,213006341101.869,NY.GDP.MKTP.CD,gdp_total_usd
+NZ,New Zealand,2018,211985631173.205,NY.GDP.MKTP.CD,gdp_total_usd
+NZ,New Zealand,2017,206745969246.073,NY.GDP.MKTP.CD,gdp_total_usd
+NZ,New Zealand,2016,189100085275.23,NY.GDP.MKTP.CD,gdp_total_usd
+NZ,New Zealand,2015,178224167087.99,NY.GDP.MKTP.CD,gdp_total_usd
+PK,Pakistan,2023,336686348609.266,NY.GDP.MKTP.CD,gdp_total_usd
+PK,Pakistan,2022,374890295666.694,NY.GDP.MKTP.CD,gdp_total_usd
+PK,Pakistan,2021,348516647445.148,NY.GDP.MKTP.CD,gdp_total_usd
+PK,Pakistan,2020,300425609817.981,NY.GDP.MKTP.CD,gdp_total_usd
+PK,Pakistan,2019,320909472770.669,NY.GDP.MKTP.CD,gdp_total_usd
+PK,Pakistan,2018,356128166704.921,NY.GDP.MKTP.CD,gdp_total_usd
+PK,Pakistan,2017,339205534861.1,NY.GDP.MKTP.CD,gdp_total_usd
+PK,Pakistan,2016,313630000130.435,NY.GDP.MKTP.CD,gdp_total_usd
+PK,Pakistan,2015,299963590534.773,NY.GDP.MKTP.CD,gdp_total_usd
+PH,Philippines,2023,437055627244.424,NY.GDP.MKTP.CD,gdp_total_usd
+PH,Philippines,2022,404353369604.631,NY.GDP.MKTP.CD,gdp_total_usd
+PH,Philippines,2021,394087359848.11,NY.GDP.MKTP.CD,gdp_total_usd
+PH,Philippines,2020,361751145451.597,NY.GDP.MKTP.CD,gdp_total_usd
+PH,Philippines,2019,376823402239.136,NY.GDP.MKTP.CD,gdp_total_usd
+PH,Philippines,2018,346841896587.313,NY.GDP.MKTP.CD,gdp_total_usd
+PH,Philippines,2017,328480736802.76,NY.GDP.MKTP.CD,gdp_total_usd
+PH,Philippines,2016,318627003016.731,NY.GDP.MKTP.CD,gdp_total_usd
+PH,Philippines,2015,306445871242.322,NY.GDP.MKTP.CD,gdp_total_usd
+SG,Singapore,2023,505439514078.019,NY.GDP.MKTP.CD,gdp_total_usd
+SG,Singapore,2022,509017841146.557,NY.GDP.MKTP.CD,gdp_total_usd
+SG,Singapore,2021,436591382250.464,NY.GDP.MKTP.CD,gdp_total_usd
+SG,Singapore,2020,349165858544.568,NY.GDP.MKTP.CD,gdp_total_usd
+SG,Singapore,2019,376161998830.048,NY.GDP.MKTP.CD,gdp_total_usd
+SG,Singapore,2018,377123710560.614,NY.GDP.MKTP.CD,gdp_total_usd
+SG,Singapore,2017,343673334902.33,NY.GDP.MKTP.CD,gdp_total_usd
+SG,Singapore,2016,319646468521.497,NY.GDP.MKTP.CD,gdp_total_usd
+SG,Singapore,2015,307998545269.398,NY.GDP.MKTP.CD,gdp_total_usd
+TH,Thailand,2023,515906283940.933,NY.GDP.MKTP.CD,gdp_total_usd
+TH,Thailand,2022,495644697587.661,NY.GDP.MKTP.CD,gdp_total_usd
+TH,Thailand,2021,506194668789.937,NY.GDP.MKTP.CD,gdp_total_usd
+TH,Thailand,2020,500461898480.246,NY.GDP.MKTP.CD,gdp_total_usd
+TH,Thailand,2019,543976691793.886,NY.GDP.MKTP.CD,gdp_total_usd
+TH,Thailand,2018,506754208404.485,NY.GDP.MKTP.CD,gdp_total_usd
+TH,Thailand,2017,456356813536.764,NY.GDP.MKTP.CD,gdp_total_usd
+TH,Thailand,2016,413366349747.508,NY.GDP.MKTP.CD,gdp_total_usd
+TH,Thailand,2015,401296238228.084,NY.GDP.MKTP.CD,gdp_total_usd
+VN,Viet Nam,2023,433857681378.291,NY.GDP.MKTP.CD,gdp_total_usd
+VN,Viet Nam,2022,413445230668.578,NY.GDP.MKTP.CD,gdp_total_usd
+VN,Viet Nam,2021,366474752771.009,NY.GDP.MKTP.CD,gdp_total_usd
+VN,Viet Nam,2020,346615738537.796,NY.GDP.MKTP.CD,gdp_total_usd
+VN,Viet Nam,2019,334365270496.667,NY.GDP.MKTP.CD,gdp_total_usd
+VN,Viet Nam,2018,310106478394.659,NY.GDP.MKTP.CD,gdp_total_usd
+VN,Viet Nam,2017,281353605986.903,NY.GDP.MKTP.CD,gdp_total_usd
+VN,Viet Nam,2016,257096001177.982,NY.GDP.MKTP.CD,gdp_total_usd
+VN,Viet Nam,2015,239258328381.741,NY.GDP.MKTP.CD,gdp_total_usd
+AU,Australia,2023,36.6047,IT.NET.BBND.P2,broadband_per100
+AU,Australia,2022,36.3933,IT.NET.BBND.P2,broadband_per100
+AU,Australia,2021,35.836,IT.NET.BBND.P2,broadband_per100
+AU,Australia,2020,35.3468,IT.NET.BBND.P2,broadband_per100
+AU,Australia,2019,34.5434,IT.NET.BBND.P2,broadband_per100
+AU,Australia,2018,33.5486,IT.NET.BBND.P2,broadband_per100
+AU,Australia,2017,32.0326,IT.NET.BBND.P2,broadband_per100
+AU,Australia,2016,30.3083,IT.NET.BBND.P2,broadband_per100
+AU,Australia,2015,28.5118,IT.NET.BBND.P2,broadband_per100
+BD,Bangladesh,2023,7.89246,IT.NET.BBND.P2,broadband_per100
+BD,Bangladesh,2022,7.1702,IT.NET.BBND.P2,broadband_per100
+BD,Bangladesh,2021,6.64247,IT.NET.BBND.P2,broadband_per100
+BD,Bangladesh,2020,6.04506,IT.NET.BBND.P2,broadband_per100
+BD,Bangladesh,2019,4.90289,IT.NET.BBND.P2,broadband_per100
+BD,Bangladesh,2018,4.92462,IT.NET.BBND.P2,broadband_per100
+BD,Bangladesh,2017,4.50131,IT.NET.BBND.P2,broadband_per100
+BD,Bangladesh,2016,4.09944,IT.NET.BBND.P2,broadband_per100
+BD,Bangladesh,2015,3.06992,IT.NET.BBND.P2,broadband_per100
+HK,"Hong Kong SAR, China",2023,39.884,IT.NET.BBND.P2,broadband_per100
+HK,"Hong Kong SAR, China",2022,39.9518,IT.NET.BBND.P2,broadband_per100
+HK,"Hong Kong SAR, China",2021,39.2189,IT.NET.BBND.P2,broadband_per100
+HK,"Hong Kong SAR, China",2020,38.5246,IT.NET.BBND.P2,broadband_per100
+HK,"Hong Kong SAR, China",2019,37.4681,IT.NET.BBND.P2,broadband_per100
+HK,"Hong Kong SAR, China",2018,36.3353,IT.NET.BBND.P2,broadband_per100
+HK,"Hong Kong SAR, China",2017,35.7032,IT.NET.BBND.P2,broadband_per100
+HK,"Hong Kong SAR, China",2016,35.4485,IT.NET.BBND.P2,broadband_per100
+HK,"Hong Kong SAR, China",2015,31.8722,IT.NET.BBND.P2,broadband_per100
+ID,Indonesia,2023,4.81664,IT.NET.BBND.P2,broadband_per100
+ID,Indonesia,2022,4.82152,IT.NET.BBND.P2,broadband_per100
+ID,Indonesia,2021,4.48746,IT.NET.BBND.P2,broadband_per100
+ID,Indonesia,2020,3.92994,IT.NET.BBND.P2,broadband_per100
+ID,Indonesia,2019,3.77423,IT.NET.BBND.P2,broadband_per100
+ID,Indonesia,2018,3.2873,IT.NET.BBND.P2,broadband_per100
+ID,Indonesia,2017,2.32504,IT.NET.BBND.P2,broadband_per100
+ID,Indonesia,2016,1.97538,IT.NET.BBND.P2,broadband_per100
+ID,Indonesia,2015,1.52139,IT.NET.BBND.P2,broadband_per100
+IN,India,2023,2.74535,IT.NET.BBND.P2,broadband_per100
+IN,India,2022,2.35232,IT.NET.BBND.P2,broadband_per100
+IN,India,2021,1.9488,IT.NET.BBND.P2,broadband_per100
+IN,India,2020,1.63623,IT.NET.BBND.P2,broadband_per100
+IN,India,2019,1.37913,IT.NET.BBND.P2,broadband_per100
+IN,India,2018,1.32178,IT.NET.BBND.P2,broadband_per100
+IN,India,2017,1.31327,IT.NET.BBND.P2,broadband_per100
+IN,India,2016,1.38795,IT.NET.BBND.P2,broadband_per100
+IN,India,2015,1.27579,IT.NET.BBND.P2,broadband_per100
+JP,Japan,2023,38.6312,IT.NET.BBND.P2,broadband_per100
+JP,Japan,2022,36.8414,IT.NET.BBND.P2,broadband_per100
+JP,Japan,2021,35.9392,IT.NET.BBND.P2,broadband_per100
+JP,Japan,2020,34.8371,IT.NET.BBND.P2,broadband_per100
+JP,Japan,2019,33.5459,IT.NET.BBND.P2,broadband_per100
+JP,Japan,2018,32.6965,IT.NET.BBND.P2,broadband_per100
+JP,Japan,2017,31.8991,IT.NET.BBND.P2,broadband_per100
+JP,Japan,2016,31.3036,IT.NET.BBND.P2,broadband_per100
+JP,Japan,2015,30.542,IT.NET.BBND.P2,broadband_per100
+KR,"Korea, Rep.",2023,46.5676,IT.NET.BBND.P2,broadband_per100
+KR,"Korea, Rep.",2022,45.4542,IT.NET.BBND.P2,broadband_per100
+KR,"Korea, Rep.",2021,44.2526,IT.NET.BBND.P2,broadband_per100
+KR,"Korea, Rep.",2020,43.0541,IT.NET.BBND.P2,broadband_per100
+KR,"Korea, Rep.",2019,42.0374,IT.NET.BBND.P2,broadband_per100
+KR,"Korea, Rep.",2018,41.219,IT.NET.BBND.P2,broadband_per100
+KR,"Korea, Rep.",2017,41.1681,IT.NET.BBND.P2,broadband_per100
+KR,"Korea, Rep.",2016,40.0712,IT.NET.BBND.P2,broadband_per100
+KR,"Korea, Rep.",2015,39.276,IT.NET.BBND.P2,broadband_per100
+MY,Malaysia,2023,13.0287,IT.NET.BBND.P2,broadband_per100
+MY,Malaysia,2022,12.1754,IT.NET.BBND.P2,broadband_per100
+MY,Malaysia,2021,10.8922,IT.NET.BBND.P2,broadband_per100
+MY,Malaysia,2020,9.91102,IT.NET.BBND.P2,broadband_per100
+MY,Malaysia,2019,8.86497,IT.NET.BBND.P2,broadband_per100
+MY,Malaysia,2018,8.1918,IT.NET.BBND.P2,broadband_per100
+MY,Malaysia,2017,8.30705,IT.NET.BBND.P2,broadband_per100
+MY,Malaysia,2016,8.55246,IT.NET.BBND.P2,broadband_per100
+MY,Malaysia,2015,9.80956,IT.NET.BBND.P2,broadband_per100
+NZ,New Zealand,2023,37.8531,IT.NET.BBND.P2,broadband_per100
+NZ,New Zealand,2022,36.3045,IT.NET.BBND.P2,broadband_per100
+NZ,New Zealand,2021,35.2628,IT.NET.BBND.P2,broadband_per100
+NZ,New Zealand,2020,34.813,IT.NET.BBND.P2,broadband_per100
+NZ,New Zealand,2019,34.0228,IT.NET.BBND.P2,broadband_per100
+NZ,New Zealand,2018,33.6194,IT.NET.BBND.P2,broadband_per100
+NZ,New Zealand,2017,32.8918,IT.NET.BBND.P2,broadband_per100
+NZ,New Zealand,2016,32.4618,IT.NET.BBND.P2,broadband_per100
+NZ,New Zealand,2015,31.4454,IT.NET.BBND.P2,broadband_per100
+PK,Pakistan,2023,1.35622,IT.NET.BBND.P2,broadband_per100
+PK,Pakistan,2022,1.28372,IT.NET.BBND.P2,broadband_per100
+PK,Pakistan,2021,1.23144,IT.NET.BBND.P2,broadband_per100
+PK,Pakistan,2020,1.03954,IT.NET.BBND.P2,broadband_per100
+PK,Pakistan,2019,0.881514,IT.NET.BBND.P2,broadband_per100
+PK,Pakistan,2018,0.952871,IT.NET.BBND.P2,broadband_per100
+PK,Pakistan,2017,1.03819,IT.NET.BBND.P2,broadband_per100
+PK,Pakistan,2016,1.13035,IT.NET.BBND.P2,broadband_per100
+PK,Pakistan,2015,0.825253,IT.NET.BBND.P2,broadband_per100
+PH,Philippines,2023,6.53931,IT.NET.BBND.P2,broadband_per100
+PH,Philippines,2022,7.63947,IT.NET.BBND.P2,broadband_per100
+PH,Philippines,2021,8.50898,IT.NET.BBND.P2,broadband_per100
+PH,Philippines,2020,7.08109,IT.NET.BBND.P2,broadband_per100
+PH,Philippines,2019,5.69731,IT.NET.BBND.P2,broadband_per100
+PH,Philippines,2018,3.4609,IT.NET.BBND.P2,broadband_per100
+PH,Philippines,2017,3.14401,IT.NET.BBND.P2,broadband_per100
+PH,Philippines,2016,2.79705,IT.NET.BBND.P2,broadband_per100
+PH,Philippines,2015,2.7537,IT.NET.BBND.P2,broadband_per100
+SG,Singapore,2023,27.4344,IT.NET.BBND.P2,broadband_per100
+SG,Singapore,2022,27.551,IT.NET.BBND.P2,broadband_per100
+SG,Singapore,2021,27.5211,IT.NET.BBND.P2,broadband_per100
+SG,Singapore,2020,26.8623,IT.NET.BBND.P2,broadband_per100
+SG,Singapore,2019,26.5276,IT.NET.BBND.P2,broadband_per100
+SG,Singapore,2018,26.5087,IT.NET.BBND.P2,broadband_per100
+SG,Singapore,2017,26.3326,IT.NET.BBND.P2,broadband_per100
+SG,Singapore,2016,28.5393,IT.NET.BBND.P2,broadband_per100
+SG,Singapore,2015,26.8979,IT.NET.BBND.P2,broadband_per100
+TH,Thailand,2023,15.7473,IT.NET.BBND.P2,broadband_per100
+TH,Thailand,2022,17.5126,IT.NET.BBND.P2,broadband_per100
+TH,Thailand,2021,17.3169,IT.NET.BBND.P2,broadband_per100
+TH,Thailand,2020,16.0218,IT.NET.BBND.P2,broadband_per100
+TH,Thailand,2019,14.1338,IT.NET.BBND.P2,broadband_per100
+TH,Thailand,2018,12.8741,IT.NET.BBND.P2,broadband_per100
+TH,Thailand,2017,11.5345,IT.NET.BBND.P2,broadband_per100
+TH,Thailand,2016,10.1877,IT.NET.BBND.P2,broadband_per100
+TH,Thailand,2015,8.83035,IT.NET.BBND.P2,broadband_per100
+VN,Viet Nam,2023,22.6807,IT.NET.BBND.P2,broadband_per100
+VN,Viet Nam,2022,21.3681,IT.NET.BBND.P2,broadband_per100
+VN,Viet Nam,2021,19.5362,IT.NET.BBND.P2,broadband_per100
+VN,Viet Nam,2020,17.0263,IT.NET.BBND.P2,broadband_per100
+VN,Viet Nam,2019,15.2329,IT.NET.BBND.P2,broadband_per100
+VN,Viet Nam,2018,13.5025,IT.NET.BBND.P2,broadband_per100
+VN,Viet Nam,2017,11.841,IT.NET.BBND.P2,broadband_per100
+VN,Viet Nam,2016,9.67902,IT.NET.BBND.P2,broadband_per100
+VN,Viet Nam,2015,8.24968,IT.NET.BBND.P2,broadband_per100
+AU,Australia,2023,3.24164317363048,BX.GSR.CCIS.ZS,ict_service_exports_pct
+AU,Australia,2022,4.09575337608575,BX.GSR.CCIS.ZS,ict_service_exports_pct
+AU,Australia,2021,5.18692049110677,BX.GSR.CCIS.ZS,ict_service_exports_pct
+AU,Australia,2020,3.86127547831477,BX.GSR.CCIS.ZS,ict_service_exports_pct
+AU,Australia,2019,3.28826166040524,BX.GSR.CCIS.ZS,ict_service_exports_pct
+AU,Australia,2018,3.34590837120136,BX.GSR.CCIS.ZS,ict_service_exports_pct
+AU,Australia,2017,3.12846845889694,BX.GSR.CCIS.ZS,ict_service_exports_pct
+AU,Australia,2016,3.39104131793731,BX.GSR.CCIS.ZS,ict_service_exports_pct
+AU,Australia,2015,3.48225072552904,BX.GSR.CCIS.ZS,ict_service_exports_pct
+BD,Bangladesh,2023,9.9822282059175,BX.GSR.CCIS.ZS,ict_service_exports_pct
+BD,Bangladesh,2022,8.75859756021407,BX.GSR.CCIS.ZS,ict_service_exports_pct
+BD,Bangladesh,2021,8.27475453669618,BX.GSR.CCIS.ZS,ict_service_exports_pct
+BD,Bangladesh,2020,6.72914895537017,BX.GSR.CCIS.ZS,ict_service_exports_pct
+BD,Bangladesh,2019,8.23176947044081,BX.GSR.CCIS.ZS,ict_service_exports_pct
+BD,Bangladesh,2018,10.7937749495878,BX.GSR.CCIS.ZS,ict_service_exports_pct
+BD,Bangladesh,2017,13.6392523084014,BX.GSR.CCIS.ZS,ict_service_exports_pct
+BD,Bangladesh,2016,17.6065224204496,BX.GSR.CCIS.ZS,ict_service_exports_pct
+BD,Bangladesh,2015,14.9012685364535,BX.GSR.CCIS.ZS,ict_service_exports_pct
+HK,"Hong Kong SAR, China",2023,4.11914642710229,BX.GSR.CCIS.ZS,ict_service_exports_pct
+HK,"Hong Kong SAR, China",2022,4.78802732568447,BX.GSR.CCIS.ZS,ict_service_exports_pct
+HK,"Hong Kong SAR, China",2021,4.75248305208722,BX.GSR.CCIS.ZS,ict_service_exports_pct
+HK,"Hong Kong SAR, China",2020,4.95383855500041,BX.GSR.CCIS.ZS,ict_service_exports_pct
+HK,"Hong Kong SAR, China",2019,3.03099506639794,BX.GSR.CCIS.ZS,ict_service_exports_pct
+HK,"Hong Kong SAR, China",2018,2.60869984820648,BX.GSR.CCIS.ZS,ict_service_exports_pct
+HK,"Hong Kong SAR, China",2017,2.72153806606637,BX.GSR.CCIS.ZS,ict_service_exports_pct
+HK,"Hong Kong SAR, China",2016,2.8945061376709,BX.GSR.CCIS.ZS,ict_service_exports_pct
+HK,"Hong Kong SAR, China",2015,2.72290689492076,BX.GSR.CCIS.ZS,ict_service_exports_pct
+ID,Indonesia,2023,8.25334916628964,BX.GSR.CCIS.ZS,ict_service_exports_pct
+ID,Indonesia,2022,10.2226171434399,BX.GSR.CCIS.ZS,ict_service_exports_pct
+ID,Indonesia,2021,12.3137565249866,BX.GSR.CCIS.ZS,ict_service_exports_pct
+ID,Indonesia,2020,8.4965503638221,BX.GSR.CCIS.ZS,ict_service_exports_pct
+ID,Indonesia,2019,4.17395921733689,BX.GSR.CCIS.ZS,ict_service_exports_pct
+ID,Indonesia,2018,3.92779634847988,BX.GSR.CCIS.ZS,ict_service_exports_pct
+ID,Indonesia,2017,3.93537395272137,BX.GSR.CCIS.ZS,ict_service_exports_pct
+ID,Indonesia,2016,4.16049554657147,BX.GSR.CCIS.ZS,ict_service_exports_pct
+ID,Indonesia,2015,4.37032086905134,BX.GSR.CCIS.ZS,ict_service_exports_pct
+IN,India,2023,48.1688192762241,BX.GSR.CCIS.ZS,ict_service_exports_pct
+IN,India,2022,46.8040630285381,BX.GSR.CCIS.ZS,ict_service_exports_pct
+IN,India,2021,49.6661074598785,BX.GSR.CCIS.ZS,ict_service_exports_pct
+IN,India,2020,48.9656874345531,BX.GSR.CCIS.ZS,ict_service_exports_pct
+IN,India,2019,43.95814821332,BX.GSR.CCIS.ZS,ict_service_exports_pct
+IN,India,2018,41.3042841946734,BX.GSR.CCIS.ZS,ict_service_exports_pct
+IN,India,2017,42.3751022077091,BX.GSR.CCIS.ZS,ict_service_exports_pct
+IN,India,2016,47.300749949433,BX.GSR.CCIS.ZS,ict_service_exports_pct
+IN,India,2015,48.8670014249962,BX.GSR.CCIS.ZS,ict_service_exports_pct
+JP,Japan,2023,5.63535631404314,BX.GSR.CCIS.ZS,ict_service_exports_pct
+JP,Japan,2022,6.57426471119376,BX.GSR.CCIS.ZS,ict_service_exports_pct
+JP,Japan,2021,6.1414834752509,BX.GSR.CCIS.ZS,ict_service_exports_pct
+JP,Japan,2020,6.23382531768652,BX.GSR.CCIS.ZS,ict_service_exports_pct
+JP,Japan,2019,3.55938118314782,BX.GSR.CCIS.ZS,ict_service_exports_pct
+JP,Japan,2018,2.51864696560355,BX.GSR.CCIS.ZS,ict_service_exports_pct
+JP,Japan,2017,2.70981928379376,BX.GSR.CCIS.ZS,ict_service_exports_pct
+JP,Japan,2016,2.19612409842727,BX.GSR.CCIS.ZS,ict_service_exports_pct
+JP,Japan,2015,1.99904019843307,BX.GSR.CCIS.ZS,ict_service_exports_pct
+KR,"Korea, Rep.",2023,10.5881547818461,BX.GSR.CCIS.ZS,ict_service_exports_pct
+KR,"Korea, Rep.",2022,9.75168038117001,BX.GSR.CCIS.ZS,ict_service_exports_pct
+KR,"Korea, Rep.",2021,12.2289982784278,BX.GSR.CCIS.ZS,ict_service_exports_pct
+KR,"Korea, Rep.",2020,9.10590575217337,BX.GSR.CCIS.ZS,ict_service_exports_pct
+KR,"Korea, Rep.",2019,7.38567145838409,BX.GSR.CCIS.ZS,ict_service_exports_pct
+KR,"Korea, Rep.",2018,6.37563598659304,BX.GSR.CCIS.ZS,ict_service_exports_pct
+KR,"Korea, Rep.",2017,5.1052771810442,BX.GSR.CCIS.ZS,ict_service_exports_pct
+KR,"Korea, Rep.",2016,3.92251376713839,BX.GSR.CCIS.ZS,ict_service_exports_pct
+KR,"Korea, Rep.",2015,3.5916413158753,BX.GSR.CCIS.ZS,ict_service_exports_pct
+MY,Malaysia,2023,9.44804679894627,BX.GSR.CCIS.ZS,ict_service_exports_pct
+MY,Malaysia,2022,11.4134438785672,BX.GSR.CCIS.ZS,ict_service_exports_pct
+MY,Malaysia,2021,15.8604588851962,BX.GSR.CCIS.ZS,ict_service_exports_pct
+MY,Malaysia,2020,14.3449051224117,BX.GSR.CCIS.ZS,ict_service_exports_pct
+MY,Malaysia,2019,7.29165008840823,BX.GSR.CCIS.ZS,ict_service_exports_pct
+MY,Malaysia,2018,7.04103889445772,BX.GSR.CCIS.ZS,ict_service_exports_pct
+MY,Malaysia,2017,7.22150714777401,BX.GSR.CCIS.ZS,ict_service_exports_pct
+MY,Malaysia,2016,7.23565668041784,BX.GSR.CCIS.ZS,ict_service_exports_pct
+MY,Malaysia,2015,7.60329674929031,BX.GSR.CCIS.ZS,ict_service_exports_pct
+NZ,New Zealand,2023,6.95102745056589,BX.GSR.CCIS.ZS,ict_service_exports_pct
+NZ,New Zealand,2022,9.90124819836023,BX.GSR.CCIS.ZS,ict_service_exports_pct
+NZ,New Zealand,2021,11.3408088401434,BX.GSR.CCIS.ZS,ict_service_exports_pct
+NZ,New Zealand,2020,8.046268825424,BX.GSR.CCIS.ZS,ict_service_exports_pct
+NZ,New Zealand,2019,4.9623619824799,BX.GSR.CCIS.ZS,ict_service_exports_pct
+NZ,New Zealand,2018,4.2234388367329,BX.GSR.CCIS.ZS,ict_service_exports_pct
+NZ,New Zealand,2017,4.18411611193116,BX.GSR.CCIS.ZS,ict_service_exports_pct
+NZ,New Zealand,2016,4.53898576370548,BX.GSR.CCIS.ZS,ict_service_exports_pct
+NZ,New Zealand,2015,4.32632056043383,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PK,Pakistan,2023,36.7022140125819,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PK,Pakistan,2022,35.3627551456145,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PK,Pakistan,2021,37.454042010874,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PK,Pakistan,2020,31.8245126639676,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PK,Pakistan,2019,22.0096590376737,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PK,Pakistan,2018,18.9958013716755,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PK,Pakistan,2017,15.9438977062278,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PK,Pakistan,2016,17.2898300348312,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PK,Pakistan,2015,13.3796845853824,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PH,Philippines,2023,14.6860895821014,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PH,Philippines,2022,16.2276033705698,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PH,Philippines,2021,18.7655203694465,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PH,Philippines,2020,18.6338386370801,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PH,Philippines,2019,14.7780281734487,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PH,Philippines,2018,15.4698594340888,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PH,Philippines,2017,16.1876711463594,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PH,Philippines,2016,17.6042713433172,BX.GSR.CCIS.ZS,ict_service_exports_pct
+PH,Philippines,2015,11.9075927570559,BX.GSR.CCIS.ZS,ict_service_exports_pct
+SG,Singapore,2023,8.17163164446751,BX.GSR.CCIS.ZS,ict_service_exports_pct
+SG,Singapore,2022,7.30999454281963,BX.GSR.CCIS.ZS,ict_service_exports_pct
+SG,Singapore,2021,8.33697610723767,BX.GSR.CCIS.ZS,ict_service_exports_pct
+SG,Singapore,2020,8.94196288990235,BX.GSR.CCIS.ZS,ict_service_exports_pct
+SG,Singapore,2019,6.59223692523727,BX.GSR.CCIS.ZS,ict_service_exports_pct
+SG,Singapore,2018,7.15086713375362,BX.GSR.CCIS.ZS,ict_service_exports_pct
+SG,Singapore,2017,7.68317823552789,BX.GSR.CCIS.ZS,ict_service_exports_pct
+SG,Singapore,2016,7.90494335707182,BX.GSR.CCIS.ZS,ict_service_exports_pct
+SG,Singapore,2015,5.79187333559015,BX.GSR.CCIS.ZS,ict_service_exports_pct
+TH,Thailand,2023,0.803052415181397,BX.GSR.CCIS.ZS,ict_service_exports_pct
+TH,Thailand,2022,1.01418728502946,BX.GSR.CCIS.ZS,ict_service_exports_pct
+TH,Thailand,2021,1.33444074046259,BX.GSR.CCIS.ZS,ict_service_exports_pct
+TH,Thailand,2020,1.59913765344454,BX.GSR.CCIS.ZS,ict_service_exports_pct
+TH,Thailand,2019,0.72175531535266,BX.GSR.CCIS.ZS,ict_service_exports_pct
+TH,Thailand,2018,0.777653754149814,BX.GSR.CCIS.ZS,ict_service_exports_pct
+TH,Thailand,2017,0.634270490343319,BX.GSR.CCIS.ZS,ict_service_exports_pct
+TH,Thailand,2016,0.819814701249213,BX.GSR.CCIS.ZS,ict_service_exports_pct
+TH,Thailand,2015,0.853210693725749,BX.GSR.CCIS.ZS,ict_service_exports_pct
+VN,Viet Nam,2023,,BX.GSR.CCIS.ZS,ict_service_exports_pct
+VN,Viet Nam,2022,,BX.GSR.CCIS.ZS,ict_service_exports_pct
+VN,Viet Nam,2021,,BX.GSR.CCIS.ZS,ict_service_exports_pct
+VN,Viet Nam,2020,,BX.GSR.CCIS.ZS,ict_service_exports_pct
+VN,Viet Nam,2019,,BX.GSR.CCIS.ZS,ict_service_exports_pct
+VN,Viet Nam,2018,,BX.GSR.CCIS.ZS,ict_service_exports_pct
+VN,Viet Nam,2017,,BX.GSR.CCIS.ZS,ict_service_exports_pct
+VN,Viet Nam,2016,,BX.GSR.CCIS.ZS,ict_service_exports_pct
+VN,Viet Nam,2015,,BX.GSR.CCIS.ZS,ict_service_exports_pct

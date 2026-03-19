@@ -1,0 +1,125 @@
+{
+  "data_sources": {
+    "world_bank": {
+      "description": "宏观经济与互联网指标",
+      "indicators": [
+        "internet_users_pct",
+        "mobile_subscriptions_per100",
+        "gdp_per_capita_usd",
+        "population_total",
+        "broadband_per100"
+      ],
+      "years": "2015-2023",
+      "markets": 14,
+      "file": "raw/worldbank_long.csv"
+    },
+    "statcounter": {
+      "description": "移动OS/设备/浏览器市场份额",
+      "metrics": [
+        "Android vs iOS share",
+        "Mobile vs Desktop traffic",
+        "Mobile browser distribution"
+      ],
+      "period": "Jan 2023 - Jan 2025",
+      "markets": 13,
+      "files": [
+        "raw/statcounter_mobile_os.csv",
+        "raw/statcounter_device_type.csv",
+        "raw/statcounter_mobile_browser.csv"
+      ]
+    },
+    "google_trends": {
+      "description": "App品类搜索趋势（需浏览器环境）",
+      "status": "429 rate-limited in server env - run manually via browser",
+      "alternative": "https://trends.google.com/trends/explore?geo=IN&q=mobile+game"
+    }
+  },
+  "key_findings": {
+    "market_size_top5": [
+      {
+        "country_name": "India",
+        "internet_users_abs": 803880904.0,
+        "gdp_per_capita_usd": 2530.12031278204
+      },
+      {
+        "country_name": "Indonesia",
+        "internet_users_abs": 194607146.0,
+        "gdp_per_capita_usd": 4876.30774512252
+      },
+      {
+        "country_name": "Japan",
+        "internet_users_abs": 108306450.0,
+        "gdp_per_capita_usd": 33836.1756271617
+      },
+      {
+        "country_name": "Philippines",
+        "internet_users_abs": 96239877.0,
+        "gdp_per_capita_usd": 3804.08274131097
+      },
+      {
+        "country_name": "Viet Nam",
+        "internet_users_abs": 78354992.0,
+        "gdp_per_capita_usd": 4323.35031982451
+      }
+    ],
+    "android_dominant": [
+      "Bangladesh",
+      "India",
+      "Philippines",
+      "Pakistan",
+      "Indonesia"
+    ],
+    "ios_strong": [
+      "Australia",
+      "Japan"
+    ],
+    "top_opportunity_markets": [
+      {
+        "country_name": "Hong Kong SAR, China",
+        "download_potential_index": 79.7
+      },
+      {
+        "country_name": "Philippines",
+        "download_potential_index": 73.4
+      },
+      {
+        "country_name": "Thailand",
+        "download_potential_index": 67.7
+      },
+      {
+        "country_name": "Indonesia",
+        "download_potential_index": 67.5
+      },
+      {
+        "country_name": "Malaysia",
+        "download_potential_index": 67.3
+      },
+      {
+        "country_name": "Korea, Rep.",
+        "download_potential_index": 64.3
+      },
+      {
+        "country_name": "India",
+        "download_potential_index": 60.1
+      },
+      {
+        "country_name": "Bangladesh",
+        "download_potential_index": 59.6
+      },
+      {
+        "country_name": "Viet Nam",
+        "download_potential_index": 56.6
+      },
+      {
+        "country_name": "New Zealand",
+        "download_potential_index": 49.7
+      }
+    ]
+  },
+  "next_steps": [
+    "补充 Sensor Tower / data.ai 免费tier下载量数据",
+    "爬取 Google Play Store 各国Top Charts排行榜（免费公开）",
+    "收集 GSMA Intelligence 免费报告PDF中的数据",
+    "整合 App Annie State of Mobile 年度报告数据"
+  ]
+}
